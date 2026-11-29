@@ -1036,6 +1036,11 @@
   },
   {
     "plugin": "brooks-lint",
+    "skill": "brooks-verify",
+    "path": "plugins/hyhmrright/brooks-lint/skills/brooks-verify/SKILL.md"
+  },
+  {
+    "plugin": "brooks-lint",
     "skill": "brooks-audit",
     "path": "plugins/hyhmrright/brooks-lint/skills/brooks-audit/SKILL.md"
   },
@@ -8121,6 +8126,11 @@
   },
   {
     "plugin": "suede-skills",
+    "skill": "suede-search-titles",
+    "path": "plugins/JasonColapietro/suede-creator-skills/skills/suede-search-titles/SKILL.md"
+  },
+  {
+    "plugin": "suede-skills",
     "skill": "suede-public-relations",
     "path": "plugins/JasonColapietro/suede-creator-skills/skills/suede-public-relations/SKILL.md"
   },
@@ -8138,6 +8148,11 @@
     "plugin": "suede-skills",
     "skill": "suede-social",
     "path": "plugins/JasonColapietro/suede-creator-skills/skills/suede-social/SKILL.md"
+  },
+  {
+    "plugin": "suede-skills",
+    "skill": "suede-internal-linking",
+    "path": "plugins/JasonColapietro/suede-creator-skills/skills/suede-internal-linking/SKILL.md"
   },
   {
     "plugin": "suede-skills",
@@ -8206,6 +8221,16 @@
   },
   {
     "plugin": "suede-skills",
+    "skill": "suede-syndication",
+    "path": "plugins/JasonColapietro/suede-creator-skills/skills/suede-syndication/SKILL.md"
+  },
+  {
+    "plugin": "suede-skills",
+    "skill": "suede-serp-research",
+    "path": "plugins/JasonColapietro/suede-creator-skills/skills/suede-serp-research/SKILL.md"
+  },
+  {
+    "plugin": "suede-skills",
     "skill": "suede-visibility-grader",
     "path": "plugins/JasonColapietro/suede-creator-skills/skills/suede-visibility-grader/SKILL.md"
   },
@@ -8236,6 +8261,11 @@
   },
   {
     "plugin": "suede-skills",
+    "skill": "suede-seo-proof-kb",
+    "path": "plugins/JasonColapietro/suede-creator-skills/skills/suede-seo-proof-kb/SKILL.md"
+  },
+  {
+    "plugin": "suede-skills",
     "skill": "suede-ai-eval",
     "path": "plugins/JasonColapietro/suede-creator-skills/skills/suede-ai-eval/SKILL.md"
   },
@@ -8246,8 +8276,23 @@
   },
   {
     "plugin": "suede-skills",
+    "skill": "suede-reddit-serp",
+    "path": "plugins/JasonColapietro/suede-creator-skills/skills/suede-reddit-serp/SKILL.md"
+  },
+  {
+    "plugin": "suede-skills",
     "skill": "suede-competitors",
     "path": "plugins/JasonColapietro/suede-creator-skills/skills/suede-competitors/SKILL.md"
+  },
+  {
+    "plugin": "suede-skills",
+    "skill": "suede-release-to-marketing",
+    "path": "plugins/JasonColapietro/suede-creator-skills/skills/suede-release-to-marketing/SKILL.md"
+  },
+  {
+    "plugin": "suede-skills",
+    "skill": "suede-seo-sprint",
+    "path": "plugins/JasonColapietro/suede-creator-skills/skills/suede-seo-sprint/SKILL.md"
   },
   {
     "plugin": "suede-skills",
@@ -8306,6 +8351,11 @@
   },
   {
     "plugin": "suede-skills",
+    "skill": "suede-organic-gap-research",
+    "path": "plugins/JasonColapietro/suede-creator-skills/skills/suede-organic-gap-research/SKILL.md"
+  },
+  {
+    "plugin": "suede-skills",
     "skill": "android-app-factory",
     "path": "plugins/JasonColapietro/suede-creator-skills/skills/android-app-factory/SKILL.md"
   },
@@ -8336,6 +8386,11 @@
   },
   {
     "plugin": "suede-skills",
+    "skill": "suede-domain-migration",
+    "path": "plugins/JasonColapietro/suede-creator-skills/skills/suede-domain-migration/SKILL.md"
+  },
+  {
+    "plugin": "suede-skills",
     "skill": "suede-image",
     "path": "plugins/JasonColapietro/suede-creator-skills/skills/suede-image/SKILL.md"
   },
@@ -8348,6 +8403,11 @@
     "plugin": "suede-skills",
     "skill": "suede-interface-explain",
     "path": "plugins/JasonColapietro/suede-creator-skills/skills/suede-interface-explain/SKILL.md"
+  },
+  {
+    "plugin": "suede-skills",
+    "skill": "suede-media-transcript",
+    "path": "plugins/JasonColapietro/suede-creator-skills/skills/suede-media-transcript/SKILL.md"
   },
   {
     "plugin": "suede-skills",
@@ -8418,6 +8478,11 @@
     "plugin": "suede-skills",
     "skill": "suede-sync-packaging",
     "path": "plugins/JasonColapietro/suede-creator-skills/skills/suede-sync-packaging/SKILL.md"
+  },
+  {
+    "plugin": "suede-skills",
+    "skill": "suede-link-outreach",
+    "path": "plugins/JasonColapietro/suede-creator-skills/skills/suede-link-outreach/SKILL.md"
   },
   {
     "plugin": "suede-skills",
@@ -10783,6 +10848,81 @@
     "plugin": "axonflow",
     "skill": "audit-search",
     "path": "plugins/getaxonflow/axonflow-codex-plugin/skills/audit-search/SKILL.md"
+  },
+  {
+    "plugin": "b2b-ai-mcp-skills",
+    "skill": "app-store-play-bug-spy",
+    "path": "plugins/truonggiang0111/b2b-ai-mcp-skills/skills/app-store-play-bug-spy/SKILL.md"
+  },
+  {
+    "plugin": "b2b-ai-mcp-skills",
+    "skill": "substack-viral-notes-outlier-spy",
+    "path": "plugins/truonggiang0111/b2b-ai-mcp-skills/skills/substack-viral-notes-outlier-spy/SKILL.md"
+  },
+  {
+    "plugin": "b2b-ai-mcp-skills",
+    "skill": "substack-creator-leads",
+    "path": "plugins/truonggiang0111/b2b-ai-mcp-skills/skills/substack-creator-leads/SKILL.md"
+  },
+  {
+    "plugin": "b2b-ai-mcp-skills",
+    "skill": "google-ads-transparency-spy",
+    "path": "plugins/truonggiang0111/b2b-ai-mcp-skills/skills/google-ads-transparency-spy/SKILL.md"
+  },
+  {
+    "plugin": "b2b-ai-mcp-skills",
+    "skill": "seek-au-nz-hiring-signals",
+    "path": "plugins/truonggiang0111/b2b-ai-mcp-skills/skills/seek-au-nz-hiring-signals/SKILL.md"
+  },
+  {
+    "plugin": "b2b-ai-mcp-skills",
+    "skill": "chrome-web-store-spy",
+    "path": "plugins/truonggiang0111/b2b-ai-mcp-skills/skills/chrome-web-store-spy/SKILL.md"
+  },
+  {
+    "plugin": "b2b-ai-mcp-skills",
+    "skill": "reed-uk-hiring-signals",
+    "path": "plugins/truonggiang0111/b2b-ai-mcp-skills/skills/reed-uk-hiring-signals/SKILL.md"
+  },
+  {
+    "plugin": "b2b-ai-mcp-skills",
+    "skill": "google-news-real-url-rag",
+    "path": "plugins/truonggiang0111/b2b-ai-mcp-skills/skills/google-news-real-url-rag/SKILL.md"
+  },
+  {
+    "plugin": "b2b-ai-mcp-skills",
+    "skill": "atlassian-marketplace-b2b-spy",
+    "path": "plugins/truonggiang0111/b2b-ai-mcp-skills/skills/atlassian-marketplace-b2b-spy/SKILL.md"
+  },
+  {
+    "plugin": "b2b-ai-mcp-skills",
+    "skill": "wordpress-plugin-churn-spy",
+    "path": "plugins/truonggiang0111/b2b-ai-mcp-skills/skills/wordpress-plugin-churn-spy/SKILL.md"
+  },
+  {
+    "plugin": "b2b-ai-mcp-skills",
+    "skill": "vscode-cursor-extension-spy",
+    "path": "plugins/truonggiang0111/b2b-ai-mcp-skills/skills/vscode-cursor-extension-spy/SKILL.md"
+  },
+  {
+    "plugin": "b2b-ai-mcp-skills",
+    "skill": "shopify-app-store-churn-spy",
+    "path": "plugins/truonggiang0111/b2b-ai-mcp-skills/skills/shopify-app-store-churn-spy/SKILL.md"
+  },
+  {
+    "plugin": "b2b-ai-mcp-skills",
+    "skill": "uk-gov-tenders-buyer-leads",
+    "path": "plugins/truonggiang0111/b2b-ai-mcp-skills/skills/uk-gov-tenders-buyer-leads/SKILL.md"
+  },
+  {
+    "plugin": "b2b-ai-mcp-skills",
+    "skill": "clinical-trials-biotech-leads",
+    "path": "plugins/truonggiang0111/b2b-ai-mcp-skills/skills/clinical-trials-biotech-leads/SKILL.md"
+  },
+  {
+    "plugin": "b2b-ai-mcp-skills",
+    "skill": "podcast-host-email-sponsor-spy",
+    "path": "plugins/truonggiang0111/b2b-ai-mcp-skills/skills/podcast-host-email-sponsor-spy/SKILL.md"
   },
   {
     "plugin": "babeldoc-pdf-translate",
@@ -13758,6 +13898,11 @@
     "plugin": "job-agent",
     "skill": "job-sync",
     "path": "plugins/kevin-2023-code/job-agent/skills/job-sync/SKILL.md"
+  },
+  {
+    "plugin": "job-agent",
+    "skill": "job-run",
+    "path": "plugins/kevin-2023-code/job-agent/skills/job-run/SKILL.md"
   },
   {
     "plugin": "job-agent",

@@ -1,16 +1,16 @@
 {
   "summary": {
     "schema": 1,
-    "generatedAt": "2026-11-28T11:23:45.425294+00:00",
+    "generatedAt": "2026-11-29T11:32:57.554872+00:00",
     "marketplace": "awesome-codex-plugins",
     "displayName": "Awesome Codex Plugins",
     "totals": {
-      "plugins": 487,
-      "with_skills": 446,
+      "plugins": 488,
+      "with_skills": 447,
       "with_mcp": 195,
       "codex_only": 24
     },
-    "skillCount": 3597
+    "skillCount": 3626
   },
   "plugins": [
     {
@@ -364,7 +364,7 @@
       "name": "agent-guard",
       "displayName": "Agent Guard",
       "description": "Local-by-default, no-telemetry hooks inspect user prompts, supported tool inputs, outputs, and changed files in every enabled Claude Code or Codex session to block or mask secret leaks. Includes opt-in PII filtering and Git/CI backstops.",
-      "version": "3.16.0",
+      "version": "3.16.3",
       "category": "Development & Workflow",
       "author": "Agent Guard contributors",
       "repository": "https://github.com/JeongJaeSoon/agent-guard",
@@ -1636,7 +1636,7 @@
       "id": "brooks-lint",
       "name": "brooks-lint",
       "displayName": "Brooks Lint",
-      "description": "AI code reviews grounded in twelve classic engineering books — decay risk diagnostics with book citations, severity labels, and six analysis modes (PR review, architecture audit, tech debt, test quality, health dashboard, full-sweep auto-fix)",
+      "description": "AI code reviews grounded in twelve classic engineering books — decay risk diagnostics with book citations, severity labels, and six analysis modes (PR review, architecture audit, tech debt, test quality, health dashboard, full-sweep auto-fix), plus independent Lean contract verification",
       "version": "2.0.0",
       "category": "Development & Workflow",
       "author": "hyhmrright",
@@ -1651,6 +1651,10 @@
         {
           "name": "brooks-health",
           "path": "plugins/hyhmrright/brooks-lint/skills/brooks-health/SKILL.md"
+        },
+        {
+          "name": "brooks-verify",
+          "path": "plugins/hyhmrright/brooks-lint/skills/brooks-verify/SKILL.md"
         },
         {
           "name": "brooks-audit",
@@ -1956,7 +1960,7 @@
       "name": "claude-octopus",
       "displayName": "Claude Octopus",
       "description": "Multi-LLM orchestration with Double Diamond workflows, provider routing, safety gates, and automation. Dispatches to Codex, Antigravity, Cursor CLI, Grok, Copilot, Qwen, Perplexity, OpenRouter, OrcaRouter, Ollama, OpenCode, and Kimi Code from a single plugin.",
-      "version": "11.30.4",
+      "version": "11.30.5",
       "category": "Development & Workflow",
       "author": "nyldn",
       "repository": "https://github.com/nyldn/claude-octopus",
@@ -4989,7 +4993,7 @@
       "name": "gitranks-contribute",
       "displayName": "GitRanks Contribute",
       "description": "Your agent fixes open-source issues picked for you. You approve every pull request on gitranks.com.",
-      "version": "0.6.1",
+      "version": "0.7.0",
       "category": "Development & Workflow",
       "author": "GitRanks",
       "repository": "https://github.com/gitranks/contribute",
@@ -6264,7 +6268,7 @@
       "name": "loom",
       "displayName": "ClickHouse Loom",
       "description": "Shared long-term memory and code intelligence for Codex, self-hosted on ClickHouse. MCP tools to save and recall decisions, preferences and corrections across sessions and teammates; lifecycle hooks that capture each session with no model call; a code index that answers where-is, who-calls and blast-radius questions with line-accurate units instead of whole-file reads.",
-      "version": "1.2.62",
+      "version": "1.2.69",
       "category": "Development & Workflow",
       "author": "ClickHouse",
       "repository": "https://github.com/ClickHouse/loom",
@@ -7077,7 +7081,7 @@
       "name": "nightshift",
       "displayName": "Nightshift",
       "description": "Accountable, time-bounded Codex shifts. Hand it your punch list, or let it research the product and ship complete improvements until quitting time. Progress stays on disk through compaction and resume. The morning is reviewable commits or artifact receipts, per-item token usage and time, a shift log, and the decisions that were made. When you are done reviewing the run, archive it dated so the live session stays lean.",
-      "version": "0.42.0",
+      "version": "0.43.0",
       "category": "Development & Workflow",
       "author": "Orwa Mahmoud",
       "repository": "https://github.com/orwa-mahmoud/nightshift",
@@ -10752,6 +10756,10 @@
       "codexPath": "plugins/JasonColapietro/suede-creator-skills",
       "skills": [
         {
+          "name": "suede-search-titles",
+          "path": "plugins/JasonColapietro/suede-creator-skills/skills/suede-search-titles/SKILL.md"
+        },
+        {
           "name": "suede-public-relations",
           "path": "plugins/JasonColapietro/suede-creator-skills/skills/suede-public-relations/SKILL.md"
         },
@@ -10766,6 +10774,10 @@
         {
           "name": "suede-social",
           "path": "plugins/JasonColapietro/suede-creator-skills/skills/suede-social/SKILL.md"
+        },
+        {
+          "name": "suede-internal-linking",
+          "path": "plugins/JasonColapietro/suede-creator-skills/skills/suede-internal-linking/SKILL.md"
         },
         {
           "name": "suede-lead-magnets",
@@ -10820,6 +10832,14 @@
           "path": "plugins/JasonColapietro/suede-creator-skills/skills/suede-reverse-engineer-anyone/SKILL.md"
         },
         {
+          "name": "suede-syndication",
+          "path": "plugins/JasonColapietro/suede-creator-skills/skills/suede-syndication/SKILL.md"
+        },
+        {
+          "name": "suede-serp-research",
+          "path": "plugins/JasonColapietro/suede-creator-skills/skills/suede-serp-research/SKILL.md"
+        },
+        {
           "name": "suede-visibility-grader",
           "path": "plugins/JasonColapietro/suede-creator-skills/skills/suede-visibility-grader/SKILL.md"
         },
@@ -10844,6 +10864,10 @@
           "path": "plugins/JasonColapietro/suede-creator-skills/skills/suede-cold-email/SKILL.md"
         },
         {
+          "name": "suede-seo-proof-kb",
+          "path": "plugins/JasonColapietro/suede-creator-skills/skills/suede-seo-proof-kb/SKILL.md"
+        },
+        {
           "name": "suede-ai-eval",
           "path": "plugins/JasonColapietro/suede-creator-skills/skills/suede-ai-eval/SKILL.md"
         },
@@ -10852,8 +10876,20 @@
           "path": "plugins/JasonColapietro/suede-creator-skills/skills/suede-revops/SKILL.md"
         },
         {
+          "name": "suede-reddit-serp",
+          "path": "plugins/JasonColapietro/suede-creator-skills/skills/suede-reddit-serp/SKILL.md"
+        },
+        {
           "name": "suede-competitors",
           "path": "plugins/JasonColapietro/suede-creator-skills/skills/suede-competitors/SKILL.md"
+        },
+        {
+          "name": "suede-release-to-marketing",
+          "path": "plugins/JasonColapietro/suede-creator-skills/skills/suede-release-to-marketing/SKILL.md"
+        },
+        {
+          "name": "suede-seo-sprint",
+          "path": "plugins/JasonColapietro/suede-creator-skills/skills/suede-seo-sprint/SKILL.md"
         },
         {
           "name": "suede-release-linter",
@@ -10900,6 +10936,10 @@
           "path": "plugins/JasonColapietro/suede-creator-skills/skills/suede-launch-packaging/SKILL.md"
         },
         {
+          "name": "suede-organic-gap-research",
+          "path": "plugins/JasonColapietro/suede-creator-skills/skills/suede-organic-gap-research/SKILL.md"
+        },
+        {
           "name": "android-app-factory",
           "path": "plugins/JasonColapietro/suede-creator-skills/skills/android-app-factory/SKILL.md"
         },
@@ -10924,6 +10964,10 @@
           "path": "plugins/JasonColapietro/suede-creator-skills/skills/suede-ab-testing/SKILL.md"
         },
         {
+          "name": "suede-domain-migration",
+          "path": "plugins/JasonColapietro/suede-creator-skills/skills/suede-domain-migration/SKILL.md"
+        },
+        {
           "name": "suede-image",
           "path": "plugins/JasonColapietro/suede-creator-skills/skills/suede-image/SKILL.md"
         },
@@ -10934,6 +10978,10 @@
         {
           "name": "suede-interface-explain",
           "path": "plugins/JasonColapietro/suede-creator-skills/skills/suede-interface-explain/SKILL.md"
+        },
+        {
+          "name": "suede-media-transcript",
+          "path": "plugins/JasonColapietro/suede-creator-skills/skills/suede-media-transcript/SKILL.md"
         },
         {
           "name": "suede-marketing-council",
@@ -10990,6 +11038,10 @@
         {
           "name": "suede-sync-packaging",
           "path": "plugins/JasonColapietro/suede-creator-skills/skills/suede-sync-packaging/SKILL.md"
+        },
+        {
+          "name": "suede-link-outreach",
+          "path": "plugins/JasonColapietro/suede-creator-skills/skills/suede-link-outreach/SKILL.md"
         },
         {
           "name": "suede-programmatic-seo",
@@ -13474,7 +13526,7 @@
       "name": "amq-cli",
       "displayName": "Agent Message Queue",
       "description": "Agent Message Queue - file-based inter-agent messaging with co-op mode, cross-project federation, and orchestrator integrations",
-      "version": "0.172.0",
+      "version": "0.174.0",
       "category": "Tools & Integrations",
       "author": "Aviv Sinai",
       "repository": "https://github.com/avivsinai/agent-message-queue",
@@ -14175,6 +14227,87 @@
         "claude": true,
         "dsh": true,
         "mcp": true
+      }
+    },
+    {
+      "id": "b2b-ai-mcp-skills",
+      "name": "b2b-ai-mcp-skills",
+      "displayName": "B2B Market & Lead Intelligence",
+      "description": "15 portable B2B intelligence Agent Skills, zero-key pipelines (Google News URL decoding, UK Gov Tenders, ClinicalTrials.gov, WordPress/Atlassian APIs), n8n/Make blueprints, and optional Apify batch scrapers.",
+      "version": "1.6.0",
+      "category": "Tools & Integrations",
+      "author": "Truong Giang (@truonggiang0111)",
+      "repository": "https://github.com/truonggiang0111/b2b-ai-mcp-skills",
+      "license": "MIT",
+      "codexPath": "plugins/truonggiang0111/b2b-ai-mcp-skills",
+      "skills": [
+        {
+          "name": "app-store-play-bug-spy",
+          "path": "plugins/truonggiang0111/b2b-ai-mcp-skills/skills/app-store-play-bug-spy/SKILL.md"
+        },
+        {
+          "name": "substack-viral-notes-outlier-spy",
+          "path": "plugins/truonggiang0111/b2b-ai-mcp-skills/skills/substack-viral-notes-outlier-spy/SKILL.md"
+        },
+        {
+          "name": "substack-creator-leads",
+          "path": "plugins/truonggiang0111/b2b-ai-mcp-skills/skills/substack-creator-leads/SKILL.md"
+        },
+        {
+          "name": "google-ads-transparency-spy",
+          "path": "plugins/truonggiang0111/b2b-ai-mcp-skills/skills/google-ads-transparency-spy/SKILL.md"
+        },
+        {
+          "name": "seek-au-nz-hiring-signals",
+          "path": "plugins/truonggiang0111/b2b-ai-mcp-skills/skills/seek-au-nz-hiring-signals/SKILL.md"
+        },
+        {
+          "name": "chrome-web-store-spy",
+          "path": "plugins/truonggiang0111/b2b-ai-mcp-skills/skills/chrome-web-store-spy/SKILL.md"
+        },
+        {
+          "name": "reed-uk-hiring-signals",
+          "path": "plugins/truonggiang0111/b2b-ai-mcp-skills/skills/reed-uk-hiring-signals/SKILL.md"
+        },
+        {
+          "name": "google-news-real-url-rag",
+          "path": "plugins/truonggiang0111/b2b-ai-mcp-skills/skills/google-news-real-url-rag/SKILL.md"
+        },
+        {
+          "name": "atlassian-marketplace-b2b-spy",
+          "path": "plugins/truonggiang0111/b2b-ai-mcp-skills/skills/atlassian-marketplace-b2b-spy/SKILL.md"
+        },
+        {
+          "name": "wordpress-plugin-churn-spy",
+          "path": "plugins/truonggiang0111/b2b-ai-mcp-skills/skills/wordpress-plugin-churn-spy/SKILL.md"
+        },
+        {
+          "name": "vscode-cursor-extension-spy",
+          "path": "plugins/truonggiang0111/b2b-ai-mcp-skills/skills/vscode-cursor-extension-spy/SKILL.md"
+        },
+        {
+          "name": "shopify-app-store-churn-spy",
+          "path": "plugins/truonggiang0111/b2b-ai-mcp-skills/skills/shopify-app-store-churn-spy/SKILL.md"
+        },
+        {
+          "name": "uk-gov-tenders-buyer-leads",
+          "path": "plugins/truonggiang0111/b2b-ai-mcp-skills/skills/uk-gov-tenders-buyer-leads/SKILL.md"
+        },
+        {
+          "name": "clinical-trials-biotech-leads",
+          "path": "plugins/truonggiang0111/b2b-ai-mcp-skills/skills/clinical-trials-biotech-leads/SKILL.md"
+        },
+        {
+          "name": "podcast-host-email-sponsor-spy",
+          "path": "plugins/truonggiang0111/b2b-ai-mcp-skills/skills/podcast-host-email-sponsor-spy/SKILL.md"
+        }
+      ],
+      "mcpServers": [],
+      "tools": {
+        "codex": true,
+        "claude": true,
+        "dsh": true,
+        "mcp": false
       }
     },
     {
@@ -16583,7 +16716,7 @@
       "name": "dex",
       "displayName": "Exmergo Dex",
       "description": "Analytics engineering for Claude Code and any agent: data warehouse exploration, dbt transformation and semantic modeling, and schema-drift maintenance on dbt.",
-      "version": "1.19.1",
+      "version": "1.19.2",
       "category": "Tools & Integrations",
       "author": "Exmergo, Inc.",
       "repository": "https://github.com/exmergo/dex",
@@ -18356,8 +18489,8 @@
       "id": "job-agent",
       "name": "job-agent",
       "displayName": "job-agent",
-      "description": "Open-source job-search skills: find and score roles, tailor your résumé, fill application forms in your browser up to Submit, track applications and prep for interviews. Uses the TrueInterview MCP for live jobs, real interview data and your saved records when you sign in, and your own local files when you don't.",
-      "version": "0.3.3",
+      "description": "Open-source job-search skills: find and score roles, tailor your résumé, apply on company sites the way you set it (your agent submits, or stops at Submit for you), work a to-apply list on a daily schedule, track applications and prep for interviews. Uses the TrueInterview MCP for live jobs, real interview data and your saved records when you sign in, and your own local files when you don't.",
+      "version": "0.4.0",
       "category": "Tools & Integrations",
       "author": "job-agent contributors",
       "repository": "https://github.com/kevin-2023-code/job-agent",
@@ -18403,6 +18536,10 @@
         {
           "name": "job-sync",
           "path": "plugins/kevin-2023-code/job-agent/skills/job-sync/SKILL.md"
+        },
+        {
+          "name": "job-run",
+          "path": "plugins/kevin-2023-code/job-agent/skills/job-run/SKILL.md"
         },
         {
           "name": "job-outreach",
@@ -18791,7 +18928,7 @@
       "name": "launch-film",
       "displayName": "launch-film",
       "description": "A launch film from a website or an App Store page: its real logo, colors, fonts and screens, rendered locally with Chrome and ffmpeg.",
-      "version": "0.3.1",
+      "version": "0.3.2",
       "category": "Tools & Integrations",
       "author": "Emin Budak",
       "repository": "https://github.com/MakersMCP/launch-film",
@@ -24443,7 +24580,7 @@
       "name": "wiro-ai",
       "displayName": "Wiro AI",
       "description": "Run image, video, audio and LLM models, build workflows and manage AI agents on Wiro AI from Codex",
-      "version": "1.5.4",
+      "version": "1.5.5",
       "category": "Tools & Integrations",
       "author": "Wiro AI",
       "repository": "https://github.com/wiroai/Wiro-Plugin",
