@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "name": "siemens-docs",
+  "enabled": true,
+  "transport": {
+    "type": "stdio",
+    "command": "C:\\Tools\\TIA-MCP\\siemens-docs\\.venv\\Scripts\\siemens-docs-mcp.exe",
+    "args": [],
+    "env": null,
+    "env_vars": [],
+    "cwd": null
+  },
+  "startup_timeout_sec": 60.0,
+  "tool_timeout_sec": 120.0,
+  "source": "codex",
+  "exported_at": "2026-11-30T04:33:15.2762183Z"
+}

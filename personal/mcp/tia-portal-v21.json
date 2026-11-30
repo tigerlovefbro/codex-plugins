@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "name": "tia-portal-v21",
+  "enabled": true,
+  "transport": {
+    "type": "stdio",
+    "command": "C:\\Tools\\TIA-MCP\\portal-v21\\runtime\\v21\\TiaMcpServer.exe",
+    "args": [
+      "--tia-portal-location",
+      "C:\\Program Files\\Siemens\\Automation\\Portal V21",
+      "--tia-major-version",
+      "21",
+      "--profile",
+      "lite",
+      "--logging",
+      "1"
+    ],
+    "env": null,
+    "env_vars": [],
+    "cwd": null
+  },
+  "startup_timeout_sec": 120.0,
+  "tool_timeout_sec": 300.0,
+  "source": "codex",
+  "exported_at": "2026-11-30T04:33:15.2781300Z"
+}

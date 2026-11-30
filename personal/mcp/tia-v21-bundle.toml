@@ -1,0 +1,23 @@
+[mcp_servers.tia-portal-v21]
+startup_timeout_sec = 120
+tool_timeout_sec = 300
+command = 'C:\Tools\TIA-MCP\portal-v21\runtime\v21\TiaMcpServer.exe'
+args = ["--tia-portal-location", 'C:\Program Files\Siemens\Automation\Portal V21', "--tia-major-version", "21", "--profile", "lite", "--logging", "1"]
+
+[mcp_servers.xiaowen-tia-v21]
+startup_timeout_sec = 120
+tool_timeout_sec = 300
+command = 'C:\Program Files\node-v24.22.2-win-x64\node.exe'
+args = ['C:\Tools\TIA-MCP\xiaowen-v2.1.6\server.js']
+
+[mcp_servers.siemens-docs]
+startup_timeout_sec = 60
+tool_timeout_sec = 120
+command = 'C:\Tools\TIA-MCP\siemens-docs\.venv\Scripts\siemens-docs-mcp.exe'
+
+[mcp_servers.tia-free-resources]
+startup_timeout_sec = 60
+tool_timeout_sec = 60
+enabled_tools = ["read_file", "read_text_file", "read_media_file", "read_multiple_files", "list_directory", "list_directory_with_sizes", "directory_tree", "search_files", "get_file_info", "list_allowed_directories"]
+command = 'C:\Program Files\node-v24.22.2-win-x64\node.exe'
+args = ['C:\Tools\TIA-MCP\resource-mcp\node_modules\@modelcontextprotocol\server-filesystem\dist\index.js', 'C:\Tools\TIA-MCP\resources', 'C:\Tools\TIA-MCP\portal-v21\docs', 'C:\Tools\TIA-MCP\portal-v21\templates', 'C:\Tools\TIA-MCP\xiaowen-v2.1.6\templates']
