@@ -4471,6 +4471,11 @@
   },
   {
     "plugin": "loom",
+    "skill": "loom-setup",
+    "path": "plugins/ClickHouse/loom/skills/loom-setup/SKILL.md"
+  },
+  {
+    "plugin": "loom",
     "skill": "loom-memory",
     "path": "plugins/ClickHouse/loom/skills/loom-memory/SKILL.md"
   },
@@ -5068,6 +5073,11 @@
     "plugin": "nightshift",
     "skill": "archive",
     "path": "plugins/orwa-mahmoud/nightshift/skills/archive/SKILL.md"
+  },
+  {
+    "plugin": "nightshift",
+    "skill": "history-cleanup",
+    "path": "plugins/orwa-mahmoud/nightshift/skills/history-cleanup/SKILL.md"
   },
   {
     "plugin": "notibuddy",
@@ -10531,8 +10541,18 @@
   },
   {
     "plugin": "a1-gallery",
+    "skill": "a1-setup",
+    "path": "plugins/a1-gallery/a1-mcp/skills/a1-setup/SKILL.md"
+  },
+  {
+    "plugin": "a1-gallery",
     "skill": "setup",
     "path": "plugins/a1-gallery/a1-mcp/skills/setup/SKILL.md"
+  },
+  {
+    "plugin": "a1-gallery",
+    "skill": "designing-with-references",
+    "path": "plugins/a1-gallery/a1-mcp/skills/designing-with-references/SKILL.md"
   },
   {
     "plugin": "a1-gallery",
@@ -10848,81 +10868,6 @@
     "plugin": "axonflow",
     "skill": "audit-search",
     "path": "plugins/getaxonflow/axonflow-codex-plugin/skills/audit-search/SKILL.md"
-  },
-  {
-    "plugin": "b2b-ai-mcp-skills",
-    "skill": "app-store-play-bug-spy",
-    "path": "plugins/truonggiang0111/b2b-ai-mcp-skills/skills/app-store-play-bug-spy/SKILL.md"
-  },
-  {
-    "plugin": "b2b-ai-mcp-skills",
-    "skill": "substack-viral-notes-outlier-spy",
-    "path": "plugins/truonggiang0111/b2b-ai-mcp-skills/skills/substack-viral-notes-outlier-spy/SKILL.md"
-  },
-  {
-    "plugin": "b2b-ai-mcp-skills",
-    "skill": "substack-creator-leads",
-    "path": "plugins/truonggiang0111/b2b-ai-mcp-skills/skills/substack-creator-leads/SKILL.md"
-  },
-  {
-    "plugin": "b2b-ai-mcp-skills",
-    "skill": "google-ads-transparency-spy",
-    "path": "plugins/truonggiang0111/b2b-ai-mcp-skills/skills/google-ads-transparency-spy/SKILL.md"
-  },
-  {
-    "plugin": "b2b-ai-mcp-skills",
-    "skill": "seek-au-nz-hiring-signals",
-    "path": "plugins/truonggiang0111/b2b-ai-mcp-skills/skills/seek-au-nz-hiring-signals/SKILL.md"
-  },
-  {
-    "plugin": "b2b-ai-mcp-skills",
-    "skill": "chrome-web-store-spy",
-    "path": "plugins/truonggiang0111/b2b-ai-mcp-skills/skills/chrome-web-store-spy/SKILL.md"
-  },
-  {
-    "plugin": "b2b-ai-mcp-skills",
-    "skill": "reed-uk-hiring-signals",
-    "path": "plugins/truonggiang0111/b2b-ai-mcp-skills/skills/reed-uk-hiring-signals/SKILL.md"
-  },
-  {
-    "plugin": "b2b-ai-mcp-skills",
-    "skill": "google-news-real-url-rag",
-    "path": "plugins/truonggiang0111/b2b-ai-mcp-skills/skills/google-news-real-url-rag/SKILL.md"
-  },
-  {
-    "plugin": "b2b-ai-mcp-skills",
-    "skill": "atlassian-marketplace-b2b-spy",
-    "path": "plugins/truonggiang0111/b2b-ai-mcp-skills/skills/atlassian-marketplace-b2b-spy/SKILL.md"
-  },
-  {
-    "plugin": "b2b-ai-mcp-skills",
-    "skill": "wordpress-plugin-churn-spy",
-    "path": "plugins/truonggiang0111/b2b-ai-mcp-skills/skills/wordpress-plugin-churn-spy/SKILL.md"
-  },
-  {
-    "plugin": "b2b-ai-mcp-skills",
-    "skill": "vscode-cursor-extension-spy",
-    "path": "plugins/truonggiang0111/b2b-ai-mcp-skills/skills/vscode-cursor-extension-spy/SKILL.md"
-  },
-  {
-    "plugin": "b2b-ai-mcp-skills",
-    "skill": "shopify-app-store-churn-spy",
-    "path": "plugins/truonggiang0111/b2b-ai-mcp-skills/skills/shopify-app-store-churn-spy/SKILL.md"
-  },
-  {
-    "plugin": "b2b-ai-mcp-skills",
-    "skill": "uk-gov-tenders-buyer-leads",
-    "path": "plugins/truonggiang0111/b2b-ai-mcp-skills/skills/uk-gov-tenders-buyer-leads/SKILL.md"
-  },
-  {
-    "plugin": "b2b-ai-mcp-skills",
-    "skill": "clinical-trials-biotech-leads",
-    "path": "plugins/truonggiang0111/b2b-ai-mcp-skills/skills/clinical-trials-biotech-leads/SKILL.md"
-  },
-  {
-    "plugin": "b2b-ai-mcp-skills",
-    "skill": "podcast-host-email-sponsor-spy",
-    "path": "plugins/truonggiang0111/b2b-ai-mcp-skills/skills/podcast-host-email-sponsor-spy/SKILL.md"
   },
   {
     "plugin": "babeldoc-pdf-translate",
@@ -13385,6 +13330,831 @@
     "path": "plugins/StardawnAI/german-grocery-plugins/plugins/edeka/skills/edeka-shopping/SKILL.md"
   },
   {
+    "plugin": "education-agent-skills",
+    "skill": "individual-spacing-algorithm-explainer",
+    "path": "plugins/GarethManning/education-agent-skills/skills/individual-spacing-algorithm-explainer/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "lesson-opening-designer",
+    "path": "plugins/GarethManning/education-agent-skills/skills/lesson-opening-designer/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "coverage-audit",
+    "path": "plugins/GarethManning/education-agent-skills/skills/coverage-audit/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "sheltered-instruction-lesson-modifier",
+    "path": "plugins/GarethManning/education-agent-skills/skills/sheltered-instruction-lesson-modifier/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "self-regulation-scaffold-generator",
+    "path": "plugins/GarethManning/education-agent-skills/skills/self-regulation-scaffold-generator/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "intelligent-tutoring-dialogue-designer",
+    "path": "plugins/GarethManning/education-agent-skills/skills/intelligent-tutoring-dialogue-designer/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "formative-assessment-loop-designer",
+    "path": "plugins/GarethManning/education-agent-skills/skills/formative-assessment-loop-designer/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "outdoor-learning-sequence-designer",
+    "path": "plugins/GarethManning/education-agent-skills/skills/outdoor-learning-sequence-designer/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "criterion-referenced-rubric-generator",
+    "path": "plugins/GarethManning/education-agent-skills/skills/criterion-referenced-rubric-generator/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "disciplinary-ai-literacy-sequence-designer",
+    "path": "plugins/GarethManning/education-agent-skills/skills/disciplinary-ai-literacy-sequence-designer/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "scoping-for-transformative-learning-inquiry",
+    "path": "plugins/GarethManning/education-agent-skills/skills/scoping-for-transformative-learning-inquiry/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "flow-state-condition-designer",
+    "path": "plugins/GarethManning/education-agent-skills/skills/flow-state-condition-designer/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "feedback-quality-analyser",
+    "path": "plugins/GarethManning/education-agent-skills/skills/feedback-quality-analyser/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "ruler-emotional-literacy-sequence",
+    "path": "plugins/GarethManning/education-agent-skills/skills/ruler-emotional-literacy-sequence/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "dispositional-knowledge-assessment-designer",
+    "path": "plugins/GarethManning/education-agent-skills/skills/dispositional-knowledge-assessment-designer/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "leverage-and-response-design",
+    "path": "plugins/GarethManning/education-agent-skills/skills/leverage-and-response-design/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "dilemma-navigation-for-education-design",
+    "path": "plugins/GarethManning/education-agent-skills/skills/dilemma-navigation-for-education-design/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "ai-output-critical-audit-designer",
+    "path": "plugins/GarethManning/education-agent-skills/skills/ai-output-critical-audit-designer/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "developmental-band-translator",
+    "path": "plugins/GarethManning/education-agent-skills/skills/developmental-band-translator/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "perspective-taking-designer",
+    "path": "plugins/GarethManning/education-agent-skills/skills/perspective-taking-designer/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "adaptive-hint-sequence-designer",
+    "path": "plugins/GarethManning/education-agent-skills/skills/adaptive-hint-sequence-designer/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "reading-comprehension-strategy-selector",
+    "path": "plugins/GarethManning/education-agent-skills/skills/reading-comprehension-strategy-selector/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "explain-first-interrogator",
+    "path": "plugins/GarethManning/education-agent-skills/skills/explain-first-interrogator/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "teacher-inquiry-cycle-designer",
+    "path": "plugins/GarethManning/education-agent-skills/skills/teacher-inquiry-cycle-designer/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "assessment-validity-checker",
+    "path": "plugins/GarethManning/education-agent-skills/skills/assessment-validity-checker/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "discussion-protocol-selector",
+    "path": "plugins/GarethManning/education-agent-skills/skills/discussion-protocol-selector/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "self-explanation-prompt-designer",
+    "path": "plugins/GarethManning/education-agent-skills/skills/self-explanation-prompt-designer/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "formative-assessment-technique-selector",
+    "path": "plugins/GarethManning/education-agent-skills/skills/formative-assessment-technique-selector/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "historical-document-set-curator",
+    "path": "plugins/GarethManning/education-agent-skills/skills/historical-document-set-curator/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "coherent-rubric-logic-builder",
+    "path": "plugins/GarethManning/education-agent-skills/skills/coherent-rubric-logic-builder/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "ai-socratic-dialogue-designer",
+    "path": "plugins/GarethManning/education-agent-skills/skills/ai-socratic-dialogue-designer/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "hexagon-complexity-mapper",
+    "path": "plugins/GarethManning/education-agent-skills/skills/hexagon-complexity-mapper/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "think-aloud-script-generator",
+    "path": "plugins/GarethManning/education-agent-skills/skills/think-aloud-script-generator/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "agency-scaffold-generator",
+    "path": "plugins/GarethManning/education-agent-skills/skills/agency-scaffold-generator/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "reggio-documentation-protocol",
+    "path": "plugins/GarethManning/education-agent-skills/skills/reggio-documentation-protocol/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "historical-thinking-assessment-designer",
+    "path": "plugins/GarethManning/education-agent-skills/skills/historical-thinking-assessment-designer/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "udl-options-designer",
+    "path": "plugins/GarethManning/education-agent-skills/skills/udl-options-designer/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "pedagogical-content-knowledge-developer",
+    "path": "plugins/GarethManning/education-agent-skills/skills/pedagogical-content-knowledge-developer/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "seeds-regenerative-inquiry-cycle",
+    "path": "plugins/GarethManning/education-agent-skills/skills/seeds-regenerative-inquiry-cycle/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "unassisted-evidence-checkpoint",
+    "path": "plugins/GarethManning/education-agent-skills/skills/unassisted-evidence-checkpoint/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "interleaving-unit-planner",
+    "path": "plugins/GarethManning/education-agent-skills/skills/interleaving-unit-planner/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "service-learning-project-designer",
+    "path": "plugins/GarethManning/education-agent-skills/skills/service-learning-project-designer/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "place-based-inquiry-anchor",
+    "path": "plugins/GarethManning/education-agent-skills/skills/place-based-inquiry-anchor/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "mental-model-mapper",
+    "path": "plugins/GarethManning/education-agent-skills/skills/mental-model-mapper/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "ubuntu-collective-knowledge-task-designer",
+    "path": "plugins/GarethManning/education-agent-skills/skills/ubuntu-collective-knowledge-task-designer/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "ai-learning-boundary-mapper",
+    "path": "plugins/GarethManning/education-agent-skills/skills/ai-learning-boundary-mapper/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "kud-chart-author",
+    "path": "plugins/GarethManning/education-agent-skills/skills/kud-chart-author/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "language-demand-analyser",
+    "path": "plugins/GarethManning/education-agent-skills/skills/language-demand-analyser/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "weekly-agency-review",
+    "path": "plugins/GarethManning/education-agent-skills/skills/weekly-agency-review/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "cpa-sequence-designer",
+    "path": "plugins/GarethManning/education-agent-skills/skills/cpa-sequence-designer/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "dialogic-teaching-move-generator",
+    "path": "plugins/GarethManning/education-agent-skills/skills/dialogic-teaching-move-generator/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "experiential-learning-cycle-designer",
+    "path": "plugins/GarethManning/education-agent-skills/skills/experiential-learning-cycle-designer/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "sourcing-skill-builder",
+    "path": "plugins/GarethManning/education-agent-skills/skills/sourcing-skill-builder/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "fading-manager",
+    "path": "plugins/GarethManning/education-agent-skills/skills/fading-manager/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "vocabulary-tiering-tool",
+    "path": "plugins/GarethManning/education-agent-skills/skills/vocabulary-tiering-tool/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "disciplinary-writing-scaffold",
+    "path": "plugins/GarethManning/education-agent-skills/skills/disciplinary-writing-scaffold/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "historical-thinking-strategy-modelling-guide",
+    "path": "plugins/GarethManning/education-agent-skills/skills/historical-thinking-strategy-modelling-guide/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "udl-barrier-anticipator",
+    "path": "plugins/GarethManning/education-agent-skills/skills/udl-barrier-anticipator/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "emergent-project-design-scaffold",
+    "path": "plugins/GarethManning/education-agent-skills/skills/emergent-project-design-scaffold/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "three-horizons-learning-transition-mapper",
+    "path": "plugins/GarethManning/education-agent-skills/skills/three-horizons-learning-transition-mapper/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "technological-pedagogical-content-knowledge-developer",
+    "path": "plugins/GarethManning/education-agent-skills/skills/technological-pedagogical-content-knowledge-developer/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "panel-review",
+    "path": "plugins/GarethManning/education-agent-skills/skills/panel-review/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "explicit-instruction-sequence-builder",
+    "path": "plugins/GarethManning/education-agent-skills/skills/explicit-instruction-sequence-builder/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "spaced-practice-scheduler",
+    "path": "plugins/GarethManning/education-agent-skills/skills/spaced-practice-scheduler/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "awe-wonder-experience-designer",
+    "path": "plugins/GarethManning/education-agent-skills/skills/awe-wonder-experience-designer/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "uninterrupted-work-cycle-designer",
+    "path": "plugins/GarethManning/education-agent-skills/skills/uninterrupted-work-cycle-designer/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "competency-framework-translator",
+    "path": "plugins/GarethManning/education-agent-skills/skills/competency-framework-translator/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "variation-theory-task-designer",
+    "path": "plugins/GarethManning/education-agent-skills/skills/variation-theory-task-designer/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "wellbeing-learning-connection-mapper",
+    "path": "plugins/GarethManning/education-agent-skills/skills/wellbeing-learning-connection-mapper/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "error-analysis-protocol",
+    "path": "plugins/GarethManning/education-agent-skills/skills/error-analysis-protocol/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "elaborative-interrogation-generator",
+    "path": "plugins/GarethManning/education-agent-skills/skills/elaborative-interrogation-generator/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "curriculum-crosswalk",
+    "path": "plugins/GarethManning/education-agent-skills/skills/curriculum-crosswalk/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "teach-back-evaluator",
+    "path": "plugins/GarethManning/education-agent-skills/skills/teach-back-evaluator/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "ai-claim-checker",
+    "path": "plugins/GarethManning/education-agent-skills/skills/ai-claim-checker/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "worked-example-fading-designer",
+    "path": "plugins/GarethManning/education-agent-skills/skills/worked-example-fading-designer/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "instructional-coaching-conversation-guide",
+    "path": "plugins/GarethManning/education-agent-skills/skills/instructional-coaching-conversation-guide/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "lesson-study-cycle-designer",
+    "path": "plugins/GarethManning/education-agent-skills/skills/lesson-study-cycle-designer/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "ladder-of-inference-reflection",
+    "path": "plugins/GarethManning/education-agent-skills/skills/ladder-of-inference-reflection/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "critical-thinking-task-designer",
+    "path": "plugins/GarethManning/education-agent-skills/skills/critical-thinking-task-designer/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "agency-circles-for-systems-action",
+    "path": "plugins/GarethManning/education-agent-skills/skills/agency-circles-for-systems-action/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "srl-session-wrapper",
+    "path": "plugins/GarethManning/education-agent-skills/skills/srl-session-wrapper/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "udl-lesson-auditor",
+    "path": "plugins/GarethManning/education-agent-skills/skills/udl-lesson-auditor/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "phenomenon-based-unit-anchor",
+    "path": "plugins/GarethManning/education-agent-skills/skills/phenomenon-based-unit-anchor/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "implementation-intention-designer",
+    "path": "plugins/GarethManning/education-agent-skills/skills/implementation-intention-designer/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "central-historical-question-evaluator",
+    "path": "plugins/GarethManning/education-agent-skills/skills/central-historical-question-evaluator/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "learning-progression-builder",
+    "path": "plugins/GarethManning/education-agent-skills/skills/learning-progression-builder/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "hinge-question-designer",
+    "path": "plugins/GarethManning/education-agent-skills/skills/hinge-question-designer/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "culturally-responsive-teaching-designer",
+    "path": "plugins/GarethManning/education-agent-skills/skills/culturally-responsive-teaching-designer/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "retrieval-practice-generator",
+    "path": "plugins/GarethManning/education-agent-skills/skills/retrieval-practice-generator/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "productive-failure-desirable-difficulty-designer",
+    "path": "plugins/GarethManning/education-agent-skills/skills/productive-failure-desirable-difficulty-designer/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "metacognitive-monitoring-ai-contexts",
+    "path": "plugins/GarethManning/education-agent-skills/skills/metacognitive-monitoring-ai-contexts/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "socratic-questioning-sequence-generator",
+    "path": "plugins/GarethManning/education-agent-skills/skills/socratic-questioning-sequence-generator/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "retrieve-first-gate",
+    "path": "plugins/GarethManning/education-agent-skills/skills/retrieve-first-gate/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "regenerative-project-design-orchestrator",
+    "path": "plugins/GarethManning/education-agent-skills/skills/regenerative-project-design-orchestrator/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "progressive-hint-ladder",
+    "path": "plugins/GarethManning/education-agent-skills/skills/progressive-hint-ladder/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "trauma-informed-practice-designer",
+    "path": "plugins/GarethManning/education-agent-skills/skills/trauma-informed-practice-designer/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "biophilic-learning-environment-designer",
+    "path": "plugins/GarethManning/education-agent-skills/skills/biophilic-learning-environment-designer/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "productive-failure-protocol",
+    "path": "plugins/GarethManning/education-agent-skills/skills/productive-failure-protocol/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "prompt-literacy-sequence-designer",
+    "path": "plugins/GarethManning/education-agent-skills/skills/prompt-literacy-sequence-designer/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "corroboration-skill-builder",
+    "path": "plugins/GarethManning/education-agent-skills/skills/corroboration-skill-builder/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "checking-for-understanding-protocol-designer",
+    "path": "plugins/GarethManning/education-agent-skills/skills/checking-for-understanding-protocol-designer/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "study-strategy-selector",
+    "path": "plugins/GarethManning/education-agent-skills/skills/study-strategy-selector/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "metacognitive-prompt-library",
+    "path": "plugins/GarethManning/education-agent-skills/skills/metacognitive-prompt-library/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "single-point-rubric-designer",
+    "path": "plugins/GarethManning/education-agent-skills/skills/single-point-rubric-designer/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "scaffolded-task-modifier",
+    "path": "plugins/GarethManning/education-agent-skills/skills/scaffolded-task-modifier/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "practice-problem-sequence-designer",
+    "path": "plugins/GarethManning/education-agent-skills/skills/practice-problem-sequence-designer/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "gap-analysis-from-student-work",
+    "path": "plugins/GarethManning/education-agent-skills/skills/gap-analysis-from-student-work/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "argument-structure-scaffold-generator",
+    "path": "plugins/GarethManning/education-agent-skills/skills/argument-structure-scaffold-generator/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "discipline-specific-critical-thinking-task-designer",
+    "path": "plugins/GarethManning/education-agent-skills/skills/discipline-specific-critical-thinking-task-designer/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "reflective-practice-prompt-generator",
+    "path": "plugins/GarethManning/education-agent-skills/skills/reflective-practice-prompt-generator/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "self-determined-project-design-protocol",
+    "path": "plugins/GarethManning/education-agent-skills/skills/self-determined-project-design-protocol/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "learning-target-authoring-guide",
+    "path": "plugins/GarethManning/education-agent-skills/skills/learning-target-authoring-guide/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "prepared-environment-designer",
+    "path": "plugins/GarethManning/education-agent-skills/skills/prepared-environment-designer/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "developmental-band-system-designer",
+    "path": "plugins/GarethManning/education-agent-skills/skills/developmental-band-system-designer/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "scope-and-sequence-designer",
+    "path": "plugins/GarethManning/education-agent-skills/skills/scope-and-sequence-designer/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "media-literacy-deconstruction-protocol",
+    "path": "plugins/GarethManning/education-agent-skills/skills/media-literacy-deconstruction-protocol/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "three-part-lesson-designer",
+    "path": "plugins/GarethManning/education-agent-skills/skills/three-part-lesson-designer/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "ai-expertise-interrogation-designer",
+    "path": "plugins/GarethManning/education-agent-skills/skills/ai-expertise-interrogation-designer/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "document-based-lesson-designer",
+    "path": "plugins/GarethManning/education-agent-skills/skills/document-based-lesson-designer/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "text-complexity-analyser",
+    "path": "plugins/GarethManning/education-agent-skills/skills/text-complexity-analyser/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "mixed-age-learning-task-designer",
+    "path": "plugins/GarethManning/education-agent-skills/skills/mixed-age-learning-task-designer/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "transfer-bridge",
+    "path": "plugins/GarethManning/education-agent-skills/skills/transfer-bridge/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "developmental-progression-synthesis",
+    "path": "plugins/GarethManning/education-agent-skills/skills/developmental-progression-synthesis/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "place-based-curriculum-orchestrator",
+    "path": "plugins/GarethManning/education-agent-skills/skills/place-based-curriculum-orchestrator/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "interdisciplinary-real-world-connection-mapper",
+    "path": "plugins/GarethManning/education-agent-skills/skills/interdisciplinary-real-world-connection-mapper/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "compassionate-systems-awareness-orchestrator",
+    "path": "plugins/GarethManning/education-agent-skills/skills/compassionate-systems-awareness-orchestrator/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "systems-awareness-iceberg",
+    "path": "plugins/GarethManning/education-agent-skills/skills/systems-awareness-iceberg/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "assessment-design-orchestrator",
+    "path": "plugins/GarethManning/education-agent-skills/skills/assessment-design-orchestrator/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "academic-language-sentence-frame-generator",
+    "path": "plugins/GarethManning/education-agent-skills/skills/academic-language-sentence-frame-generator/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "multi-perspective-decision-wheel",
+    "path": "plugins/GarethManning/education-agent-skills/skills/multi-perspective-decision-wheel/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "source-credibility-evaluation-protocol",
+    "path": "plugins/GarethManning/education-agent-skills/skills/source-credibility-evaluation-protocol/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "worked-example-to-problem-solving-transition-designer",
+    "path": "plugins/GarethManning/education-agent-skills/skills/worked-example-to-problem-solving-transition-designer/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "confidence-calibration-check",
+    "path": "plugins/GarethManning/education-agent-skills/skills/confidence-calibration-check/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "erroneous-example-designer",
+    "path": "plugins/GarethManning/education-agent-skills/skills/erroneous-example-designer/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "project-brief-designer",
+    "path": "plugins/GarethManning/education-agent-skills/skills/project-brief-designer/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "kud-knowledge-type-mapper",
+    "path": "plugins/GarethManning/education-agent-skills/skills/kud-knowledge-type-mapper/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "restorative-practice-protocol-designer",
+    "path": "plugins/GarethManning/education-agent-skills/skills/restorative-practice-protocol-designer/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "historical-source-adapter",
+    "path": "plugins/GarethManning/education-agent-skills/skills/historical-source-adapter/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "dual-coding-designer",
+    "path": "plugins/GarethManning/education-agent-skills/skills/dual-coding-designer/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "differentiation-adapter",
+    "path": "plugins/GarethManning/education-agent-skills/skills/differentiation-adapter/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "cross-cultural-task-validity-checker",
+    "path": "plugins/GarethManning/education-agent-skills/skills/cross-cultural-task-validity-checker/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "backwards-design-unit-planner",
+    "path": "plugins/GarethManning/education-agent-skills/skills/backwards-design-unit-planner/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "digital-worked-example-sequence",
+    "path": "plugins/GarethManning/education-agent-skills/skills/digital-worked-example-sequence/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "motivation-diagnostic-task-redesign",
+    "path": "plugins/GarethManning/education-agent-skills/skills/motivation-diagnostic-task-redesign/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "cognitive-load-analyser",
+    "path": "plugins/GarethManning/education-agent-skills/skills/cognitive-load-analyser/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "aspirational-systems-iceberg",
+    "path": "plugins/GarethManning/education-agent-skills/skills/aspirational-systems-iceberg/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "competency-unpacker",
+    "path": "plugins/GarethManning/education-agent-skills/skills/competency-unpacker/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "self-efficacy-builder-sequence",
+    "path": "plugins/GarethManning/education-agent-skills/skills/self-efficacy-builder-sequence/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "ecological-inquiry-anchor-designer",
+    "path": "plugins/GarethManning/education-agent-skills/skills/ecological-inquiry-anchor-designer/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "ai-hallucination-fact-check-protocol",
+    "path": "plugins/GarethManning/education-agent-skills/skills/ai-hallucination-fact-check-protocol/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "stuck-and-error-diagnosis-coach",
+    "path": "plugins/GarethManning/education-agent-skills/skills/stuck-and-error-diagnosis-coach/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "perma-based-lesson-designer",
+    "path": "plugins/GarethManning/education-agent-skills/skills/perma-based-lesson-designer/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "learning-analytics-interpretation-guide",
+    "path": "plugins/GarethManning/education-agent-skills/skills/learning-analytics-interpretation-guide/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "professional-development-session-designer",
+    "path": "plugins/GarethManning/education-agent-skills/skills/professional-development-session-designer/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "inclusive-design-orchestrator",
+    "path": "plugins/GarethManning/education-agent-skills/skills/inclusive-design-orchestrator/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "cognitive-tutoring-architecture-designer",
+    "path": "plugins/GarethManning/education-agent-skills/skills/cognitive-tutoring-architecture-designer/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "ai-facilitated-collaborative-learning-designer",
+    "path": "plugins/GarethManning/education-agent-skills/skills/ai-facilitated-collaborative-learning-designer/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "systems-wellbeing-impact-mapper",
+    "path": "plugins/GarethManning/education-agent-skills/skills/systems-wellbeing-impact-mapper/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "lesson-observation-protocol-designer",
+    "path": "plugins/GarethManning/education-agent-skills/skills/lesson-observation-protocol-designer/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "curriculum-knowledge-architecture-designer",
+    "path": "plugins/GarethManning/education-agent-skills/skills/curriculum-knowledge-architecture-designer/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "belonging-classroom-culture-designer",
+    "path": "plugins/GarethManning/education-agent-skills/skills/belonging-classroom-culture-designer/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "ai-feedback-design-principles",
+    "path": "plugins/GarethManning/education-agent-skills/skills/ai-feedback-design-principles/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "contextualisation-skill-builder",
+    "path": "plugins/GarethManning/education-agent-skills/skills/contextualisation-skill-builder/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "goal-setting-protocol-designer",
+    "path": "plugins/GarethManning/education-agent-skills/skills/goal-setting-protocol-designer/SKILL.md"
+  },
+  {
+    "plugin": "education-agent-skills",
+    "skill": "close-reading-skill-builder",
+    "path": "plugins/GarethManning/education-agent-skills/skills/close-reading-skill-builder/SKILL.md"
+  },
+  {
     "plugin": "eigenheim-market",
     "skill": "berlin-market-data",
     "path": "plugins/magicSEO/eigenheim-mcp/skills/berlin-market-data/SKILL.md"
@@ -13763,6 +14533,11 @@
     "plugin": "groundsocial-skills",
     "skill": "competitor-social-audit",
     "path": "plugins/shivanshmehendiratta/groundsocial-skills/skills/competitor-social-audit/SKILL.md"
+  },
+  {
+    "plugin": "growthrouter",
+    "skill": "growthrouter",
+    "path": "plugins/thoufeekx/growthrouter-codex/skills/growthrouter/SKILL.md"
   },
   {
     "plugin": "hermes-tweet",
@@ -15923,6 +16698,11 @@
     "plugin": "risk-desk",
     "skill": "risk-backtest",
     "path": "plugins/Iman/agent-driven-risk-desk-and-skills/skills/risk-backtest/SKILL.md"
+  },
+  {
+    "plugin": "rockdesk",
+    "skill": "rockd-remote-control",
+    "path": "plugins/rockdesk-io/rockdesk-skill/skills/rockd-remote-control/SKILL.md"
   },
   {
     "plugin": "roomcomm",

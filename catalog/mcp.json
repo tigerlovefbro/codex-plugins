@@ -820,6 +820,13 @@
     "path": "plugins/fxmacrodata/claude-plugin-fxmacrodata/.mcp.json"
   },
   {
+    "plugin": "growthrouter",
+    "servers": [
+      "growthrouter"
+    ],
+    "path": "plugins/thoufeekx/growthrouter-codex/.mcp.json"
+  },
+  {
     "plugin": "host0",
     "servers": [
       "host0"
@@ -1102,6 +1109,13 @@
       "riskdesk"
     ],
     "path": "plugins/Iman/agent-driven-risk-desk-and-skills/.mcp.json"
+  },
+  {
+    "plugin": "rockdesk",
+    "servers": [
+      "rockdesk"
+    ],
+    "path": "plugins/rockdesk-io/rockdesk-skill/.mcp.json"
   },
   {
     "plugin": "roomcomm",

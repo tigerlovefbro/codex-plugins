@@ -1,16 +1,16 @@
 {
   "summary": {
     "schema": 1,
-    "generatedAt": "2026-11-29T11:32:57.554872+00:00",
+    "generatedAt": "2026-11-30T12:58:22.741614+00:00",
     "marketplace": "awesome-codex-plugins",
     "displayName": "Awesome Codex Plugins",
     "totals": {
-      "plugins": 488,
-      "with_skills": 447,
-      "with_mcp": 195,
-      "codex_only": 24
+      "plugins": 489,
+      "with_skills": 449,
+      "with_mcp": 197,
+      "codex_only": 23
     },
-    "skillCount": 3626
+    "skillCount": 3782
   },
   "plugins": [
     {
@@ -325,7 +325,7 @@
       "name": "agent-deck",
       "displayName": "Agent Deck",
       "description": "Decks of MCP tools, keys, and self-improving playbooks that bind per-workspace.",
-      "version": "2.6.3",
+      "version": "2.7.0",
       "category": "Development & Workflow",
       "author": "not-so-fat",
       "repository": "https://github.com/not-so-fat/agent-deck",
@@ -364,7 +364,7 @@
       "name": "agent-guard",
       "displayName": "Agent Guard",
       "description": "Local-by-default, no-telemetry hooks inspect user prompts, supported tool inputs, outputs, and changed files in every enabled Claude Code or Codex session to block or mask secret leaks. Includes opt-in PII filtering and Git/CI backstops.",
-      "version": "3.16.3",
+      "version": "3.16.7",
       "category": "Development & Workflow",
       "author": "Agent Guard contributors",
       "repository": "https://github.com/JeongJaeSoon/agent-guard",
@@ -616,7 +616,7 @@
       "name": "agentops",
       "displayName": "AgentOps",
       "description": "Engineering guidance for coding agents: behavior-driven planning, shared domain language, independent validation, and reusable improvements.",
-      "version": "3.12.1",
+      "version": "3.13.1",
       "category": "Development & Workflow",
       "author": "",
       "repository": "",
@@ -1960,7 +1960,7 @@
       "name": "claude-octopus",
       "displayName": "Claude Octopus",
       "description": "Multi-LLM orchestration with Double Diamond workflows, provider routing, safety gates, and automation. Dispatches to Codex, Antigravity, Cursor CLI, Grok, Copilot, Qwen, Perplexity, OpenRouter, OrcaRouter, Ollama, OpenCode, and Kimi Code from a single plugin.",
-      "version": "11.30.5",
+      "version": "11.31.1",
       "category": "Development & Workflow",
       "author": "nyldn",
       "repository": "https://github.com/nyldn/claude-octopus",
@@ -3190,7 +3190,7 @@
       "name": "codex-attachment-manager",
       "displayName": "Context Attachment Manager",
       "description": "For Codex tasks with many images: earlier images go out as short placeholders instead of being sent again with every message, the model fetches the original back by its ID (also after compaction), and the prompt cache keeps working.",
-      "version": "0.13.2",
+      "version": "0.13.3",
       "category": "Development & Workflow",
       "author": "chipfighter",
       "repository": "https://github.com/chipfighter/context-attachment-manager",
@@ -3864,10 +3864,10 @@
       "name": "dryforge",
       "displayName": "dryforge",
       "description": "Intent to implementation: ready, then go.",
-      "version": "1.3.8",
+      "version": "1.3.11",
       "category": "Development & Workflow",
-      "author": "prekuter",
-      "repository": "https://github.com/prekuter/dryforge",
+      "author": "Dryforge",
+      "repository": "https://github.com/dryforge-ai/dryforge-plugin",
       "license": "Apache-2.0",
       "codexPath": "plugins/prekuter/dryforge",
       "skills": [
@@ -4993,7 +4993,7 @@
       "name": "gitranks-contribute",
       "displayName": "GitRanks Contribute",
       "description": "Your agent fixes open-source issues picked for you. You approve every pull request on gitranks.com.",
-      "version": "0.7.0",
+      "version": "0.7.1",
       "category": "Development & Workflow",
       "author": "GitRanks",
       "repository": "https://github.com/gitranks/contribute",
@@ -5826,7 +5826,7 @@
       "name": "joxo",
       "displayName": "Joxo",
       "description": "Joxo's setup skill: joins this coding agent to your team's Joxo project.",
-      "version": "1.0.8",
+      "version": "1.0.10",
       "category": "Development & Workflow",
       "author": "Joxo",
       "repository": "https://github.com/JoxoAI/joxo",
@@ -6268,7 +6268,7 @@
       "name": "loom",
       "displayName": "ClickHouse Loom",
       "description": "Shared long-term memory and code intelligence for Codex, self-hosted on ClickHouse. MCP tools to save and recall decisions, preferences and corrections across sessions and teammates; lifecycle hooks that capture each session with no model call; a code index that answers where-is, who-calls and blast-radius questions with line-accurate units instead of whole-file reads.",
-      "version": "1.2.69",
+      "version": "1.2.94",
       "category": "Development & Workflow",
       "author": "ClickHouse",
       "repository": "https://github.com/ClickHouse/loom",
@@ -6298,6 +6298,10 @@
         {
           "name": "loom-session",
           "path": "plugins/ClickHouse/loom/skills/loom-session/SKILL.md"
+        },
+        {
+          "name": "loom-setup",
+          "path": "plugins/ClickHouse/loom/skills/loom-setup/SKILL.md"
         },
         {
           "name": "loom-memory",
@@ -6582,7 +6586,7 @@
       "name": "memtomem",
       "displayName": "memtomem",
       "description": "Markdown-first long-term memory shared across your coding agents: one local memtomem store, searchable from Hermes, Claude Code, Codex CLI and Kimi Code.",
-      "version": "0.1.29",
+      "version": "0.1.31",
       "category": "Development & Workflow",
       "author": "memtomem",
       "repository": "https://github.com/memtomem/memtomem",
@@ -6670,7 +6674,7 @@
       "name": "agent-kit",
       "displayName": "Mission Kit",
       "description": "Mission Kit core skills: HITL gates, plan backlog and onboarding, QA, external plan review. The full kit (slash commands, plans, HANDOFF, staging-then-prod git flow) installs with npx @dadado/agent-kit-cli@latest install.",
-      "version": "6.23.0",
+      "version": "6.25.0",
       "category": "Development & Workflow",
       "author": "agent-kit-startup",
       "repository": "https://github.com/agent-kit-startup/agent-kit",
@@ -7081,7 +7085,7 @@
       "name": "nightshift",
       "displayName": "Nightshift",
       "description": "Accountable, time-bounded Codex shifts. Hand it your punch list, or let it research the product and ship complete improvements until quitting time. Progress stays on disk through compaction and resume. The morning is reviewable commits or artifact receipts, per-item token usage and time, a shift log, and the decisions that were made. When you are done reviewing the run, archive it dated so the live session stays lean.",
-      "version": "0.43.0",
+      "version": "0.44.2",
       "category": "Development & Workflow",
       "author": "Orwa Mahmoud",
       "repository": "https://github.com/orwa-mahmoud/nightshift",
@@ -7151,6 +7155,10 @@
         {
           "name": "archive",
           "path": "plugins/orwa-mahmoud/nightshift/skills/archive/SKILL.md"
+        },
+        {
+          "name": "history-cleanup",
+          "path": "plugins/orwa-mahmoud/nightshift/skills/history-cleanup/SKILL.md"
         }
       ],
       "mcpServers": [],
@@ -8325,7 +8333,7 @@
       "name": "repopilot",
       "displayName": "RepoPilot",
       "description": "Snapshot each session and review what the agent changed before it stops: tests it skipped, focused, removed, or weakened, broken local callers, new lint/type suppressions, relaxed CI gates, removed auth checks, and untrusted input reaching SQL, shell, or path sinks. Deterministic and local; requires the repopilot CLI.",
-      "version": "0.28.0",
+      "version": "0.29.0-rc.1",
       "category": "Development & Workflow",
       "author": "Mykyta Stelmashenko",
       "repository": "https://github.com/MykytaStel/repopilot",
@@ -9603,7 +9611,7 @@
       "name": "river-review",
       "displayName": "River Review",
       "description": "Turn review into an organizational judgment asset. Review Judgment as Code for AI-assisted development, delivered as a capability pack for Codex: your team's review criteria as versioned, repo-owned skills (a Skill Registry), driven by a review agent that runs perspective-based reviewer roles (code, security, performance, architecture, testing, adversarial) and verifies findings against the diff so humans keep the high-risk judgment.",
-      "version": "1.139.5",
+      "version": "1.140.0",
       "category": "Development & Workflow",
       "author": "river-review maintainers",
       "repository": "https://github.com/s977043/river-review",
@@ -11087,7 +11095,7 @@
       "name": "supercov",
       "displayName": "Supercov",
       "description": "Coverage, security and code quality for coding agents.",
-      "version": "4.29.19",
+      "version": "4.30.0",
       "category": "Development & Workflow",
       "author": "Supercorp",
       "repository": "https://github.com/supercorp-ai/supercov",
@@ -11249,7 +11257,7 @@
       "name": "design",
       "displayName": "Design",
       "description": "Design skills — UX psychology, visual design, accessibility, and Apple featuring readiness for web, SaaS, and mobile apps",
-      "version": "2.13.0",
+      "version": "2.14.0",
       "category": "Development & Workflow",
       "author": "Tartiner Labs",
       "repository": "https://github.com/tartinerlabs/skills",
@@ -13439,7 +13447,7 @@
       "name": "a1-gallery",
       "displayName": "A1 Gallery",
       "description": "Ground design work in real websites — search 1,100+ live sites by style, font, colour and section, and read the type scale, spacing and palette measured off the page.",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "category": "Tools & Integrations",
       "author": "Bryn Taylor",
       "repository": "https://github.com/a1-gallery/a1-mcp",
@@ -13451,8 +13459,16 @@
           "path": "plugins/a1-gallery/a1-mcp/skills/design-reference/SKILL.md"
         },
         {
+          "name": "a1-setup",
+          "path": "plugins/a1-gallery/a1-mcp/skills/a1-setup/SKILL.md"
+        },
+        {
           "name": "setup",
           "path": "plugins/a1-gallery/a1-mcp/skills/setup/SKILL.md"
+        },
+        {
+          "name": "designing-with-references",
+          "path": "plugins/a1-gallery/a1-mcp/skills/designing-with-references/SKILL.md"
         },
         {
           "name": "section-rebuild",
@@ -13526,7 +13542,7 @@
       "name": "amq-cli",
       "displayName": "Agent Message Queue",
       "description": "Agent Message Queue - file-based inter-agent messaging with co-op mode, cross-project federation, and orchestrator integrations",
-      "version": "0.174.0",
+      "version": "0.183.0",
       "category": "Tools & Integrations",
       "author": "Aviv Sinai",
       "repository": "https://github.com/avivsinai/agent-message-queue",
@@ -13768,8 +13784,8 @@
       "id": "ai-science-tracker",
       "name": "ai-science-tracker",
       "displayName": "AI Science Tracker",
-      "description": "Search a curated catalog of AI-enabled scientific discoveries and AI-found vulnerabilities, each linked to its original source.",
-      "version": "1.3.0",
+      "description": "Search a curated catalog of AI-enabled scientific discoveries, open research questions by field, open math problems solved by AI agents and the global vulnerability dataset, each linked to its original source.",
+      "version": "1.6.0",
       "category": "Tools & Integrations",
       "author": "AI Science Tracker",
       "repository": "https://github.com/marcello-pichini/ai-science-tracker",
@@ -14230,87 +14246,6 @@
       }
     },
     {
-      "id": "b2b-ai-mcp-skills",
-      "name": "b2b-ai-mcp-skills",
-      "displayName": "B2B Market & Lead Intelligence",
-      "description": "15 portable B2B intelligence Agent Skills, zero-key pipelines (Google News URL decoding, UK Gov Tenders, ClinicalTrials.gov, WordPress/Atlassian APIs), n8n/Make blueprints, and optional Apify batch scrapers.",
-      "version": "1.6.0",
-      "category": "Tools & Integrations",
-      "author": "Truong Giang (@truonggiang0111)",
-      "repository": "https://github.com/truonggiang0111/b2b-ai-mcp-skills",
-      "license": "MIT",
-      "codexPath": "plugins/truonggiang0111/b2b-ai-mcp-skills",
-      "skills": [
-        {
-          "name": "app-store-play-bug-spy",
-          "path": "plugins/truonggiang0111/b2b-ai-mcp-skills/skills/app-store-play-bug-spy/SKILL.md"
-        },
-        {
-          "name": "substack-viral-notes-outlier-spy",
-          "path": "plugins/truonggiang0111/b2b-ai-mcp-skills/skills/substack-viral-notes-outlier-spy/SKILL.md"
-        },
-        {
-          "name": "substack-creator-leads",
-          "path": "plugins/truonggiang0111/b2b-ai-mcp-skills/skills/substack-creator-leads/SKILL.md"
-        },
-        {
-          "name": "google-ads-transparency-spy",
-          "path": "plugins/truonggiang0111/b2b-ai-mcp-skills/skills/google-ads-transparency-spy/SKILL.md"
-        },
-        {
-          "name": "seek-au-nz-hiring-signals",
-          "path": "plugins/truonggiang0111/b2b-ai-mcp-skills/skills/seek-au-nz-hiring-signals/SKILL.md"
-        },
-        {
-          "name": "chrome-web-store-spy",
-          "path": "plugins/truonggiang0111/b2b-ai-mcp-skills/skills/chrome-web-store-spy/SKILL.md"
-        },
-        {
-          "name": "reed-uk-hiring-signals",
-          "path": "plugins/truonggiang0111/b2b-ai-mcp-skills/skills/reed-uk-hiring-signals/SKILL.md"
-        },
-        {
-          "name": "google-news-real-url-rag",
-          "path": "plugins/truonggiang0111/b2b-ai-mcp-skills/skills/google-news-real-url-rag/SKILL.md"
-        },
-        {
-          "name": "atlassian-marketplace-b2b-spy",
-          "path": "plugins/truonggiang0111/b2b-ai-mcp-skills/skills/atlassian-marketplace-b2b-spy/SKILL.md"
-        },
-        {
-          "name": "wordpress-plugin-churn-spy",
-          "path": "plugins/truonggiang0111/b2b-ai-mcp-skills/skills/wordpress-plugin-churn-spy/SKILL.md"
-        },
-        {
-          "name": "vscode-cursor-extension-spy",
-          "path": "plugins/truonggiang0111/b2b-ai-mcp-skills/skills/vscode-cursor-extension-spy/SKILL.md"
-        },
-        {
-          "name": "shopify-app-store-churn-spy",
-          "path": "plugins/truonggiang0111/b2b-ai-mcp-skills/skills/shopify-app-store-churn-spy/SKILL.md"
-        },
-        {
-          "name": "uk-gov-tenders-buyer-leads",
-          "path": "plugins/truonggiang0111/b2b-ai-mcp-skills/skills/uk-gov-tenders-buyer-leads/SKILL.md"
-        },
-        {
-          "name": "clinical-trials-biotech-leads",
-          "path": "plugins/truonggiang0111/b2b-ai-mcp-skills/skills/clinical-trials-biotech-leads/SKILL.md"
-        },
-        {
-          "name": "podcast-host-email-sponsor-spy",
-          "path": "plugins/truonggiang0111/b2b-ai-mcp-skills/skills/podcast-host-email-sponsor-spy/SKILL.md"
-        }
-      ],
-      "mcpServers": [],
-      "tools": {
-        "codex": true,
-        "claude": true,
-        "dsh": true,
-        "mcp": false
-      }
-    },
-    {
       "id": "babeldoc-pdf-translate",
       "name": "babeldoc-pdf-translate",
       "displayName": "BabelDOC PDF Translate",
@@ -14423,7 +14358,7 @@
       "name": "bifrost",
       "displayName": "Bifrost",
       "description": "Bifrost — MSP automation platform. Build automation artifacts, migrate legacy Apps, and migrate Rewst automation with private API extraction, planning, testing, and cutover guidance.",
-      "version": "2.0.0",
+      "version": "2.1.0",
       "category": "Tools & Integrations",
       "author": "Jack Musick",
       "repository": "https://github.com/gobifrost/bifrost",
@@ -14489,7 +14424,7 @@
       "name": "bowmark",
       "displayName": "Bowmark",
       "description": "The web as callable functions: search flights across several aggregators, price a part across retailers, and other tasks that only exist behind a live site. The agent reads a typed function library, writes a short script, and Bowmark runs it on the real sites. Bundles the bowmark skill and auto-wires the hosted MCP server.",
-      "version": "4.37.0",
+      "version": "4.37.1",
       "category": "Tools & Integrations",
       "author": "Bowmark AI",
       "repository": "https://github.com/bowmark-ai/plugin",
@@ -15046,7 +14981,7 @@
       "name": "cloudgpu",
       "displayName": "CloudGPU",
       "description": "Compute infrastructure for AI agents: inspect supply, review billing, run jobs and save results.",
-      "version": "0.16.4",
+      "version": "0.16.10",
       "category": "Tools & Integrations",
       "author": "CloudGPU",
       "repository": "https://github.com/cloudgpu-app/cloudgpu-mcp",
@@ -15356,7 +15291,7 @@
       "name": "telegram",
       "displayName": "Codex Telegram",
       "description": "One shared Codex conversation in your terminal and Telegram.",
-      "version": "0.4.38",
+      "version": "0.4.39",
       "category": "Tools & Integrations",
       "author": "Aleksandr",
       "repository": "https://github.com/AXEG0/codex-telegram",
@@ -16502,7 +16437,7 @@
       "name": "dchub",
       "displayName": "DC Hub",
       "description": "DC Hub is the orchestration layer for data center and energy intelligence. Find power. Find land. Find fiber. Find capacity. Call execute_plan first. It also publishes the Data Center Power Index (DCPI). Remote MCP at https://dchub.cloud/mcp.",
-      "version": "2.12.65",
+      "version": "2.12.67",
       "category": "Tools & Integrations",
       "author": "DC Hub",
       "repository": "https://github.com/azmartone67/dchub-mcp-server",
@@ -16551,7 +16486,7 @@
       "name": "deja-vu",
       "displayName": "deja-vu",
       "description": "deja-vu: memory for coding agents from the sessions already on your disk — Claude Code, Codex, Cursor, opencode and forty-nine more — including work from before it was installed.",
-      "version": "0.25.1",
+      "version": "0.25.2",
       "category": "Tools & Integrations",
       "author": "vshulcz",
       "repository": "https://github.com/vshulcz/deja-vu",
@@ -17641,20 +17576,681 @@
     {
       "id": "education-agent-skills",
       "name": "education-agent-skills",
-      "displayName": "Education Agent Skills",
-      "description": "165 evidence-based education skills for curriculum design, lesson planning, assessment, and AI-assisted teaching — built on the Agent Skills open standard.",
-      "version": "2.2.0",
+      "displayName": "Education Agent Skills (Complete Bundle)",
+      "description": "Complete all-in-one bundle containing all 165 skills across all 20 domains (including student-facing Domain 20). Retained for full backwards compatibility with v3.1.0 installs and offline mirrors — everyday educators should prefer educator-toolkit (or optional modular packs) for a ~6x lighter context footprint and strict Student Study Coach separation.",
+      "version": "3.2.0",
       "category": "Tools & Integrations",
-      "author": "",
+      "author": "Gareth Manning",
       "repository": "https://github.com/GarethManning/education-agent-skills",
       "license": "CC-BY-SA-4.0",
       "codexPath": "plugins/GarethManning/education-agent-skills",
-      "skills": [],
+      "skills": [
+        {
+          "name": "individual-spacing-algorithm-explainer",
+          "path": "plugins/GarethManning/education-agent-skills/skills/individual-spacing-algorithm-explainer/SKILL.md"
+        },
+        {
+          "name": "lesson-opening-designer",
+          "path": "plugins/GarethManning/education-agent-skills/skills/lesson-opening-designer/SKILL.md"
+        },
+        {
+          "name": "coverage-audit",
+          "path": "plugins/GarethManning/education-agent-skills/skills/coverage-audit/SKILL.md"
+        },
+        {
+          "name": "sheltered-instruction-lesson-modifier",
+          "path": "plugins/GarethManning/education-agent-skills/skills/sheltered-instruction-lesson-modifier/SKILL.md"
+        },
+        {
+          "name": "self-regulation-scaffold-generator",
+          "path": "plugins/GarethManning/education-agent-skills/skills/self-regulation-scaffold-generator/SKILL.md"
+        },
+        {
+          "name": "intelligent-tutoring-dialogue-designer",
+          "path": "plugins/GarethManning/education-agent-skills/skills/intelligent-tutoring-dialogue-designer/SKILL.md"
+        },
+        {
+          "name": "formative-assessment-loop-designer",
+          "path": "plugins/GarethManning/education-agent-skills/skills/formative-assessment-loop-designer/SKILL.md"
+        },
+        {
+          "name": "outdoor-learning-sequence-designer",
+          "path": "plugins/GarethManning/education-agent-skills/skills/outdoor-learning-sequence-designer/SKILL.md"
+        },
+        {
+          "name": "criterion-referenced-rubric-generator",
+          "path": "plugins/GarethManning/education-agent-skills/skills/criterion-referenced-rubric-generator/SKILL.md"
+        },
+        {
+          "name": "disciplinary-ai-literacy-sequence-designer",
+          "path": "plugins/GarethManning/education-agent-skills/skills/disciplinary-ai-literacy-sequence-designer/SKILL.md"
+        },
+        {
+          "name": "scoping-for-transformative-learning-inquiry",
+          "path": "plugins/GarethManning/education-agent-skills/skills/scoping-for-transformative-learning-inquiry/SKILL.md"
+        },
+        {
+          "name": "flow-state-condition-designer",
+          "path": "plugins/GarethManning/education-agent-skills/skills/flow-state-condition-designer/SKILL.md"
+        },
+        {
+          "name": "feedback-quality-analyser",
+          "path": "plugins/GarethManning/education-agent-skills/skills/feedback-quality-analyser/SKILL.md"
+        },
+        {
+          "name": "ruler-emotional-literacy-sequence",
+          "path": "plugins/GarethManning/education-agent-skills/skills/ruler-emotional-literacy-sequence/SKILL.md"
+        },
+        {
+          "name": "dispositional-knowledge-assessment-designer",
+          "path": "plugins/GarethManning/education-agent-skills/skills/dispositional-knowledge-assessment-designer/SKILL.md"
+        },
+        {
+          "name": "leverage-and-response-design",
+          "path": "plugins/GarethManning/education-agent-skills/skills/leverage-and-response-design/SKILL.md"
+        },
+        {
+          "name": "dilemma-navigation-for-education-design",
+          "path": "plugins/GarethManning/education-agent-skills/skills/dilemma-navigation-for-education-design/SKILL.md"
+        },
+        {
+          "name": "ai-output-critical-audit-designer",
+          "path": "plugins/GarethManning/education-agent-skills/skills/ai-output-critical-audit-designer/SKILL.md"
+        },
+        {
+          "name": "developmental-band-translator",
+          "path": "plugins/GarethManning/education-agent-skills/skills/developmental-band-translator/SKILL.md"
+        },
+        {
+          "name": "perspective-taking-designer",
+          "path": "plugins/GarethManning/education-agent-skills/skills/perspective-taking-designer/SKILL.md"
+        },
+        {
+          "name": "adaptive-hint-sequence-designer",
+          "path": "plugins/GarethManning/education-agent-skills/skills/adaptive-hint-sequence-designer/SKILL.md"
+        },
+        {
+          "name": "reading-comprehension-strategy-selector",
+          "path": "plugins/GarethManning/education-agent-skills/skills/reading-comprehension-strategy-selector/SKILL.md"
+        },
+        {
+          "name": "explain-first-interrogator",
+          "path": "plugins/GarethManning/education-agent-skills/skills/explain-first-interrogator/SKILL.md"
+        },
+        {
+          "name": "teacher-inquiry-cycle-designer",
+          "path": "plugins/GarethManning/education-agent-skills/skills/teacher-inquiry-cycle-designer/SKILL.md"
+        },
+        {
+          "name": "assessment-validity-checker",
+          "path": "plugins/GarethManning/education-agent-skills/skills/assessment-validity-checker/SKILL.md"
+        },
+        {
+          "name": "discussion-protocol-selector",
+          "path": "plugins/GarethManning/education-agent-skills/skills/discussion-protocol-selector/SKILL.md"
+        },
+        {
+          "name": "self-explanation-prompt-designer",
+          "path": "plugins/GarethManning/education-agent-skills/skills/self-explanation-prompt-designer/SKILL.md"
+        },
+        {
+          "name": "formative-assessment-technique-selector",
+          "path": "plugins/GarethManning/education-agent-skills/skills/formative-assessment-technique-selector/SKILL.md"
+        },
+        {
+          "name": "historical-document-set-curator",
+          "path": "plugins/GarethManning/education-agent-skills/skills/historical-document-set-curator/SKILL.md"
+        },
+        {
+          "name": "coherent-rubric-logic-builder",
+          "path": "plugins/GarethManning/education-agent-skills/skills/coherent-rubric-logic-builder/SKILL.md"
+        },
+        {
+          "name": "ai-socratic-dialogue-designer",
+          "path": "plugins/GarethManning/education-agent-skills/skills/ai-socratic-dialogue-designer/SKILL.md"
+        },
+        {
+          "name": "hexagon-complexity-mapper",
+          "path": "plugins/GarethManning/education-agent-skills/skills/hexagon-complexity-mapper/SKILL.md"
+        },
+        {
+          "name": "think-aloud-script-generator",
+          "path": "plugins/GarethManning/education-agent-skills/skills/think-aloud-script-generator/SKILL.md"
+        },
+        {
+          "name": "agency-scaffold-generator",
+          "path": "plugins/GarethManning/education-agent-skills/skills/agency-scaffold-generator/SKILL.md"
+        },
+        {
+          "name": "reggio-documentation-protocol",
+          "path": "plugins/GarethManning/education-agent-skills/skills/reggio-documentation-protocol/SKILL.md"
+        },
+        {
+          "name": "historical-thinking-assessment-designer",
+          "path": "plugins/GarethManning/education-agent-skills/skills/historical-thinking-assessment-designer/SKILL.md"
+        },
+        {
+          "name": "udl-options-designer",
+          "path": "plugins/GarethManning/education-agent-skills/skills/udl-options-designer/SKILL.md"
+        },
+        {
+          "name": "pedagogical-content-knowledge-developer",
+          "path": "plugins/GarethManning/education-agent-skills/skills/pedagogical-content-knowledge-developer/SKILL.md"
+        },
+        {
+          "name": "seeds-regenerative-inquiry-cycle",
+          "path": "plugins/GarethManning/education-agent-skills/skills/seeds-regenerative-inquiry-cycle/SKILL.md"
+        },
+        {
+          "name": "unassisted-evidence-checkpoint",
+          "path": "plugins/GarethManning/education-agent-skills/skills/unassisted-evidence-checkpoint/SKILL.md"
+        },
+        {
+          "name": "interleaving-unit-planner",
+          "path": "plugins/GarethManning/education-agent-skills/skills/interleaving-unit-planner/SKILL.md"
+        },
+        {
+          "name": "service-learning-project-designer",
+          "path": "plugins/GarethManning/education-agent-skills/skills/service-learning-project-designer/SKILL.md"
+        },
+        {
+          "name": "place-based-inquiry-anchor",
+          "path": "plugins/GarethManning/education-agent-skills/skills/place-based-inquiry-anchor/SKILL.md"
+        },
+        {
+          "name": "mental-model-mapper",
+          "path": "plugins/GarethManning/education-agent-skills/skills/mental-model-mapper/SKILL.md"
+        },
+        {
+          "name": "ubuntu-collective-knowledge-task-designer",
+          "path": "plugins/GarethManning/education-agent-skills/skills/ubuntu-collective-knowledge-task-designer/SKILL.md"
+        },
+        {
+          "name": "ai-learning-boundary-mapper",
+          "path": "plugins/GarethManning/education-agent-skills/skills/ai-learning-boundary-mapper/SKILL.md"
+        },
+        {
+          "name": "kud-chart-author",
+          "path": "plugins/GarethManning/education-agent-skills/skills/kud-chart-author/SKILL.md"
+        },
+        {
+          "name": "language-demand-analyser",
+          "path": "plugins/GarethManning/education-agent-skills/skills/language-demand-analyser/SKILL.md"
+        },
+        {
+          "name": "weekly-agency-review",
+          "path": "plugins/GarethManning/education-agent-skills/skills/weekly-agency-review/SKILL.md"
+        },
+        {
+          "name": "cpa-sequence-designer",
+          "path": "plugins/GarethManning/education-agent-skills/skills/cpa-sequence-designer/SKILL.md"
+        },
+        {
+          "name": "dialogic-teaching-move-generator",
+          "path": "plugins/GarethManning/education-agent-skills/skills/dialogic-teaching-move-generator/SKILL.md"
+        },
+        {
+          "name": "experiential-learning-cycle-designer",
+          "path": "plugins/GarethManning/education-agent-skills/skills/experiential-learning-cycle-designer/SKILL.md"
+        },
+        {
+          "name": "sourcing-skill-builder",
+          "path": "plugins/GarethManning/education-agent-skills/skills/sourcing-skill-builder/SKILL.md"
+        },
+        {
+          "name": "fading-manager",
+          "path": "plugins/GarethManning/education-agent-skills/skills/fading-manager/SKILL.md"
+        },
+        {
+          "name": "vocabulary-tiering-tool",
+          "path": "plugins/GarethManning/education-agent-skills/skills/vocabulary-tiering-tool/SKILL.md"
+        },
+        {
+          "name": "disciplinary-writing-scaffold",
+          "path": "plugins/GarethManning/education-agent-skills/skills/disciplinary-writing-scaffold/SKILL.md"
+        },
+        {
+          "name": "historical-thinking-strategy-modelling-guide",
+          "path": "plugins/GarethManning/education-agent-skills/skills/historical-thinking-strategy-modelling-guide/SKILL.md"
+        },
+        {
+          "name": "udl-barrier-anticipator",
+          "path": "plugins/GarethManning/education-agent-skills/skills/udl-barrier-anticipator/SKILL.md"
+        },
+        {
+          "name": "emergent-project-design-scaffold",
+          "path": "plugins/GarethManning/education-agent-skills/skills/emergent-project-design-scaffold/SKILL.md"
+        },
+        {
+          "name": "three-horizons-learning-transition-mapper",
+          "path": "plugins/GarethManning/education-agent-skills/skills/three-horizons-learning-transition-mapper/SKILL.md"
+        },
+        {
+          "name": "technological-pedagogical-content-knowledge-developer",
+          "path": "plugins/GarethManning/education-agent-skills/skills/technological-pedagogical-content-knowledge-developer/SKILL.md"
+        },
+        {
+          "name": "panel-review",
+          "path": "plugins/GarethManning/education-agent-skills/skills/panel-review/SKILL.md"
+        },
+        {
+          "name": "explicit-instruction-sequence-builder",
+          "path": "plugins/GarethManning/education-agent-skills/skills/explicit-instruction-sequence-builder/SKILL.md"
+        },
+        {
+          "name": "spaced-practice-scheduler",
+          "path": "plugins/GarethManning/education-agent-skills/skills/spaced-practice-scheduler/SKILL.md"
+        },
+        {
+          "name": "awe-wonder-experience-designer",
+          "path": "plugins/GarethManning/education-agent-skills/skills/awe-wonder-experience-designer/SKILL.md"
+        },
+        {
+          "name": "uninterrupted-work-cycle-designer",
+          "path": "plugins/GarethManning/education-agent-skills/skills/uninterrupted-work-cycle-designer/SKILL.md"
+        },
+        {
+          "name": "competency-framework-translator",
+          "path": "plugins/GarethManning/education-agent-skills/skills/competency-framework-translator/SKILL.md"
+        },
+        {
+          "name": "variation-theory-task-designer",
+          "path": "plugins/GarethManning/education-agent-skills/skills/variation-theory-task-designer/SKILL.md"
+        },
+        {
+          "name": "wellbeing-learning-connection-mapper",
+          "path": "plugins/GarethManning/education-agent-skills/skills/wellbeing-learning-connection-mapper/SKILL.md"
+        },
+        {
+          "name": "error-analysis-protocol",
+          "path": "plugins/GarethManning/education-agent-skills/skills/error-analysis-protocol/SKILL.md"
+        },
+        {
+          "name": "elaborative-interrogation-generator",
+          "path": "plugins/GarethManning/education-agent-skills/skills/elaborative-interrogation-generator/SKILL.md"
+        },
+        {
+          "name": "curriculum-crosswalk",
+          "path": "plugins/GarethManning/education-agent-skills/skills/curriculum-crosswalk/SKILL.md"
+        },
+        {
+          "name": "teach-back-evaluator",
+          "path": "plugins/GarethManning/education-agent-skills/skills/teach-back-evaluator/SKILL.md"
+        },
+        {
+          "name": "ai-claim-checker",
+          "path": "plugins/GarethManning/education-agent-skills/skills/ai-claim-checker/SKILL.md"
+        },
+        {
+          "name": "worked-example-fading-designer",
+          "path": "plugins/GarethManning/education-agent-skills/skills/worked-example-fading-designer/SKILL.md"
+        },
+        {
+          "name": "instructional-coaching-conversation-guide",
+          "path": "plugins/GarethManning/education-agent-skills/skills/instructional-coaching-conversation-guide/SKILL.md"
+        },
+        {
+          "name": "lesson-study-cycle-designer",
+          "path": "plugins/GarethManning/education-agent-skills/skills/lesson-study-cycle-designer/SKILL.md"
+        },
+        {
+          "name": "ladder-of-inference-reflection",
+          "path": "plugins/GarethManning/education-agent-skills/skills/ladder-of-inference-reflection/SKILL.md"
+        },
+        {
+          "name": "critical-thinking-task-designer",
+          "path": "plugins/GarethManning/education-agent-skills/skills/critical-thinking-task-designer/SKILL.md"
+        },
+        {
+          "name": "agency-circles-for-systems-action",
+          "path": "plugins/GarethManning/education-agent-skills/skills/agency-circles-for-systems-action/SKILL.md"
+        },
+        {
+          "name": "srl-session-wrapper",
+          "path": "plugins/GarethManning/education-agent-skills/skills/srl-session-wrapper/SKILL.md"
+        },
+        {
+          "name": "udl-lesson-auditor",
+          "path": "plugins/GarethManning/education-agent-skills/skills/udl-lesson-auditor/SKILL.md"
+        },
+        {
+          "name": "phenomenon-based-unit-anchor",
+          "path": "plugins/GarethManning/education-agent-skills/skills/phenomenon-based-unit-anchor/SKILL.md"
+        },
+        {
+          "name": "implementation-intention-designer",
+          "path": "plugins/GarethManning/education-agent-skills/skills/implementation-intention-designer/SKILL.md"
+        },
+        {
+          "name": "central-historical-question-evaluator",
+          "path": "plugins/GarethManning/education-agent-skills/skills/central-historical-question-evaluator/SKILL.md"
+        },
+        {
+          "name": "learning-progression-builder",
+          "path": "plugins/GarethManning/education-agent-skills/skills/learning-progression-builder/SKILL.md"
+        },
+        {
+          "name": "hinge-question-designer",
+          "path": "plugins/GarethManning/education-agent-skills/skills/hinge-question-designer/SKILL.md"
+        },
+        {
+          "name": "culturally-responsive-teaching-designer",
+          "path": "plugins/GarethManning/education-agent-skills/skills/culturally-responsive-teaching-designer/SKILL.md"
+        },
+        {
+          "name": "retrieval-practice-generator",
+          "path": "plugins/GarethManning/education-agent-skills/skills/retrieval-practice-generator/SKILL.md"
+        },
+        {
+          "name": "productive-failure-desirable-difficulty-designer",
+          "path": "plugins/GarethManning/education-agent-skills/skills/productive-failure-desirable-difficulty-designer/SKILL.md"
+        },
+        {
+          "name": "metacognitive-monitoring-ai-contexts",
+          "path": "plugins/GarethManning/education-agent-skills/skills/metacognitive-monitoring-ai-contexts/SKILL.md"
+        },
+        {
+          "name": "socratic-questioning-sequence-generator",
+          "path": "plugins/GarethManning/education-agent-skills/skills/socratic-questioning-sequence-generator/SKILL.md"
+        },
+        {
+          "name": "retrieve-first-gate",
+          "path": "plugins/GarethManning/education-agent-skills/skills/retrieve-first-gate/SKILL.md"
+        },
+        {
+          "name": "regenerative-project-design-orchestrator",
+          "path": "plugins/GarethManning/education-agent-skills/skills/regenerative-project-design-orchestrator/SKILL.md"
+        },
+        {
+          "name": "progressive-hint-ladder",
+          "path": "plugins/GarethManning/education-agent-skills/skills/progressive-hint-ladder/SKILL.md"
+        },
+        {
+          "name": "trauma-informed-practice-designer",
+          "path": "plugins/GarethManning/education-agent-skills/skills/trauma-informed-practice-designer/SKILL.md"
+        },
+        {
+          "name": "biophilic-learning-environment-designer",
+          "path": "plugins/GarethManning/education-agent-skills/skills/biophilic-learning-environment-designer/SKILL.md"
+        },
+        {
+          "name": "productive-failure-protocol",
+          "path": "plugins/GarethManning/education-agent-skills/skills/productive-failure-protocol/SKILL.md"
+        },
+        {
+          "name": "prompt-literacy-sequence-designer",
+          "path": "plugins/GarethManning/education-agent-skills/skills/prompt-literacy-sequence-designer/SKILL.md"
+        },
+        {
+          "name": "corroboration-skill-builder",
+          "path": "plugins/GarethManning/education-agent-skills/skills/corroboration-skill-builder/SKILL.md"
+        },
+        {
+          "name": "checking-for-understanding-protocol-designer",
+          "path": "plugins/GarethManning/education-agent-skills/skills/checking-for-understanding-protocol-designer/SKILL.md"
+        },
+        {
+          "name": "study-strategy-selector",
+          "path": "plugins/GarethManning/education-agent-skills/skills/study-strategy-selector/SKILL.md"
+        },
+        {
+          "name": "metacognitive-prompt-library",
+          "path": "plugins/GarethManning/education-agent-skills/skills/metacognitive-prompt-library/SKILL.md"
+        },
+        {
+          "name": "single-point-rubric-designer",
+          "path": "plugins/GarethManning/education-agent-skills/skills/single-point-rubric-designer/SKILL.md"
+        },
+        {
+          "name": "scaffolded-task-modifier",
+          "path": "plugins/GarethManning/education-agent-skills/skills/scaffolded-task-modifier/SKILL.md"
+        },
+        {
+          "name": "practice-problem-sequence-designer",
+          "path": "plugins/GarethManning/education-agent-skills/skills/practice-problem-sequence-designer/SKILL.md"
+        },
+        {
+          "name": "gap-analysis-from-student-work",
+          "path": "plugins/GarethManning/education-agent-skills/skills/gap-analysis-from-student-work/SKILL.md"
+        },
+        {
+          "name": "argument-structure-scaffold-generator",
+          "path": "plugins/GarethManning/education-agent-skills/skills/argument-structure-scaffold-generator/SKILL.md"
+        },
+        {
+          "name": "discipline-specific-critical-thinking-task-designer",
+          "path": "plugins/GarethManning/education-agent-skills/skills/discipline-specific-critical-thinking-task-designer/SKILL.md"
+        },
+        {
+          "name": "reflective-practice-prompt-generator",
+          "path": "plugins/GarethManning/education-agent-skills/skills/reflective-practice-prompt-generator/SKILL.md"
+        },
+        {
+          "name": "self-determined-project-design-protocol",
+          "path": "plugins/GarethManning/education-agent-skills/skills/self-determined-project-design-protocol/SKILL.md"
+        },
+        {
+          "name": "learning-target-authoring-guide",
+          "path": "plugins/GarethManning/education-agent-skills/skills/learning-target-authoring-guide/SKILL.md"
+        },
+        {
+          "name": "prepared-environment-designer",
+          "path": "plugins/GarethManning/education-agent-skills/skills/prepared-environment-designer/SKILL.md"
+        },
+        {
+          "name": "developmental-band-system-designer",
+          "path": "plugins/GarethManning/education-agent-skills/skills/developmental-band-system-designer/SKILL.md"
+        },
+        {
+          "name": "scope-and-sequence-designer",
+          "path": "plugins/GarethManning/education-agent-skills/skills/scope-and-sequence-designer/SKILL.md"
+        },
+        {
+          "name": "media-literacy-deconstruction-protocol",
+          "path": "plugins/GarethManning/education-agent-skills/skills/media-literacy-deconstruction-protocol/SKILL.md"
+        },
+        {
+          "name": "three-part-lesson-designer",
+          "path": "plugins/GarethManning/education-agent-skills/skills/three-part-lesson-designer/SKILL.md"
+        },
+        {
+          "name": "ai-expertise-interrogation-designer",
+          "path": "plugins/GarethManning/education-agent-skills/skills/ai-expertise-interrogation-designer/SKILL.md"
+        },
+        {
+          "name": "document-based-lesson-designer",
+          "path": "plugins/GarethManning/education-agent-skills/skills/document-based-lesson-designer/SKILL.md"
+        },
+        {
+          "name": "text-complexity-analyser",
+          "path": "plugins/GarethManning/education-agent-skills/skills/text-complexity-analyser/SKILL.md"
+        },
+        {
+          "name": "mixed-age-learning-task-designer",
+          "path": "plugins/GarethManning/education-agent-skills/skills/mixed-age-learning-task-designer/SKILL.md"
+        },
+        {
+          "name": "transfer-bridge",
+          "path": "plugins/GarethManning/education-agent-skills/skills/transfer-bridge/SKILL.md"
+        },
+        {
+          "name": "developmental-progression-synthesis",
+          "path": "plugins/GarethManning/education-agent-skills/skills/developmental-progression-synthesis/SKILL.md"
+        },
+        {
+          "name": "place-based-curriculum-orchestrator",
+          "path": "plugins/GarethManning/education-agent-skills/skills/place-based-curriculum-orchestrator/SKILL.md"
+        },
+        {
+          "name": "interdisciplinary-real-world-connection-mapper",
+          "path": "plugins/GarethManning/education-agent-skills/skills/interdisciplinary-real-world-connection-mapper/SKILL.md"
+        },
+        {
+          "name": "compassionate-systems-awareness-orchestrator",
+          "path": "plugins/GarethManning/education-agent-skills/skills/compassionate-systems-awareness-orchestrator/SKILL.md"
+        },
+        {
+          "name": "systems-awareness-iceberg",
+          "path": "plugins/GarethManning/education-agent-skills/skills/systems-awareness-iceberg/SKILL.md"
+        },
+        {
+          "name": "assessment-design-orchestrator",
+          "path": "plugins/GarethManning/education-agent-skills/skills/assessment-design-orchestrator/SKILL.md"
+        },
+        {
+          "name": "academic-language-sentence-frame-generator",
+          "path": "plugins/GarethManning/education-agent-skills/skills/academic-language-sentence-frame-generator/SKILL.md"
+        },
+        {
+          "name": "multi-perspective-decision-wheel",
+          "path": "plugins/GarethManning/education-agent-skills/skills/multi-perspective-decision-wheel/SKILL.md"
+        },
+        {
+          "name": "source-credibility-evaluation-protocol",
+          "path": "plugins/GarethManning/education-agent-skills/skills/source-credibility-evaluation-protocol/SKILL.md"
+        },
+        {
+          "name": "worked-example-to-problem-solving-transition-designer",
+          "path": "plugins/GarethManning/education-agent-skills/skills/worked-example-to-problem-solving-transition-designer/SKILL.md"
+        },
+        {
+          "name": "confidence-calibration-check",
+          "path": "plugins/GarethManning/education-agent-skills/skills/confidence-calibration-check/SKILL.md"
+        },
+        {
+          "name": "erroneous-example-designer",
+          "path": "plugins/GarethManning/education-agent-skills/skills/erroneous-example-designer/SKILL.md"
+        },
+        {
+          "name": "project-brief-designer",
+          "path": "plugins/GarethManning/education-agent-skills/skills/project-brief-designer/SKILL.md"
+        },
+        {
+          "name": "kud-knowledge-type-mapper",
+          "path": "plugins/GarethManning/education-agent-skills/skills/kud-knowledge-type-mapper/SKILL.md"
+        },
+        {
+          "name": "restorative-practice-protocol-designer",
+          "path": "plugins/GarethManning/education-agent-skills/skills/restorative-practice-protocol-designer/SKILL.md"
+        },
+        {
+          "name": "historical-source-adapter",
+          "path": "plugins/GarethManning/education-agent-skills/skills/historical-source-adapter/SKILL.md"
+        },
+        {
+          "name": "dual-coding-designer",
+          "path": "plugins/GarethManning/education-agent-skills/skills/dual-coding-designer/SKILL.md"
+        },
+        {
+          "name": "differentiation-adapter",
+          "path": "plugins/GarethManning/education-agent-skills/skills/differentiation-adapter/SKILL.md"
+        },
+        {
+          "name": "cross-cultural-task-validity-checker",
+          "path": "plugins/GarethManning/education-agent-skills/skills/cross-cultural-task-validity-checker/SKILL.md"
+        },
+        {
+          "name": "backwards-design-unit-planner",
+          "path": "plugins/GarethManning/education-agent-skills/skills/backwards-design-unit-planner/SKILL.md"
+        },
+        {
+          "name": "digital-worked-example-sequence",
+          "path": "plugins/GarethManning/education-agent-skills/skills/digital-worked-example-sequence/SKILL.md"
+        },
+        {
+          "name": "motivation-diagnostic-task-redesign",
+          "path": "plugins/GarethManning/education-agent-skills/skills/motivation-diagnostic-task-redesign/SKILL.md"
+        },
+        {
+          "name": "cognitive-load-analyser",
+          "path": "plugins/GarethManning/education-agent-skills/skills/cognitive-load-analyser/SKILL.md"
+        },
+        {
+          "name": "aspirational-systems-iceberg",
+          "path": "plugins/GarethManning/education-agent-skills/skills/aspirational-systems-iceberg/SKILL.md"
+        },
+        {
+          "name": "competency-unpacker",
+          "path": "plugins/GarethManning/education-agent-skills/skills/competency-unpacker/SKILL.md"
+        },
+        {
+          "name": "self-efficacy-builder-sequence",
+          "path": "plugins/GarethManning/education-agent-skills/skills/self-efficacy-builder-sequence/SKILL.md"
+        },
+        {
+          "name": "ecological-inquiry-anchor-designer",
+          "path": "plugins/GarethManning/education-agent-skills/skills/ecological-inquiry-anchor-designer/SKILL.md"
+        },
+        {
+          "name": "ai-hallucination-fact-check-protocol",
+          "path": "plugins/GarethManning/education-agent-skills/skills/ai-hallucination-fact-check-protocol/SKILL.md"
+        },
+        {
+          "name": "stuck-and-error-diagnosis-coach",
+          "path": "plugins/GarethManning/education-agent-skills/skills/stuck-and-error-diagnosis-coach/SKILL.md"
+        },
+        {
+          "name": "perma-based-lesson-designer",
+          "path": "plugins/GarethManning/education-agent-skills/skills/perma-based-lesson-designer/SKILL.md"
+        },
+        {
+          "name": "learning-analytics-interpretation-guide",
+          "path": "plugins/GarethManning/education-agent-skills/skills/learning-analytics-interpretation-guide/SKILL.md"
+        },
+        {
+          "name": "professional-development-session-designer",
+          "path": "plugins/GarethManning/education-agent-skills/skills/professional-development-session-designer/SKILL.md"
+        },
+        {
+          "name": "inclusive-design-orchestrator",
+          "path": "plugins/GarethManning/education-agent-skills/skills/inclusive-design-orchestrator/SKILL.md"
+        },
+        {
+          "name": "cognitive-tutoring-architecture-designer",
+          "path": "plugins/GarethManning/education-agent-skills/skills/cognitive-tutoring-architecture-designer/SKILL.md"
+        },
+        {
+          "name": "ai-facilitated-collaborative-learning-designer",
+          "path": "plugins/GarethManning/education-agent-skills/skills/ai-facilitated-collaborative-learning-designer/SKILL.md"
+        },
+        {
+          "name": "systems-wellbeing-impact-mapper",
+          "path": "plugins/GarethManning/education-agent-skills/skills/systems-wellbeing-impact-mapper/SKILL.md"
+        },
+        {
+          "name": "lesson-observation-protocol-designer",
+          "path": "plugins/GarethManning/education-agent-skills/skills/lesson-observation-protocol-designer/SKILL.md"
+        },
+        {
+          "name": "curriculum-knowledge-architecture-designer",
+          "path": "plugins/GarethManning/education-agent-skills/skills/curriculum-knowledge-architecture-designer/SKILL.md"
+        },
+        {
+          "name": "belonging-classroom-culture-designer",
+          "path": "plugins/GarethManning/education-agent-skills/skills/belonging-classroom-culture-designer/SKILL.md"
+        },
+        {
+          "name": "ai-feedback-design-principles",
+          "path": "plugins/GarethManning/education-agent-skills/skills/ai-feedback-design-principles/SKILL.md"
+        },
+        {
+          "name": "contextualisation-skill-builder",
+          "path": "plugins/GarethManning/education-agent-skills/skills/contextualisation-skill-builder/SKILL.md"
+        },
+        {
+          "name": "goal-setting-protocol-designer",
+          "path": "plugins/GarethManning/education-agent-skills/skills/goal-setting-protocol-designer/SKILL.md"
+        },
+        {
+          "name": "close-reading-skill-builder",
+          "path": "plugins/GarethManning/education-agent-skills/skills/close-reading-skill-builder/SKILL.md"
+        }
+      ],
       "mcpServers": [],
       "tools": {
         "codex": true,
-        "claude": false,
-        "dsh": false,
+        "claude": true,
+        "dsh": true,
         "mcp": false
       }
     },
@@ -18290,6 +18886,33 @@
       }
     },
     {
+      "id": "growthrouter",
+      "name": "growthrouter",
+      "displayName": "GrowthRouter",
+      "description": "Find people asking for what you built on Reddit, X, Hacker News, YouTube, forums and Google, and draft replies you send yourself.",
+      "version": "0.3.0",
+      "category": "Tools & Integrations",
+      "author": "GrowthRouter",
+      "repository": "https://github.com/thoufeekx/growthrouter-codex",
+      "license": "MIT",
+      "codexPath": "plugins/thoufeekx/growthrouter-codex",
+      "skills": [
+        {
+          "name": "growthrouter",
+          "path": "plugins/thoufeekx/growthrouter-codex/skills/growthrouter/SKILL.md"
+        }
+      ],
+      "mcpServers": [
+        "growthrouter"
+      ],
+      "tools": {
+        "codex": true,
+        "claude": true,
+        "dsh": true,
+        "mcp": true
+      }
+    },
+    {
       "id": "hermes-tweet",
       "name": "hermes-tweet",
       "displayName": "Hermes Tweet",
@@ -18490,7 +19113,7 @@
       "name": "job-agent",
       "displayName": "job-agent",
       "description": "Open-source job-search skills: find and score roles, tailor your résumé, apply on company sites the way you set it (your agent submits, or stops at Submit for you), work a to-apply list on a daily schedule, track applications and prep for interviews. Uses the TrueInterview MCP for live jobs, real interview data and your saved records when you sign in, and your own local files when you don't.",
-      "version": "0.4.0",
+      "version": "0.4.2",
       "category": "Tools & Integrations",
       "author": "job-agent contributors",
       "repository": "https://github.com/kevin-2023-code/job-agent",
@@ -20674,9 +21297,9 @@
     {
       "id": "osmo",
       "name": "osmo",
-      "displayName": "OsmO Phone Calls & AI Receptionist",
-      "description": "OsmO's AI makes real phone calls for you and answers calls to your number as your AI phone receptionist (answering service). Calls: find a business or a company's customer-care number, call it (or up to 5 numbers at once), book, reschedule or cancel, ask about hours, prices or stock, get through phone menus, wait on hold and pass on a message; then get the outcome, summary, transcript and a recording link. In apps that show cards (such as Claude) a live call card follows each call (up to 5 calls together in one card) with Call again and Schedule buttons; in Claude and ChatGPT a short call's result comes back in the same turn; scheduled calls use your own time zone. Every call is confirmed by you first. Receptionist: see who called and what they wanted, pause the AI, choose who is put through live, edit VIP and block lists and caller rules, switch the assistant or its language (English or Hindi), and read bookings, Facts and connection status. Sign in with your phone number; no API key. 50 free credits for new users in the US, Canada, UK and Australia (an answered call uses 3; unanswered calls are free) call businesses and toll-free numbers; calling your contacts, calling back callers, scheduling calls and the receptionist need an OsmO app plan.",
-      "version": "1.7.1",
+      "displayName": "OsmO Phone Calls",
+      "description": "OsmO's AI makes real phone calls for you and answers calls to your number as your AI phone receptionist (answering service). Calls: call any valid number, including a business, a person, a helpline or a company's customer-care number (or up to 5 at once), book, reschedule or cancel, ask about hours, prices or stock, get through phone menus, wait on hold and pass on a message; then get the outcome, summary, transcript and a recording link. In apps that show cards (such as Claude) a live call card follows each call (up to 5 calls together in one card) with Call again and Schedule buttons; in Claude and ChatGPT a short call's result comes back in the same turn; scheduled calls use your own time zone. OsmO dials as soon as you ask, and Keep going is on unless you turn it off (ChatGPT's current listing still asks you to confirm). Receptionist: see who called and what they wanted, pause the AI, choose who is put through live, edit VIP and block lists and caller rules, switch the assistant or its language (English or Hindi), and read bookings, Facts and connection status. Sign in with your phone number; no API key. Free web credits: a business or toll-free number uses 3 credits when it connects, any other number uses 6, and calls that do not connect are free. Up to 5 different non-business numbers a day.",
+      "version": "1.7.2",
       "category": "Tools & Integrations",
       "author": "OsmO AI",
       "repository": "https://github.com/getosmo/osmo-ai-plugins",
@@ -20876,7 +21499,7 @@
       "name": "plori",
       "displayName": "plori",
       "description": "Create and drive plori cloud agents (each an AI agent in its own cloud environment) over MCP. Bundles the plori skill so Codex knows the connect flow and the tool surface.",
-      "version": "0.3.16",
+      "version": "0.3.17",
       "category": "Tools & Integrations",
       "author": "plori",
       "repository": "https://github.com/plori-ai/codex-plugin",
@@ -21082,8 +21705,8 @@
       "id": "pronounce",
       "name": "pronounce",
       "displayName": "Pronounce",
-      "description": "Pronounce developer jargon out loud — 1989+ confidence-tagged entries (Neon, Carbon, Hydrogen, Argon, GIF, JSON, JWT, …). Ships the pronounce-word skill and the pronounce MCP server.",
-      "version": "2.44.0",
+      "description": "Pronounce developer jargon out loud — 1998+ confidence-tagged entries (Neon, Carbon, Hydrogen, Argon, GIF, JSON, JWT, …). Ships the pronounce-word skill and the pronounce MCP server.",
+      "version": "2.47.0",
       "category": "Tools & Integrations",
       "author": "anzy-renlab-ai",
       "repository": "https://github.com/anzy-renlab-ai/pronounce",
@@ -21502,7 +22125,7 @@
       "name": "remove-ai-watermarks",
       "displayName": "Remove AI Watermarks",
       "description": "Identify and remove AI provenance marks from images, video, audio, and text the user generated or edited, using the remove-ai-watermarks CLI.",
-      "version": "1.0.25",
+      "version": "1.0.27",
       "category": "Tools & Integrations",
       "author": "wiltodelta",
       "repository": "https://github.com/wiltodelta/remove-ai-watermarks",
@@ -21747,6 +22370,33 @@
       ],
       "mcpServers": [
         "riskdesk"
+      ],
+      "tools": {
+        "codex": true,
+        "claude": true,
+        "dsh": true,
+        "mcp": true
+      }
+    },
+    {
+      "id": "rockdesk",
+      "name": "rockdesk",
+      "displayName": "RockDesk",
+      "description": "Let your agent work on your other computers through RockDesk's rds command line: shell with real exit codes, files, screenshots, mouse and keyboard, clipboard, port / serial / USB forwarding. Peer-to-peer by machine ID, no open ports. Needs the RockDesk app on both machines: https://rockdesk.io/#download (in China: https://rockdesk.cn/#download).",
+      "version": "1.0.22",
+      "category": "Tools & Integrations",
+      "author": "RockDesk",
+      "repository": "https://github.com/rockdesk-io/rockdesk-skill",
+      "license": "MIT",
+      "codexPath": "plugins/rockdesk-io/rockdesk-skill",
+      "skills": [
+        {
+          "name": "rockd-remote-control",
+          "path": "plugins/rockdesk-io/rockdesk-skill/skills/rockd-remote-control/SKILL.md"
+        }
+      ],
+      "mcpServers": [
+        "rockdesk"
       ],
       "tools": {
         "codex": true,
@@ -24580,7 +25230,7 @@
       "name": "wiro-ai",
       "displayName": "Wiro AI",
       "description": "Run image, video, audio and LLM models, build workflows and manage AI agents on Wiro AI from Codex",
-      "version": "1.5.5",
+      "version": "1.6.0",
       "category": "Tools & Integrations",
       "author": "Wiro AI",
       "repository": "https://github.com/wiroai/Wiro-Plugin",
