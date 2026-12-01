@@ -1097,6 +1097,13 @@
     "path": "plugins/tim-osterhus/codex-remotion-plugin/.mcp.json"
   },
   {
+    "plugin": "restosignals",
+    "servers": [
+      "restosignals"
+    ],
+    "path": "plugins/paperandbeyond23-gif/restosignals-mcp/.mcp.json"
+  },
+  {
     "plugin": "revid",
     "servers": [
       "revid"
@@ -1221,6 +1228,13 @@
       "solidping"
     ],
     "path": "plugins/fclairamb/solidping-plugin/.mcp.json"
+  },
+  {
+    "plugin": "sonnaru-human-help",
+    "servers": [
+      "sonnaru"
+    ],
+    "path": "plugins/angelon000/sonnaru-mcp/.mcp.json"
   },
   {
     "plugin": "sponge",
@@ -1362,6 +1376,20 @@
       "webly"
     ],
     "path": "plugins/Webly-AI/webly-plugin/.mcp.json"
+  },
+  {
+    "plugin": "webmcp-gate",
+    "servers": [
+      "webmcp-gate"
+    ],
+    "path": "plugins/hon2be/webmcp-gate/.mcp.json"
+  },
+  {
+    "plugin": "worklittle-jobs",
+    "servers": [
+      "worklittle"
+    ],
+    "path": "plugins/worklittle/jobs-mcp/.mcp.json"
   },
   {
     "plugin": "worktable",
