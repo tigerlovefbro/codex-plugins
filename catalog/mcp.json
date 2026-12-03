@@ -1328,6 +1328,13 @@
     "path": "plugins/termalinapp/termalin-plugin/.mcp.json"
   },
   {
+    "plugin": "thalius-hippocampus",
+    "servers": [
+      "hippocampus"
+    ],
+    "path": "plugins/thalius-ai/hippocampus-plugin/.mcp.json"
+  },
+  {
     "plugin": "tossithere",
     "servers": [
       "tossithere"
