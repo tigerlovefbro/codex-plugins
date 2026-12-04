@@ -290,6 +290,13 @@
     "path": "plugins/beastlabai/multi-llm-plugin/.mcp.json"
   },
   {
+    "plugin": "nemus",
+    "servers": [
+      "nemus"
+    ],
+    "path": "plugins/nemus-fyi/nemus-agent-kit/.mcp.json"
+  },
+  {
     "plugin": "notibuddy",
     "servers": [
       "notibuddy"
@@ -402,6 +409,13 @@
     "path": "plugins/frumu-ai/tandem-codex-plugin/.mcp.json"
   },
   {
+    "plugin": "telbox-ai",
+    "servers": [
+      "telbox-ai"
+    ],
+    "path": "plugins/TelboxAI/telbox-ai-plugins/.mcp.json"
+  },
+  {
     "plugin": "tmcra-memory",
     "servers": [
       "tmcra-memory"
@@ -451,11 +465,25 @@
     "path": "plugins/SupportPages-io/wtfm/.mcp.json"
   },
   {
+    "plugin": "box",
+    "servers": [
+      "box"
+    ],
+    "path": "plugins/Xeno-CI/box-cli/.mcp.json"
+  },
+  {
     "plugin": "codex-zcode-bridge",
     "servers": [
       "zcode_bridge"
     ],
     "path": "plugins/Sandyzzx/codex-zcode-bridge/.mcp.json"
+  },
+  {
+    "plugin": "aymu",
+    "servers": [
+      "aymu"
+    ],
+    "path": "plugins/aymu-dev/aymu-agent-kit/.mcp.json"
   },
   {
     "plugin": "a1-gallery",
@@ -557,6 +585,13 @@
     "path": "plugins/ASOScan/aso-skills/.mcp.json"
   },
   {
+    "plugin": "auditdeck",
+    "servers": [
+      "auditdeck"
+    ],
+    "path": "plugins/danielneuron/auditdeck/.mcp.json"
+  },
+  {
     "plugin": "autocad-tianzheng-tools",
     "servers": [
       "autocad_tianzheng"
@@ -599,6 +634,13 @@
     "path": "plugins/pratie/bulktranscripts-mcp/.mcp.json"
   },
   {
+    "plugin": "bull-estate",
+    "servers": [
+      "bull-estate"
+    ],
+    "path": "plugins/bullestate/bull-estate/.mcp.json"
+  },
+  {
     "plugin": "burpsuite-mcp-bridge",
     "servers": [
       "burpsuite-mcp-bridge"
@@ -611,6 +653,13 @@
       "candor"
     ],
     "path": "plugins/candorsystems/candor-finance/.mcp.json"
+  },
+  {
+    "plugin": "chordsi",
+    "servers": [
+      "chordsi"
+    ],
+    "path": "plugins/tuantqse90/chordsi/.mcp.json"
   },
   {
     "plugin": "chrome-devtools",
@@ -820,6 +869,13 @@
     "path": "plugins/fxmacrodata/claude-plugin-fxmacrodata/.mcp.json"
   },
   {
+    "plugin": "global-database",
+    "servers": [
+      "globaldatabase"
+    ],
+    "path": "plugins/global-database/mcp-server/.mcp.json"
+  },
+  {
     "plugin": "growthrouter",
     "servers": [
       "growthrouter"
@@ -832,6 +888,13 @@
       "host0"
     ],
     "path": "plugins/host0-ai/skills/.mcp.json"
+  },
+  {
+    "plugin": "installtally",
+    "servers": [
+      "installtally"
+    ],
+    "path": "plugins/InstallTally/installtally-ai-plugins/.mcp.json"
   },
   {
     "plugin": "job-agent",
@@ -1052,6 +1115,13 @@
     "path": "plugins/PriceDotWin/pricewin-agent-plugin/.mcp.json"
   },
   {
+    "plugin": "promptbill",
+    "servers": [
+      "promptbill"
+    ],
+    "path": "plugins/danielneuron/promptbill/.mcp.json"
+  },
+  {
     "plugin": "pronounce",
     "servers": [
       "pronounce"
@@ -1200,6 +1270,13 @@
       "sfxmint"
     ],
     "path": "plugins/flreey/sfxmint-mcp/.mcp.json"
+  },
+  {
+    "plugin": "shellway",
+    "servers": [
+      "shellway"
+    ],
+    "path": "plugins/sandeepkumar466/shellway-agent/.mcp.json"
   },
   {
     "plugin": "shots",

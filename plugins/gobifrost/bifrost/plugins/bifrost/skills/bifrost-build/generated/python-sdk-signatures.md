@@ -113,6 +113,8 @@ Event publishing operations (async).
 
 **`files.read_bytes(path: str, location: str = 'workspace', mode: Mode = 'cloud', scope: str | None = None) -> bytes`**
 
+**`files.read_versioned(path: str, location: str = 'workspace', mode: Mode = 'cloud', scope: str | None = None, solution: str | None = None) -> dict[str, str]`**
+
 **`files.search(query: str, is_regex: bool = False, case_sensitive: bool = False, include_pattern: str | None = None, source: str = 'all', solution_id: str | None = None, output_mode: str = 'content', context_lines: int = 1, limit: int = 25, cursor: str | None = None) -> dict`**
 
 **`files.stat(path: str, location: str = 'workspace', mode: Mode = 'cloud', scope: str | None = None) -> dict`**
@@ -189,11 +191,20 @@ Event publishing operations (async).
 
 **`roles.delete(role_id: str) -> None`**
 
+**`roles.exclude(role_id: str, included_role_id: str) -> None`**
+  Remove an included role from another role.
+
 **`roles.get(role_id: str) -> Role`**
+
+**`roles.include(role_id: str, included_role_id: str) -> None`**
+  Include a role in another role.
 
 **`roles.list() -> list[Role]`**
 
 **`roles.list_forms(role_id: str) -> list[str]`**
+
+**`roles.list_inclusions(role_id: str) -> dict[str, Any]`**
+  List direct, reverse, and effective role inclusions for a role.
 
 **`roles.list_users(role_id: str) -> list[str]`**
 
