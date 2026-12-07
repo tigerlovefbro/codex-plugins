@@ -5166,6 +5166,11 @@
   },
   {
     "plugin": "oh-my-openspec",
+    "skill": "openspec",
+    "path": "plugins/alexeyco/oh-my-openspec/skills/openspec/SKILL.md"
+  },
+  {
+    "plugin": "oh-my-openspec",
     "skill": "omos-plan",
     "path": "plugins/alexeyco/oh-my-openspec/skills/omos-plan/SKILL.md"
   },
@@ -5275,9 +5280,24 @@
     "path": "plugins/Suraj1235/open-dynamic-workflows/skills/ultracode/SKILL.md"
   },
   {
+    "plugin": "ordewell",
+    "skill": "ordewell-plan",
+    "path": "plugins/ordewell/ordewell-codex-plugin/skills/ordewell-plan/SKILL.md"
+  },
+  {
+    "plugin": "ordewell",
+    "skill": "ordewell-run",
+    "path": "plugins/ordewell/ordewell-codex-plugin/skills/ordewell-run/SKILL.md"
+  },
+  {
     "plugin": "toolkit",
     "skill": "perform",
     "path": "plugins/pallgeuer/la-dev-codex-plugins/plugins/toolkit/skills/perform/SKILL.md"
+  },
+  {
+    "plugin": "toolkit",
+    "skill": "watch",
+    "path": "plugins/pallgeuer/la-dev-codex-plugins/plugins/toolkit/skills/watch/SKILL.md"
   },
   {
     "plugin": "personal-data-protection",
@@ -7360,6 +7380,11 @@
     "path": "plugins/u-ichi/reviewable-html-workbench/skills/plan-preview/SKILL.md"
   },
   {
+    "plugin": "rhost",
+    "skill": "rhost",
+    "path": "plugins/starfield17/rhost/skills/rhost/SKILL.md"
+  },
+  {
     "plugin": "river-review",
     "skill": "river-review-security",
     "path": "plugins/s977043/river-review/skills/agent-skills/river-review-security/SKILL.md"
@@ -8676,6 +8701,11 @@
   },
   {
     "plugin": "design",
+    "skill": "link-previews",
+    "path": "plugins/tartinerlabs/skills/skills/link-previews/SKILL.md"
+  },
+  {
+    "plugin": "design",
     "skill": "ux-psychology",
     "path": "plugins/tartinerlabs/skills/skills/ux-psychology/SKILL.md"
   },
@@ -8693,6 +8723,11 @@
     "plugin": "design",
     "skill": "accessibility",
     "path": "plugins/tartinerlabs/skills/skills/accessibility/SKILL.md"
+  },
+  {
+    "plugin": "design",
+    "skill": "logo-design",
+    "path": "plugins/tartinerlabs/skills/skills/logo-design/SKILL.md"
   },
   {
     "plugin": "design",
@@ -10525,6 +10560,16 @@
     "path": "plugins/wavegrain/wavegrain-mcp/skills/wavegrain/SKILL.md"
   },
   {
+    "plugin": "whydone",
+    "skill": "recall",
+    "path": "plugins/chevgan/whydone/codex/skills/recall/SKILL.md"
+  },
+  {
+    "plugin": "whydone",
+    "skill": "log",
+    "path": "plugins/chevgan/whydone/codex/skills/log/SKILL.md"
+  },
+  {
     "plugin": "wingman",
     "skill": "project-map-find",
     "path": "plugins/lsshym/wingman.ai/skills/project-map-find/SKILL.md"
@@ -10651,6 +10696,11 @@
   },
   {
     "plugin": "amq-cli",
+    "skill": "amq-builder",
+    "path": "plugins/avivsinai/agent-message-queue/skills/amq-builder/SKILL.md"
+  },
+  {
+    "plugin": "amq-cli",
     "skill": "amq-cli",
     "path": "plugins/avivsinai/agent-message-queue/skills/amq-cli/SKILL.md"
   },
@@ -10668,6 +10718,11 @@
     "plugin": "amq-cli",
     "skill": "amq-remote",
     "path": "plugins/avivsinai/agent-message-queue/skills/amq-remote/SKILL.md"
+  },
+  {
+    "plugin": "amq-cli",
+    "skill": "amq-reviewer",
+    "path": "plugins/avivsinai/agent-message-queue/skills/amq-reviewer/SKILL.md"
   },
   {
     "plugin": "amq-cli",
@@ -11073,6 +11128,11 @@
     "plugin": "bull-estate",
     "skill": "virtual-staging",
     "path": "plugins/bullestate/bull-estate/skills/virtual-staging/SKILL.md"
+  },
+  {
+    "plugin": "bull-estate",
+    "skill": "get-started",
+    "path": "plugins/bullestate/bull-estate/skills/get-started/SKILL.md"
   },
   {
     "plugin": "bull-estate",
@@ -14785,6 +14845,11 @@
     "path": "plugins/krmisystems/fantasy-football-manager/skills/season-manager/SKILL.md"
   },
   {
+    "plugin": "feedmcp",
+    "skill": "feedmcp-data",
+    "path": "plugins/FeedMCP/codex-feedmcp/skills/feedmcp-data/SKILL.md"
+  },
+  {
     "plugin": "feishu2codex",
     "skill": "lark-skill-maker",
     "path": "plugins/zlsbksdxl/codex-lark/skills/lark-skill-maker/SKILL.md"
@@ -14925,6 +14990,16 @@
     "path": "plugins/zlsbksdxl/codex-lark/skills/lark-note/SKILL.md"
   },
   {
+    "plugin": "feraterra",
+    "skill": "quant-execution-skill",
+    "path": "plugins/FeraTerra/quant-execution-skill/SKILL.md"
+  },
+  {
+    "plugin": "feraterra",
+    "skill": "orderbook-backtest-auditor",
+    "path": "plugins/FeraTerra/quant-execution-skill/skills/orderbook-backtest-auditor/SKILL.md"
+  },
+  {
     "plugin": "fetchproof",
     "skill": "youtube-transcript",
     "path": "plugins/fetchproof/skill/skills/youtube-transcript/SKILL.md"
@@ -14938,6 +15013,11 @@
     "plugin": "fetchproof",
     "skill": "viral-hooks",
     "path": "plugins/fetchproof/skill/skills/viral-hooks/SKILL.md"
+  },
+  {
+    "plugin": "fetchproof",
+    "skill": "reddit-pain-points",
+    "path": "plugins/fetchproof/skill/skills/reddit-pain-points/SKILL.md"
   },
   {
     "plugin": "fetchproof",
@@ -15071,13 +15151,38 @@
   },
   {
     "plugin": "groundsocial-skills",
+    "skill": "cross-platform-digest",
+    "path": "plugins/shivanshmehendiratta/groundsocial-skills/skills/cross-platform-digest/SKILL.md"
+  },
+  {
+    "plugin": "groundsocial-skills",
     "skill": "groundsocial-api",
     "path": "plugins/shivanshmehendiratta/groundsocial-skills/skills/groundsocial-api/SKILL.md"
   },
   {
     "plugin": "groundsocial-skills",
+    "skill": "lead-signals",
+    "path": "plugins/shivanshmehendiratta/groundsocial-skills/skills/lead-signals/SKILL.md"
+  },
+  {
+    "plugin": "groundsocial-skills",
     "skill": "youtube-transcript-research",
     "path": "plugins/shivanshmehendiratta/groundsocial-skills/skills/youtube-transcript-research/SKILL.md"
+  },
+  {
+    "plugin": "groundsocial-skills",
+    "skill": "telegram-channel-monitor",
+    "path": "plugins/shivanshmehendiratta/groundsocial-skills/skills/telegram-channel-monitor/SKILL.md"
+  },
+  {
+    "plugin": "groundsocial-skills",
+    "skill": "launch-buzz-tracker",
+    "path": "plugins/shivanshmehendiratta/groundsocial-skills/skills/launch-buzz-tracker/SKILL.md"
+  },
+  {
+    "plugin": "groundsocial-skills",
+    "skill": "viral-outlier-finder",
+    "path": "plugins/shivanshmehendiratta/groundsocial-skills/skills/viral-outlier-finder/SKILL.md"
   },
   {
     "plugin": "groundsocial-skills",
@@ -15091,6 +15196,16 @@
   },
   {
     "plugin": "groundsocial-skills",
+    "skill": "app-review-insights",
+    "path": "plugins/shivanshmehendiratta/groundsocial-skills/skills/app-review-insights/SKILL.md"
+  },
+  {
+    "plugin": "groundsocial-skills",
+    "skill": "trend-radar",
+    "path": "plugins/shivanshmehendiratta/groundsocial-skills/skills/trend-radar/SKILL.md"
+  },
+  {
+    "plugin": "groundsocial-skills",
     "skill": "creator-vetting",
     "path": "plugins/shivanshmehendiratta/groundsocial-skills/skills/creator-vetting/SKILL.md"
   },
@@ -15098,6 +15213,31 @@
     "plugin": "groundsocial-skills",
     "skill": "comment-mining",
     "path": "plugins/shivanshmehendiratta/groundsocial-skills/skills/comment-mining/SKILL.md"
+  },
+  {
+    "plugin": "groundsocial-skills",
+    "skill": "music-trend-tracker",
+    "path": "plugins/shivanshmehendiratta/groundsocial-skills/skills/music-trend-tracker/SKILL.md"
+  },
+  {
+    "plugin": "groundsocial-skills",
+    "skill": "competitor-ad-teardown",
+    "path": "plugins/shivanshmehendiratta/groundsocial-skills/skills/competitor-ad-teardown/SKILL.md"
+  },
+  {
+    "plugin": "groundsocial-skills",
+    "skill": "hashtag-research",
+    "path": "plugins/shivanshmehendiratta/groundsocial-skills/skills/hashtag-research/SKILL.md"
+  },
+  {
+    "plugin": "groundsocial-skills",
+    "skill": "reddit-pain-point-miner",
+    "path": "plugins/shivanshmehendiratta/groundsocial-skills/skills/reddit-pain-point-miner/SKILL.md"
+  },
+  {
+    "plugin": "groundsocial-skills",
+    "skill": "influencer-shortlist",
+    "path": "plugins/shivanshmehendiratta/groundsocial-skills/skills/influencer-shortlist/SKILL.md"
   },
   {
     "plugin": "groundsocial-skills",
@@ -15123,6 +15263,21 @@
     "plugin": "host0",
     "skill": "host0",
     "path": "plugins/host0-ai/skills/skills/host0/SKILL.md"
+  },
+  {
+    "plugin": "imzala",
+    "skill": "get-started",
+    "path": "plugins/asimokat/imzala-eklenti/skills/get-started/SKILL.md"
+  },
+  {
+    "plugin": "imzala",
+    "skill": "dilekce-yazimi",
+    "path": "plugins/asimokat/imzala-eklenti/skills/dilekce-yazimi/SKILL.md"
+  },
+  {
+    "plugin": "imzala",
+    "skill": "ictihat-arastirma",
+    "path": "plugins/asimokat/imzala-eklenti/skills/ictihat-arastirma/SKILL.md"
   },
   {
     "plugin": "installtally",
@@ -15153,6 +15308,31 @@
     "plugin": "installtally",
     "skill": "create-apple-report-request",
     "path": "plugins/InstallTally/installtally-ai-plugins/skills/create-apple-report-request/SKILL.md"
+  },
+  {
+    "plugin": "iprwise",
+    "skill": "get-started",
+    "path": "plugins/asimokat/iprwise-eklenti/skills/get-started/SKILL.md"
+  },
+  {
+    "plugin": "iprwise",
+    "skill": "ip-watch-and-leads",
+    "path": "plugins/asimokat/iprwise-eklenti/skills/ip-watch-and-leads/SKILL.md"
+  },
+  {
+    "plugin": "iprwise",
+    "skill": "filing-strategy",
+    "path": "plugins/asimokat/iprwise-eklenti/skills/filing-strategy/SKILL.md"
+  },
+  {
+    "plugin": "iprwise",
+    "skill": "refusal-triage",
+    "path": "plugins/asimokat/iprwise-eklenti/skills/refusal-triage/SKILL.md"
+  },
+  {
+    "plugin": "iprwise",
+    "skill": "foreign-associate",
+    "path": "plugins/asimokat/iprwise-eklenti/skills/foreign-associate/SKILL.md"
   },
   {
     "plugin": "jk",
@@ -16058,6 +16238,16 @@
     "plugin": "mnemoverse",
     "skill": "mnemoverse-docs",
     "path": "plugins/mnemoverse/claude-plugin/skills/mnemoverse-docs/SKILL.md"
+  },
+  {
+    "plugin": "mimikflow",
+    "skill": "multichannel-follow-up",
+    "path": "plugins/mohamedalani/mimikflow-mcp/skills/multichannel-follow-up/SKILL.md"
+  },
+  {
+    "plugin": "mimikflow",
+    "skill": "hot-leads-daily-rundown",
+    "path": "plugins/mohamedalani/mimikflow-mcp/skills/hot-leads-daily-rundown/SKILL.md"
   },
   {
     "plugin": "mobbin",
@@ -17381,6 +17571,31 @@
   },
   {
     "plugin": "ru-marketplace-mcp",
+    "skill": "goldapple-connector",
+    "path": "plugins/Vladimir-Human/ru-marketplace-mcp/skills/goldapple-connector/SKILL.md"
+  },
+  {
+    "plugin": "ru-marketplace-mcp",
+    "skill": "dixy-connector",
+    "path": "plugins/Vladimir-Human/ru-marketplace-mcp/skills/dixy-connector/SKILL.md"
+  },
+  {
+    "plugin": "ru-marketplace-mcp",
+    "skill": "vseinstrumenti-connector",
+    "path": "plugins/Vladimir-Human/ru-marketplace-mcp/skills/vseinstrumenti-connector/SKILL.md"
+  },
+  {
+    "plugin": "ru-marketplace-mcp",
+    "skill": "youla-connector",
+    "path": "plugins/Vladimir-Human/ru-marketplace-mcp/skills/youla-connector/SKILL.md"
+  },
+  {
+    "plugin": "ru-marketplace-mcp",
+    "skill": "kns-connector",
+    "path": "plugins/Vladimir-Human/ru-marketplace-mcp/skills/kns-connector/SKILL.md"
+  },
+  {
+    "plugin": "ru-marketplace-mcp",
     "skill": "mpstats-connector",
     "path": "plugins/Vladimir-Human/ru-marketplace-mcp/skills/mpstats-connector/SKILL.md"
   },
@@ -17401,8 +17616,43 @@
   },
   {
     "plugin": "ru-marketplace-mcp",
+    "skill": "lavka-connector",
+    "path": "plugins/Vladimir-Human/ru-marketplace-mcp/skills/lavka-connector/SKILL.md"
+  },
+  {
+    "plugin": "ru-marketplace-mcp",
+    "skill": "metro-connector",
+    "path": "plugins/Vladimir-Human/ru-marketplace-mcp/skills/metro-connector/SKILL.md"
+  },
+  {
+    "plugin": "ru-marketplace-mcp",
+    "skill": "mvideo-connector",
+    "path": "plugins/Vladimir-Human/ru-marketplace-mcp/skills/mvideo-connector/SKILL.md"
+  },
+  {
+    "plugin": "ru-marketplace-mcp",
+    "skill": "magnit-connector",
+    "path": "plugins/Vladimir-Human/ru-marketplace-mcp/skills/magnit-connector/SKILL.md"
+  },
+  {
+    "plugin": "ru-marketplace-mcp",
     "skill": "ozon-connector",
     "path": "plugins/Vladimir-Human/ru-marketplace-mcp/skills/ozon-connector/SKILL.md"
+  },
+  {
+    "plugin": "ru-marketplace-mcp",
+    "skill": "ggsel-connector",
+    "path": "plugins/Vladimir-Human/ru-marketplace-mcp/skills/ggsel-connector/SKILL.md"
+  },
+  {
+    "plugin": "ru-marketplace-mcp",
+    "skill": "priceru-connector",
+    "path": "plugins/Vladimir-Human/ru-marketplace-mcp/skills/priceru-connector/SKILL.md"
+  },
+  {
+    "plugin": "ru-marketplace-mcp",
+    "skill": "petrovich-connector",
+    "path": "plugins/Vladimir-Human/ru-marketplace-mcp/skills/petrovich-connector/SKILL.md"
   },
   {
     "plugin": "ru-marketplace-mcp",
@@ -17416,8 +17666,33 @@
   },
   {
     "plugin": "ru-marketplace-mcp",
+    "skill": "auchan-connector",
+    "path": "plugins/Vladimir-Human/ru-marketplace-mcp/skills/auchan-connector/SKILL.md"
+  },
+  {
+    "plugin": "ru-marketplace-mcp",
+    "skill": "av-connector",
+    "path": "plugins/Vladimir-Human/ru-marketplace-mcp/skills/av-connector/SKILL.md"
+  },
+  {
+    "plugin": "ru-marketplace-mcp",
     "skill": "lamoda-connector",
     "path": "plugins/Vladimir-Human/ru-marketplace-mcp/skills/lamoda-connector/SKILL.md"
+  },
+  {
+    "plugin": "ru-marketplace-mcp",
+    "skill": "bit28-connector",
+    "path": "plugins/Vladimir-Human/ru-marketplace-mcp/skills/bit28-connector/SKILL.md"
+  },
+  {
+    "plugin": "ru-marketplace-mcp",
+    "skill": "chitaigorod-connector",
+    "path": "plugins/Vladimir-Human/ru-marketplace-mcp/skills/chitaigorod-connector/SKILL.md"
+  },
+  {
+    "plugin": "ru-marketplace-mcp",
+    "skill": "baucenter-connector",
+    "path": "plugins/Vladimir-Human/ru-marketplace-mcp/skills/baucenter-connector/SKILL.md"
   },
   {
     "plugin": "ru-marketplace-mcp",
@@ -17426,13 +17701,58 @@
   },
   {
     "plugin": "ru-marketplace-mcp",
+    "skill": "lemanapro-connector",
+    "path": "plugins/Vladimir-Human/ru-marketplace-mcp/skills/lemanapro-connector/SKILL.md"
+  },
+  {
+    "plugin": "ru-marketplace-mcp",
     "skill": "citilink-connector",
     "path": "plugins/Vladimir-Human/ru-marketplace-mcp/skills/citilink-connector/SKILL.md"
   },
   {
     "plugin": "ru-marketplace-mcp",
+    "skill": "compday-connector",
+    "path": "plugins/Vladimir-Human/ru-marketplace-mcp/skills/compday-connector/SKILL.md"
+  },
+  {
+    "plugin": "ru-marketplace-mcp",
+    "skill": "yandex-eda-connector",
+    "path": "plugins/Vladimir-Human/ru-marketplace-mcp/skills/yandex-eda-connector/SKILL.md"
+  },
+  {
+    "plugin": "ru-marketplace-mcp",
+    "skill": "wmcentre-connector",
+    "path": "plugins/Vladimir-Human/ru-marketplace-mcp/skills/wmcentre-connector/SKILL.md"
+  },
+  {
+    "plugin": "ru-marketplace-mcp",
     "skill": "marketplace",
     "path": "plugins/Vladimir-Human/ru-marketplace-mcp/skills/marketplace/SKILL.md"
+  },
+  {
+    "plugin": "ru-marketplace-mcp",
+    "skill": "eapteka-connector",
+    "path": "plugins/Vladimir-Human/ru-marketplace-mcp/skills/eapteka-connector/SKILL.md"
+  },
+  {
+    "plugin": "ru-marketplace-mcp",
+    "skill": "plati-connector",
+    "path": "plugins/Vladimir-Human/ru-marketplace-mcp/skills/plati-connector/SKILL.md"
+  },
+  {
+    "plugin": "ru-marketplace-mcp",
+    "skill": "funpay-connector",
+    "path": "plugins/Vladimir-Human/ru-marketplace-mcp/skills/funpay-connector/SKILL.md"
+  },
+  {
+    "plugin": "ru-marketplace-mcp",
+    "skill": "nix-connector",
+    "path": "plugins/Vladimir-Human/ru-marketplace-mcp/skills/nix-connector/SKILL.md"
+  },
+  {
+    "plugin": "ru-marketplace-mcp",
+    "skill": "regard-connector",
+    "path": "plugins/Vladimir-Human/ru-marketplace-mcp/skills/regard-connector/SKILL.md"
   },
   {
     "plugin": "ru-marketplace-mcp",
@@ -17446,13 +17766,78 @@
   },
   {
     "plugin": "ru-marketplace-mcp",
+    "skill": "uteka-connector",
+    "path": "plugins/Vladimir-Human/ru-marketplace-mcp/skills/uteka-connector/SKILL.md"
+  },
+  {
+    "plugin": "ru-marketplace-mcp",
+    "skill": "maxidom-connector",
+    "path": "plugins/Vladimir-Human/ru-marketplace-mcp/skills/maxidom-connector/SKILL.md"
+  },
+  {
+    "plugin": "ru-marketplace-mcp",
+    "skill": "lenta-connector",
+    "path": "plugins/Vladimir-Human/ru-marketplace-mcp/skills/lenta-connector/SKILL.md"
+  },
+  {
+    "plugin": "ru-marketplace-mcp",
+    "skill": "pyaterochka-connector",
+    "path": "plugins/Vladimir-Human/ru-marketplace-mcp/skills/pyaterochka-connector/SKILL.md"
+  },
+  {
+    "plugin": "ru-marketplace-mcp",
     "skill": "cian-connector",
     "path": "plugins/Vladimir-Human/ru-marketplace-mcp/skills/cian-connector/SKILL.md"
   },
   {
     "plugin": "ru-marketplace-mcp",
+    "skill": "apteka-connector",
+    "path": "plugins/Vladimir-Human/ru-marketplace-mcp/skills/apteka-connector/SKILL.md"
+  },
+  {
+    "plugin": "ru-marketplace-mcp",
+    "skill": "onlinetrade-connector",
+    "path": "plugins/Vladimir-Human/ru-marketplace-mcp/skills/onlinetrade-connector/SKILL.md"
+  },
+  {
+    "plugin": "ru-marketplace-mcp",
+    "skill": "vkusvill-connector",
+    "path": "plugins/Vladimir-Human/ru-marketplace-mcp/skills/vkusvill-connector/SKILL.md"
+  },
+  {
+    "plugin": "ru-marketplace-mcp",
+    "skill": "zdravcity-connector",
+    "path": "plugins/Vladimir-Human/ru-marketplace-mcp/skills/zdravcity-connector/SKILL.md"
+  },
+  {
+    "plugin": "ru-marketplace-mcp",
+    "skill": "playerok-connector",
+    "path": "plugins/Vladimir-Human/ru-marketplace-mcp/skills/playerok-connector/SKILL.md"
+  },
+  {
+    "plugin": "ru-marketplace-mcp",
+    "skill": "domlenta-connector",
+    "path": "plugins/Vladimir-Human/ru-marketplace-mcp/skills/domlenta-connector/SKILL.md"
+  },
+  {
+    "plugin": "ru-marketplace-mcp",
+    "skill": "perekrestok-connector",
+    "path": "plugins/Vladimir-Human/ru-marketplace-mcp/skills/perekrestok-connector/SKILL.md"
+  },
+  {
+    "plugin": "ru-marketplace-mcp",
+    "skill": "eldorado-connector",
+    "path": "plugins/Vladimir-Human/ru-marketplace-mcp/skills/eldorado-connector/SKILL.md"
+  },
+  {
+    "plugin": "ru-marketplace-mcp",
     "skill": "avito-connector",
     "path": "plugins/Vladimir-Human/ru-marketplace-mcp/skills/avito-connector/SKILL.md"
+  },
+  {
+    "plugin": "ru-marketplace-mcp",
+    "skill": "globus-connector",
+    "path": "plugins/Vladimir-Human/ru-marketplace-mcp/skills/globus-connector/SKILL.md"
   },
   {
     "plugin": "ru-text",
@@ -17810,6 +18195,41 @@
     "path": "plugins/phnx-labs/svatlas-mcp/skills/research-startups/SKILL.md"
   },
   {
+    "plugin": "slatebox",
+    "skill": "read-slate",
+    "path": "plugins/Slatebox/slatebox-plugin/skills/read-slate/SKILL.md"
+  },
+  {
+    "plugin": "slatebox",
+    "skill": "present-slate",
+    "path": "plugins/Slatebox/slatebox-plugin/skills/present-slate/SKILL.md"
+  },
+  {
+    "plugin": "slatebox",
+    "skill": "ask-slatebox-agent",
+    "path": "plugins/Slatebox/slatebox-plugin/skills/ask-slatebox-agent/SKILL.md"
+  },
+  {
+    "plugin": "slatebox",
+    "skill": "make-flowchart",
+    "path": "plugins/Slatebox/slatebox-plugin/skills/make-flowchart/SKILL.md"
+  },
+  {
+    "plugin": "slatebox",
+    "skill": "add-smart-board",
+    "path": "plugins/Slatebox/slatebox-plugin/skills/add-smart-board/SKILL.md"
+  },
+  {
+    "plugin": "slatebox",
+    "skill": "make-mind-map",
+    "path": "plugins/Slatebox/slatebox-plugin/skills/make-mind-map/SKILL.md"
+  },
+  {
+    "plugin": "slatebox",
+    "skill": "plan-project",
+    "path": "plugins/Slatebox/slatebox-plugin/skills/plan-project/SKILL.md"
+  },
+  {
     "plugin": "sofya",
     "skill": "sofya-research",
     "path": "plugins/sofya-co/sofya-mcp/skills/sofya-research/SKILL.md"
@@ -17860,9 +18280,29 @@
     "path": "plugins/angelon000/sonnaru-mcp/skills/korean-text-qa/SKILL.md"
   },
   {
-    "plugin": "sponge",
-    "skill": "sponge",
-    "path": "plugins/hraness/product-skills/plugins/sponge/skills/sponge/SKILL.md"
+    "plugin": "spellwarden",
+    "skill": "triage-findings",
+    "path": "plugins/spellwarden-ai/agent-plugin/skills/triage-findings/SKILL.md"
+  },
+  {
+    "plugin": "spellwarden",
+    "skill": "check-before-publish",
+    "path": "plugins/spellwarden-ai/agent-plugin/skills/check-before-publish/SKILL.md"
+  },
+  {
+    "plugin": "spellwarden",
+    "skill": "scan-before-install",
+    "path": "plugins/spellwarden-ai/agent-plugin/skills/scan-before-install/SKILL.md"
+  },
+  {
+    "plugin": "spellwarden",
+    "skill": "check-content-update",
+    "path": "plugins/spellwarden-ai/agent-plugin/skills/check-content-update/SKILL.md"
+  },
+  {
+    "plugin": "spellwarden",
+    "skill": "add-scan-to-ci",
+    "path": "plugins/spellwarden-ai/agent-plugin/skills/add-scan-to-ci/SKILL.md"
   },
   {
     "plugin": "stalkchain",
@@ -18676,6 +19116,11 @@
   },
   {
     "plugin": "varg",
+    "skill": "flux-3-1-image",
+    "path": "plugins/vargHQ/skills/flux-3-1-image/SKILL.md"
+  },
+  {
+    "plugin": "varg",
     "skill": "varg-character-cartoon",
     "path": "plugins/vargHQ/skills/varg-character-cartoon/SKILL.md"
   },
@@ -19083,6 +19528,21 @@
     "plugin": "vidseeds",
     "skill": "vidseeds-efficiency",
     "path": "plugins/CarrotGamesStudios/vidseeds-mcp/skills/vidseeds-efficiency/SKILL.md"
+  },
+  {
+    "plugin": "viewlify",
+    "skill": "tiktok-trend-watch",
+    "path": "plugins/benjaminb10/viewlify-mcp/skills/tiktok-trend-watch/SKILL.md"
+  },
+  {
+    "plugin": "viewlify",
+    "skill": "tiktok-video-ideas",
+    "path": "plugins/benjaminb10/viewlify-mcp/skills/tiktok-video-ideas/SKILL.md"
+  },
+  {
+    "plugin": "viewlify",
+    "skill": "tiktok-outlier-research",
+    "path": "plugins/benjaminb10/viewlify-mcp/skills/tiktok-outlier-research/SKILL.md"
   },
   {
     "plugin": "voicemoat-skills",

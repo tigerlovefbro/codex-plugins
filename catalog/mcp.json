@@ -297,6 +297,13 @@
     "path": "plugins/nemus-fyi/nemus-agent-kit/.mcp.json"
   },
   {
+    "plugin": "neocore",
+    "servers": [
+      "neocore"
+    ],
+    "path": "plugins/VincentPorquet777/neocore/.mcp.json"
+  },
+  {
     "plugin": "notibuddy",
     "servers": [
       "notibuddy"
@@ -386,6 +393,20 @@
       "since-cutoff"
     ],
     "path": "plugins/MohammadHijjawi97/since-cutoff/.mcp.json"
+  },
+  {
+    "plugin": "slimepulse",
+    "servers": [
+      "slimepulse"
+    ],
+    "path": "plugins/waterdolphinkiller/slimepulse/.mcp.json"
+  },
+  {
+    "plugin": "somnia",
+    "servers": [
+      "somnia"
+    ],
+    "path": "plugins/Cliping2077/somnia/.mcp.json"
   },
   {
     "plugin": "ssh-ops",
@@ -862,6 +883,13 @@
     "path": "plugins/krmisystems/fantasy-football-manager/.mcp.json"
   },
   {
+    "plugin": "feedmcp",
+    "servers": [
+      "feedmcp"
+    ],
+    "path": "plugins/FeedMCP/codex-feedmcp/.mcp.json"
+  },
+  {
     "plugin": "fxmacrodata",
     "servers": [
       "FXMacroData"
@@ -1293,6 +1321,13 @@
     "path": "plugins/phnx-labs/svatlas-mcp/.mcp.json"
   },
   {
+    "plugin": "slatebox",
+    "servers": [
+      "slatebox"
+    ],
+    "path": "plugins/Slatebox/slatebox-plugin/.mcp.json"
+  },
+  {
     "plugin": "sofya",
     "servers": [
       "sofya"
@@ -1312,13 +1347,6 @@
       "sonnaru"
     ],
     "path": "plugins/angelon000/sonnaru-mcp/.mcp.json"
-  },
-  {
-    "plugin": "sponge",
-    "servers": [
-      "sponge"
-    ],
-    "path": "plugins/hraness/product-skills/plugins/sponge/.mcp.json"
   },
   {
     "plugin": "stalkchain",
@@ -1367,7 +1395,7 @@
     "servers": [
       "taisly"
     ],
-    "path": null
+    "path": "plugins/taisly/agent/.mcp.json"
   },
   {
     "plugin": "talivia-agent-kit",
@@ -1446,6 +1474,13 @@
       "varg"
     ],
     "path": "plugins/vargHQ/skills/.mcp.json"
+  },
+  {
+    "plugin": "viewlify",
+    "servers": [
+      "viewlify"
+    ],
+    "path": "plugins/benjaminb10/viewlify-mcp/.mcp.json"
   },
   {
     "plugin": "wavespeed-cli",

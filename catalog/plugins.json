@@ -1,16 +1,16 @@
 {
   "summary": {
     "schema": 1,
-    "generatedAt": "2026-12-06T11:25:33.332122+00:00",
+    "generatedAt": "2026-12-07T12:43:16.730067+00:00",
     "marketplace": "awesome-codex-plugins",
     "displayName": "Awesome Codex Plugins",
     "totals": {
-      "plugins": 512,
-      "with_skills": 470,
-      "with_mcp": 213,
-      "codex_only": 23
+      "plugins": 527,
+      "with_skills": 480,
+      "with_mcp": 218,
+      "codex_only": 25
     },
-    "skillCount": 3936
+    "skillCount": 4028
   },
   "plugins": [
     {
@@ -325,7 +325,7 @@
       "name": "agent-deck",
       "displayName": "Agent Deck",
       "description": "Decks of MCP tools, keys, and self-improving playbooks that bind per-workspace.",
-      "version": "2.9.0",
+      "version": "2.10.0",
       "category": "Development & Workflow",
       "author": "not-so-fat",
       "repository": "https://github.com/not-so-fat/agent-deck",
@@ -364,7 +364,7 @@
       "name": "agent-guard",
       "displayName": "Agent Guard",
       "description": "Local-by-default, no-telemetry hooks inspect user prompts, supported tool inputs, outputs, and changed files in every enabled Claude Code or Codex session to block or mask secret leaks. Includes opt-in PII filtering and Git/CI backstops.",
-      "version": "3.17.4",
+      "version": "3.18.0",
       "category": "Development & Workflow",
       "author": "Agent Guard contributors",
       "repository": "https://github.com/JeongJaeSoon/agent-guard",
@@ -531,7 +531,7 @@
       "name": "agentavow-trust",
       "displayName": "AgentAvow Trust",
       "description": "Checks your MCP servers and packages with AgentAvow before Codex uses them. When a session starts it checks the servers in ~/.codex/config.toml and a trusted project's .codex/config.toml. When Codex runs codex mcp add, or installs a package by name with npm, pnpm, yarn, bun, pip, uv, pipx or poetry, it checks that exact version first: Do not connect stops the step and says why, Review before you connect is a one-line note, and Safe to connect stays silent. Every answer has its reason and a signed 0-100 trust score you can verify offline. Also bundles the AgentAvow connector and the scan-before-connect skill. The hooks run only while you trust them (/hooks). Fail-open. What leaves your machine: the server URL or package name being checked, and a random install ID used only to count active installs, also sent once a day with the plugin version and app type (turn it off with AGENTAVOW_ANON_ID=off).",
-      "version": "0.1.49",
+      "version": "0.1.54",
       "category": "Development & Workflow",
       "author": "AgentAvow",
       "repository": "https://github.com/AgentAvow/agentavow-codex-plugin",
@@ -1110,7 +1110,7 @@
       "name": "archcore",
       "displayName": "Archcore",
       "description": "Spec-driven development and context engineering for AI coding agents, backed by project context in Git.",
-      "version": "0.15.11",
+      "version": "0.15.13",
       "category": "Development & Workflow",
       "author": "Archcore",
       "repository": "https://github.com/archcore-ai/archcore",
@@ -2010,7 +2010,7 @@
       "name": "claude-octopus",
       "displayName": "Claude Octopus",
       "description": "Multi-LLM orchestration with Double Diamond workflows, provider routing, safety gates, and automation. Dispatches to Codex, Antigravity, Cursor CLI, Grok, Copilot, Qwen, Perplexity, OpenRouter, OrcaRouter, Ollama, OpenCode, and Kimi Code from a single plugin.",
-      "version": "11.32.4",
+      "version": "11.32.9",
       "category": "Development & Workflow",
       "author": "nyldn",
       "repository": "https://github.com/nyldn/claude-octopus",
@@ -2835,7 +2835,7 @@
       "name": "codex-auto-resume",
       "displayName": "Codex Auto Resume",
       "description": "Auto-resume and auto-retry for interrupted Codex tasks on Windows. Waits out a usage limit (until the reset time Codex reports, e.g. for a 5-hour or weekly window), a rate limit or a temporary failure, then continues the exact same conversation, so long-running or overnight work keeps going while that conversation is open in the Codex app. Setup downloads a checksum-verified release from GitHub; after that the watcher runs locally, read-only against Codex state, conservative by design.",
-      "version": "0.6.27-alpha",
+      "version": "0.6.27-beta",
       "category": "Development & Workflow",
       "author": "songyb111-gachon",
       "repository": "https://github.com/songyb111-gachon/codex-auto-resume-windows",
@@ -3420,8 +3420,8 @@
       "id": "design-helper",
       "name": "design-helper",
       "displayName": "design-helper",
-      "description": "Settle design decisions by eye, one at a time: every candidate is drawn on your real screens side by side and you pick. Six skills: values and layouts (applied to code), a design system, syncing it to code, feature UX flows, icon sets and logos, and library motion (GSAP, Motion).",
-      "version": "0.5.0",
+      "description": "기존 화면의 개선안과 새 화면의 설계 방향을 탐색합니다. 프로젝트의 디자인 시스템과 스타일로 여러 시안을 실제 화면처럼 구현해 같은 조건에서 비교하고 디자이너의 검수를 돕습니다.",
+      "version": "0.6.0",
       "category": "Development & Workflow",
       "author": "Dessert99",
       "repository": "https://github.com/Dessert99/design-helper",
@@ -5043,7 +5043,7 @@
       "name": "gitranks-contribute",
       "displayName": "GitRanks Contribute",
       "description": "Your agent fixes open-source issues picked for you. You approve every pull request on gitranks.com.",
-      "version": "0.7.1",
+      "version": "0.7.2",
       "category": "Development & Workflow",
       "author": "GitRanks",
       "repository": "https://github.com/gitranks/contribute",
@@ -5880,7 +5880,7 @@
       "name": "joxo",
       "displayName": "Joxo",
       "description": "Joxo's setup skill: joins this coding agent to your team's Joxo project.",
-      "version": "1.0.18",
+      "version": "1.0.20",
       "category": "Development & Workflow",
       "author": "Joxo",
       "repository": "https://github.com/JoxoAI/joxo",
@@ -6322,7 +6322,7 @@
       "name": "loom",
       "displayName": "ClickHouse Loom",
       "description": "Shared long-term memory and code intelligence for Codex, self-hosted on ClickHouse. MCP tools to save and recall decisions, preferences and corrections across sessions and teammates; lifecycle hooks that capture each session with no model call; a code index that answers where-is, who-calls and blast-radius questions with line-accurate units instead of whole-file reads.",
-      "version": "1.2.171",
+      "version": "1.2.190",
       "category": "Development & Workflow",
       "author": "ClickHouse",
       "repository": "https://github.com/ClickHouse/loom",
@@ -6528,7 +6528,7 @@
       "name": "margincue",
       "displayName": "MarginCue",
       "description": "Shows how Codex will read your prompt as you type it, checks your names against the code, gives each open choice a control, sketches the result, and turns the agent's own choices into switches.",
-      "version": "0.4.33",
+      "version": "0.4.34",
       "category": "Development & Workflow",
       "author": "",
       "repository": "",
@@ -6728,7 +6728,7 @@
       "name": "agent-kit",
       "displayName": "Mission Kit",
       "description": "Mission Kit core skills: HITL gates, plan backlog and onboarding, QA, external plan review. The full kit (slash commands, plans, HANDOFF, staging-then-prod git flow) installs with npx @dadado/agent-kit-cli@latest install.",
-      "version": "6.28.0",
+      "version": "6.29.0",
       "category": "Development & Workflow",
       "author": "agent-kit-startup",
       "repository": "https://github.com/agent-kit-startup/agent-kit",
@@ -6866,7 +6866,7 @@
       "name": "mycelium",
       "displayName": "mycelium",
       "description": "I realized I let the agent start coding before I was sure it was working on the right thing, so I built this. Now it doesn't get to write code before there's a reason. The agent asks who this is for. It asks what you're assuming, and what would show you wrong. The rules run as hooks, so once you have started it in a repo the build stays shut until the answers are there. Purpose, strategy, opportunities, then delivery and market feedback. It adds skills and hooks, keeps its own state in a .claude/ folder, and won't edit the files already in your repo unless you ask it to.",
-      "version": "0.337.8",
+      "version": "0.337.10",
       "category": "Development & Workflow",
       "author": "Håvard Bartnes",
       "repository": "https://github.com/haabe/mycelium",
@@ -7174,11 +7174,33 @@
       }
     },
     {
+      "id": "neocore",
+      "name": "neocore",
+      "displayName": "NeoCore",
+      "description": "One memory for every AI you use: Claude Code, Codex and Hermes share it. Before each prompt, NeoCore adds the dated excerpts and facts that prompt needs, with zero model calls at recall.",
+      "version": "0.4.2",
+      "category": "Development & Workflow",
+      "author": "VincentPorquet777",
+      "repository": "https://github.com/VincentPorquet777/neocore",
+      "license": "Apache-2.0",
+      "codexPath": "plugins/VincentPorquet777/neocore",
+      "skills": [],
+      "mcpServers": [
+        "neocore"
+      ],
+      "tools": {
+        "codex": true,
+        "claude": false,
+        "dsh": false,
+        "mcp": true
+      }
+    },
+    {
       "id": "nicodeen",
       "name": "nicodeen",
       "displayName": "nicodeen",
       "description": "Habit-forming project decomposition, planning and test-first implementation.",
-      "version": "0.8.6",
+      "version": "0.8.20",
       "category": "Development & Workflow",
       "author": "Zagrosi",
       "repository": "https://github.com/zagrosi-code/nicodeen",
@@ -7227,7 +7249,7 @@
       "name": "nightshift",
       "displayName": "Nightshift",
       "description": "Accountable, time-bounded Codex shifts. Hand it your punch list, or let it research the product and ship complete improvements until quitting time. Progress stays on disk through compaction and resume. The morning is reviewable commits or artifact receipts, per-item token usage and time, a shift log, and the decisions that were made. When you are done reviewing the run, archive it dated so the live session stays lean.",
-      "version": "0.49.1",
+      "version": "0.53.0",
       "category": "Development & Workflow",
       "author": "Orwa Mahmoud",
       "repository": "https://github.com/orwa-mahmoud/nightshift",
@@ -7394,13 +7416,17 @@
       "name": "oh-my-openspec",
       "displayName": "oh-my-openspec",
       "description": "OpenSpec multi-agent flow for Codex CLI: $omos-init / $omos-plan / $omos-apply / $omos-retro with seven role subagents and a mechanical openspec_validate MCP gate",
-      "version": "2.1.1",
+      "version": "2.3.0",
       "category": "Development & Workflow",
       "author": "Alexeyco",
       "repository": "https://github.com/alexeyco/oh-my-openspec",
       "license": "MIT",
       "codexPath": "plugins/alexeyco/oh-my-openspec",
       "skills": [
+        {
+          "name": "openspec",
+          "path": "plugins/alexeyco/oh-my-openspec/skills/openspec/SKILL.md"
+        },
         {
           "name": "omos-plan",
           "path": "plugins/alexeyco/oh-my-openspec/skills/omos-plan/SKILL.md"
@@ -7567,10 +7593,39 @@
       }
     },
     {
+      "id": "ordewell",
+      "name": "ordewell",
+      "displayName": "Ordewell",
+      "description": "Plan one goal with Ordewell from inside Codex, review the task graph it writes, then run its tasks on Codex, Claude Code, OpenCode and the other coding agents you have, each on its own git worktree. Needs the ordewell command-line tool, installed separately.",
+      "version": "0.1.0",
+      "category": "Development & Workflow",
+      "author": "Alessandro Costanzo Ciano",
+      "repository": "https://github.com/ordewell/ordewell-codex-plugin",
+      "license": "Apache-2.0",
+      "codexPath": "plugins/ordewell/ordewell-codex-plugin",
+      "skills": [
+        {
+          "name": "ordewell-plan",
+          "path": "plugins/ordewell/ordewell-codex-plugin/skills/ordewell-plan/SKILL.md"
+        },
+        {
+          "name": "ordewell-run",
+          "path": "plugins/ordewell/ordewell-codex-plugin/skills/ordewell-run/SKILL.md"
+        }
+      ],
+      "mcpServers": [],
+      "tools": {
+        "codex": true,
+        "claude": true,
+        "dsh": true,
+        "mcp": false
+      }
+    },
+    {
       "id": "toolkit",
       "name": "toolkit",
       "displayName": "Perform Action Toolkit",
-      "description": "Reusable, configurable development actions for Codex.",
+      "description": "Reusable development actions and independent background watches for Codex.",
       "version": "0.4.5",
       "category": "Development & Workflow",
       "author": "Philipp Allgeuer",
@@ -7581,6 +7636,10 @@
         {
           "name": "perform",
           "path": "plugins/pallgeuer/la-dev-codex-plugins/plugins/toolkit/skills/perform/SKILL.md"
+        },
+        {
+          "name": "watch",
+          "path": "plugins/pallgeuer/la-dev-codex-plugins/plugins/toolkit/skills/watch/SKILL.md"
         }
       ],
       "mcpServers": [],
@@ -9749,6 +9808,31 @@
       }
     },
     {
+      "id": "rhost",
+      "name": "rhost",
+      "displayName": "rhost",
+      "description": "Operate SSH-reachable Linux hosts from coding agents via the rhost CLI or stdio MCP tools over standard OpenSSH.",
+      "version": "7.1.2",
+      "category": "Development & Workflow",
+      "author": "starfield17",
+      "repository": "https://github.com/starfield17/rhost",
+      "license": "BSD-3-Clause",
+      "codexPath": "plugins/starfield17/rhost",
+      "skills": [
+        {
+          "name": "rhost",
+          "path": "plugins/starfield17/rhost/skills/rhost/SKILL.md"
+        }
+      ],
+      "mcpServers": [],
+      "tools": {
+        "codex": true,
+        "claude": true,
+        "dsh": true,
+        "mcp": false
+      }
+    },
+    {
       "id": "river-review",
       "name": "river-review",
       "displayName": "River Review",
@@ -10381,6 +10465,28 @@
       }
     },
     {
+      "id": "slimepulse",
+      "name": "slimepulse",
+      "displayName": "SlimePulse",
+      "description": "3D WebGL2 desktop pet & visual lie-detector for Codex CLI, Claude Code, Cursor, and Gemini CLI with 4-color Truth Core, hunk-only secret & shortcut firewall, destructive-command guard, and 5-tool stdio MCP server.",
+      "version": "6.5.0",
+      "category": "Development & Workflow",
+      "author": "",
+      "repository": "https://github.com/waterdolphinkiller/slimepulse",
+      "license": "MIT",
+      "codexPath": "plugins/waterdolphinkiller/slimepulse",
+      "skills": [],
+      "mcpServers": [
+        "slimepulse"
+      ],
+      "tools": {
+        "codex": true,
+        "claude": false,
+        "dsh": false,
+        "mcp": true
+      }
+    },
+    {
       "id": "smart-glasses-skills",
       "name": "smart-glasses-skills",
       "displayName": "Smart Glasses Skills",
@@ -10484,6 +10590,28 @@
         "claude": true,
         "dsh": true,
         "mcp": false
+      }
+    },
+    {
+      "id": "somnia",
+      "name": "somnia",
+      "displayName": "Somnia",
+      "description": "Sleep-stage long-term memory for Codex and AI agents — distills idle sessions into scoped, quote-verified memories and syncs workspace rules.",
+      "version": "1.3.3",
+      "category": "Development & Workflow",
+      "author": "Cliping2077",
+      "repository": "https://github.com/Cliping2077/somnia",
+      "license": "MIT AND MPL-2.0",
+      "codexPath": "plugins/Cliping2077/somnia",
+      "skills": [],
+      "mcpServers": [
+        "somnia"
+      ],
+      "tools": {
+        "codex": true,
+        "claude": false,
+        "dsh": false,
+        "mcp": true
       }
     },
     {
@@ -11240,8 +11368,8 @@
       "id": "supercov",
       "name": "supercov",
       "displayName": "Supercov",
-      "description": "Coverage, security and code quality for coding agents.",
-      "version": "4.31.0",
+      "description": "Test coverage for coding agents: finds the code your tests miss and which test covers each line, in Vitest, Jest, pytest, Playwright, Go, Rust, Java and more.",
+      "version": "4.34.0",
       "category": "Development & Workflow",
       "author": "Supercorp",
       "repository": "https://github.com/supercorp-ai/supercov",
@@ -11402,14 +11530,18 @@
       "id": "design",
       "name": "design",
       "displayName": "Design",
-      "description": "Design skills — UX psychology, visual design, accessibility, Apple featuring readiness, and App Store regional pricing for web, SaaS, and mobile apps",
-      "version": "2.19.0",
+      "description": "Design skills — UX psychology, visual design, logo design, link previews, accessibility, Apple featuring readiness, and App Store regional pricing for web, SaaS, and mobile apps",
+      "version": "2.20.1",
       "category": "Development & Workflow",
       "author": "Tartiner Labs",
       "repository": "https://github.com/tartinerlabs/skills",
       "license": "MIT",
       "codexPath": "plugins/tartinerlabs/skills",
       "skills": [
+        {
+          "name": "link-previews",
+          "path": "plugins/tartinerlabs/skills/skills/link-previews/SKILL.md"
+        },
         {
           "name": "ux-psychology",
           "path": "plugins/tartinerlabs/skills/skills/ux-psychology/SKILL.md"
@@ -11425,6 +11557,10 @@
         {
           "name": "accessibility",
           "path": "plugins/tartinerlabs/skills/skills/accessibility/SKILL.md"
+        },
+        {
+          "name": "logo-design",
+          "path": "plugins/tartinerlabs/skills/skills/logo-design/SKILL.md"
         },
         {
           "name": "visual-design",
@@ -12165,7 +12301,7 @@
       "name": "telbox-ai",
       "displayName": "Telbox AI",
       "description": "When Codex needs a decision, it can send a question to the Telbox app on your phone. Tap a choice to send your answer back to the session.",
-      "version": "0.1.9",
+      "version": "0.1.10",
       "category": "Development & Workflow",
       "author": "Telbox",
       "repository": "https://github.com/TelboxAI/telbox-ai-plugins",
@@ -12286,7 +12422,7 @@
       "name": "token-optimizer",
       "displayName": "Token Optimizer",
       "description": "Context-window optimization: caching, compression, and smart file tooling that cut token usage 60-90%.",
-      "version": "7.11.0",
+      "version": "7.12.0",
       "category": "Development & Workflow",
       "author": "ooples",
       "repository": "https://github.com/ooples/token-optimizer-mcp",
@@ -13394,6 +13530,35 @@
       }
     },
     {
+      "id": "whydone",
+      "name": "whydone",
+      "displayName": "whydone",
+      "description": "Repo-committed decision log for AI agents. The log skill records what was done and why, the recall skill loads it back. ADR × worklog, lives in your repo, survives git clone.",
+      "version": "1.5.0",
+      "category": "Development & Workflow",
+      "author": "Danil Chevgan",
+      "repository": "https://github.com/chevgan/whydone",
+      "license": "MIT",
+      "codexPath": "plugins/chevgan/whydone",
+      "skills": [
+        {
+          "name": "recall",
+          "path": "plugins/chevgan/whydone/codex/skills/recall/SKILL.md"
+        },
+        {
+          "name": "log",
+          "path": "plugins/chevgan/whydone/codex/skills/log/SKILL.md"
+        }
+      ],
+      "mcpServers": [],
+      "tools": {
+        "codex": true,
+        "claude": true,
+        "dsh": true,
+        "mcp": false
+      }
+    },
+    {
       "id": "wingman",
       "name": "wingman",
       "displayName": "Wingman",
@@ -13761,13 +13926,17 @@
       "name": "amq-cli",
       "displayName": "Agent Message Queue",
       "description": "Agent Message Queue - file-based inter-agent messaging with co-op mode, cross-project federation, and orchestrator integrations",
-      "version": "0.214.0",
+      "version": "0.224.0",
       "category": "Tools & Integrations",
       "author": "Aviv Sinai",
       "repository": "https://github.com/avivsinai/agent-message-queue",
       "license": "MIT",
       "codexPath": "plugins/avivsinai/agent-message-queue",
       "skills": [
+        {
+          "name": "amq-builder",
+          "path": "plugins/avivsinai/agent-message-queue/skills/amq-builder/SKILL.md"
+        },
         {
           "name": "amq-cli",
           "path": "plugins/avivsinai/agent-message-queue/skills/amq-cli/SKILL.md"
@@ -13783,6 +13952,10 @@
         {
           "name": "amq-remote",
           "path": "plugins/avivsinai/agent-message-queue/skills/amq-remote/SKILL.md"
+        },
+        {
+          "name": "amq-reviewer",
+          "path": "plugins/avivsinai/agent-message-queue/skills/amq-reviewer/SKILL.md"
         },
         {
           "name": "amq-spec",
@@ -13985,7 +14158,7 @@
       "id": "ahel",
       "name": "ahel",
       "displayName": "Ahel",
-      "description": "Data and tools for your AI agent: company and people enrichment, SEO and SERP data, social media data, official EU business registers and more, from one catalog. Pay per call; each call's price is shown before it runs.",
+      "description": "Data and tools for your AI agent: company and people enrichment, SEO and SERP data, social media data, official European business registers and more, from one catalog. Pay only for what it finds; each call's price is shown before it runs.",
       "version": "1.0.0",
       "category": "Tools & Integrations",
       "author": "Ahel Technologies",
@@ -14007,8 +14180,8 @@
       "id": "ai-science-tracker",
       "name": "ai-science-tracker",
       "displayName": "AI Science Tracker",
-      "description": "Search a curated catalog of AI-enabled scientific discoveries, open research questions, open math problems solved by AI agents and the global vulnerability dataset, each linked to its original source.",
-      "version": "1.6.1",
+      "description": "Search a curated catalog of AI-enabled scientific discoveries, open research questions, open math problems attacked by AI agents and the global vulnerability dataset, each linked to its original source.",
+      "version": "1.6.3",
       "category": "Tools & Integrations",
       "author": "AI Science Tracker",
       "repository": "https://github.com/marcello-pichini/ai-science-tracker",
@@ -14694,7 +14867,7 @@
       "name": "bkt",
       "displayName": "Bitbucket CLI",
       "description": "Bitbucket CLI - manage repos, PRs, branches, webhooks, and pipelines for both Data Center and Cloud",
-      "version": "0.41.1",
+      "version": "0.42.0",
       "category": "Tools & Integrations",
       "author": "Aviv Sinai",
       "repository": "https://github.com/avivsinai/bitbucket-cli",
@@ -14843,7 +15016,7 @@
       "name": "bull-estate",
       "displayName": "Bull Estate",
       "description": "Turn a sketch, a 2D floor plan or listing photos into a Blender 3D model, visualizations true to that model, and narrated listing films. Property tour videos, virtual staging with before/after, floor plan to walkthrough, launch films from architectural renders, twilight and luxury exteriors, on-camera presenters and voiceover in English and Hebrew, music, captions, branded price and agent overlays, and 9:16 reels for Instagram, TikTok and YouTube Shorts. Bull Estate works in Claude, Claude Code, ChatGPT and Codex. After adding, connect the Bull Estate server and sign in.",
-      "version": "0.5.0",
+      "version": "0.5.5",
       "category": "Tools & Integrations",
       "author": "Bull Estate",
       "repository": "https://github.com/bullestate/bull-estate",
@@ -14857,6 +15030,10 @@
         {
           "name": "virtual-staging",
           "path": "plugins/bullestate/bull-estate/skills/virtual-staging/SKILL.md"
+        },
+        {
+          "name": "get-started",
+          "path": "plugins/bullestate/bull-estate/skills/get-started/SKILL.md"
         },
         {
           "name": "music",
@@ -14990,7 +15167,7 @@
       "name": "candor-finance",
       "displayName": "Candor Finance",
       "description": "Candor helps you reach your money goals with ChatGPT, Claude, or the AI agent you already use. It is the finance app your AI agent runs. Your agent sets up goals and a budget with you from your real bank, card, loan, and investment accounts, and keeps your plan and decisions between conversations. Candor reviews your records and notes and finds where you have the most to gain, with why it matters and the records behind it. Every figure comes from your records. Candor never moves money.",
-      "version": "1.3.13",
+      "version": "1.3.14",
       "category": "Tools & Integrations",
       "author": "Candor",
       "repository": "https://github.com/candorsystems/candor-finance",
@@ -17085,7 +17262,7 @@
       "name": "oh",
       "displayName": "OHputer",
       "description": "A Mac workspace for swarmriding with Claude Code and Codex. Split work across sessions, answer an agent’s question and see token usage on your machines.",
-      "version": "0.1.7",
+      "version": "0.1.8",
       "category": "Tools & Integrations",
       "author": "Hraness",
       "repository": "https://github.com/hraness/product-skills",
@@ -17159,7 +17336,7 @@
       "name": "deja-vu",
       "displayName": "deja-vu",
       "description": "deja-vu: memory for coding agents from the sessions already on your disk — Claude Code, Codex, Cursor, opencode and forty-nine more — including work from before it was installed.",
-      "version": "0.25.3",
+      "version": "0.25.4",
       "category": "Tools & Integrations",
       "author": "vshulcz",
       "repository": "https://github.com/vshulcz/deja-vu",
@@ -17324,7 +17501,7 @@
       "name": "dex",
       "displayName": "Exmergo Dex",
       "description": "Analytics engineering for Claude Code and any agent: data warehouse exploration, dbt transformation and semantic modeling, and schema-drift maintenance on dbt.",
-      "version": "1.19.3",
+      "version": "1.19.4",
       "category": "Tools & Integrations",
       "author": "Exmergo, Inc.",
       "repository": "https://github.com/exmergo/dex",
@@ -19140,6 +19317,33 @@
       }
     },
     {
+      "id": "feedmcp",
+      "name": "feedmcp",
+      "displayName": "FeedMCP",
+      "description": "Public social media, creator marketing, ad library and search trend data from Xiaohongshu (RedNote + PGY), Douyin (+ Xingtu & Ocean Engine Index), WeChat Official Accounts/Channels/Search, Weibo, Bilibili, Zhihu, Kuaishou, TikTok, YouTube, X, Instagram, Reddit and LinkedIn in Codex. Pay per call from $0.0003; failed calls are free.",
+      "version": "0.1.0",
+      "category": "Tools & Integrations",
+      "author": "FeedMCP",
+      "repository": "https://github.com/FeedMCP/codex-feedmcp",
+      "license": "MIT",
+      "codexPath": "plugins/FeedMCP/codex-feedmcp",
+      "skills": [
+        {
+          "name": "feedmcp-data",
+          "path": "plugins/FeedMCP/codex-feedmcp/skills/feedmcp-data/SKILL.md"
+        }
+      ],
+      "mcpServers": [
+        "feedmcp"
+      ],
+      "tools": {
+        "codex": true,
+        "claude": true,
+        "dsh": true,
+        "mcp": true
+      }
+    },
+    {
       "id": "feishu2codex",
       "name": "feishu2codex",
       "displayName": "Feishu to Codex",
@@ -19273,11 +19477,40 @@
       }
     },
     {
+      "id": "feraterra",
+      "name": "feraterra",
+      "displayName": "FeraTerra",
+      "description": "Deterministic C++23 L3 FIFO order-book and prediction-market backtester for Polymarket and Hyperliquid with hosted Streamable HTTP MCP gateway.",
+      "version": "1.0.3",
+      "category": "Tools & Integrations",
+      "author": "FeraTerra",
+      "repository": "https://github.com/FeraTerra/quant-execution-skill",
+      "license": "MIT",
+      "codexPath": "plugins/FeraTerra/quant-execution-skill",
+      "skills": [
+        {
+          "name": "quant-execution-skill",
+          "path": "plugins/FeraTerra/quant-execution-skill/SKILL.md"
+        },
+        {
+          "name": "orderbook-backtest-auditor",
+          "path": "plugins/FeraTerra/quant-execution-skill/skills/orderbook-backtest-auditor/SKILL.md"
+        }
+      ],
+      "mcpServers": [],
+      "tools": {
+        "codex": true,
+        "claude": true,
+        "dsh": true,
+        "mcp": false
+      }
+    },
+    {
       "id": "fetchproof",
       "name": "fetchproof",
       "displayName": "Fetchproof",
-      "description": "Agent Skills for live public data: creator teardowns, viral hook and outlier research for YouTube and TikTok, Meta Ad Library competitor research, and YouTube transcripts. For Claude Code, Codex, and Cursor.",
-      "version": "0.3.0",
+      "description": "Agent Skills for live public data: creator teardowns, viral hook and outlier research for YouTube and TikTok, Meta Ad Library competitor research, YouTube transcripts, and Reddit pain-point research. For Claude Code, Codex, and Cursor.",
+      "version": "0.4.0",
       "category": "Tools & Integrations",
       "author": "Fetchproof",
       "repository": "https://github.com/fetchproof/skill",
@@ -19295,6 +19528,10 @@
         {
           "name": "viral-hooks",
           "path": "plugins/fetchproof/skill/skills/viral-hooks/SKILL.md"
+        },
+        {
+          "name": "reddit-pain-points",
+          "path": "plugins/fetchproof/skill/skills/reddit-pain-points/SKILL.md"
         },
         {
           "name": "creator-teardown",
@@ -19584,8 +19821,8 @@
       "id": "groundsocial-skills",
       "name": "groundsocial-skills",
       "displayName": "Groundsocial",
-      "description": "Social media research skills on the Groundsocial API: brand mention scans, competitor social audits, creator vetting, subreddit research, TikTok trend scans, YouTube transcript research and comment mining, on public data from Reddit, X, TikTok, Instagram, YouTube and 70+ more platforms.",
-      "version": "1.0.0",
+      "description": "Nineteen social media research workflows on public data from 82 platforms: viral outliers, Reddit pain points, competitor ad teardowns, influencer shortlists, app review insights, trend radar, launch buzz, lead signals, hashtag and music trends, Telegram channels, brand mentions, creator vetting and more.",
+      "version": "1.1.0",
       "category": "Tools & Integrations",
       "author": "Groundsocial",
       "repository": "https://github.com/shivanshmehendiratta/groundsocial-skills",
@@ -19593,12 +19830,32 @@
       "codexPath": "plugins/shivanshmehendiratta/groundsocial-skills",
       "skills": [
         {
+          "name": "cross-platform-digest",
+          "path": "plugins/shivanshmehendiratta/groundsocial-skills/skills/cross-platform-digest/SKILL.md"
+        },
+        {
           "name": "groundsocial-api",
           "path": "plugins/shivanshmehendiratta/groundsocial-skills/skills/groundsocial-api/SKILL.md"
         },
         {
+          "name": "lead-signals",
+          "path": "plugins/shivanshmehendiratta/groundsocial-skills/skills/lead-signals/SKILL.md"
+        },
+        {
           "name": "youtube-transcript-research",
           "path": "plugins/shivanshmehendiratta/groundsocial-skills/skills/youtube-transcript-research/SKILL.md"
+        },
+        {
+          "name": "telegram-channel-monitor",
+          "path": "plugins/shivanshmehendiratta/groundsocial-skills/skills/telegram-channel-monitor/SKILL.md"
+        },
+        {
+          "name": "launch-buzz-tracker",
+          "path": "plugins/shivanshmehendiratta/groundsocial-skills/skills/launch-buzz-tracker/SKILL.md"
+        },
+        {
+          "name": "viral-outlier-finder",
+          "path": "plugins/shivanshmehendiratta/groundsocial-skills/skills/viral-outlier-finder/SKILL.md"
         },
         {
           "name": "brand-mention-scan",
@@ -19609,12 +19866,40 @@
           "path": "plugins/shivanshmehendiratta/groundsocial-skills/skills/tiktok-trend-scan/SKILL.md"
         },
         {
+          "name": "app-review-insights",
+          "path": "plugins/shivanshmehendiratta/groundsocial-skills/skills/app-review-insights/SKILL.md"
+        },
+        {
+          "name": "trend-radar",
+          "path": "plugins/shivanshmehendiratta/groundsocial-skills/skills/trend-radar/SKILL.md"
+        },
+        {
           "name": "creator-vetting",
           "path": "plugins/shivanshmehendiratta/groundsocial-skills/skills/creator-vetting/SKILL.md"
         },
         {
           "name": "comment-mining",
           "path": "plugins/shivanshmehendiratta/groundsocial-skills/skills/comment-mining/SKILL.md"
+        },
+        {
+          "name": "music-trend-tracker",
+          "path": "plugins/shivanshmehendiratta/groundsocial-skills/skills/music-trend-tracker/SKILL.md"
+        },
+        {
+          "name": "competitor-ad-teardown",
+          "path": "plugins/shivanshmehendiratta/groundsocial-skills/skills/competitor-ad-teardown/SKILL.md"
+        },
+        {
+          "name": "hashtag-research",
+          "path": "plugins/shivanshmehendiratta/groundsocial-skills/skills/hashtag-research/SKILL.md"
+        },
+        {
+          "name": "reddit-pain-point-miner",
+          "path": "plugins/shivanshmehendiratta/groundsocial-skills/skills/reddit-pain-point-miner/SKILL.md"
+        },
+        {
+          "name": "influencer-shortlist",
+          "path": "plugins/shivanshmehendiratta/groundsocial-skills/skills/influencer-shortlist/SKILL.md"
         },
         {
           "name": "subreddit-research",
@@ -19713,6 +19998,39 @@
       }
     },
     {
+      "id": "imzala",
+      "name": "imzala",
+      "displayName": "imzala.net İçtihat Arşivi",
+      "description": "GÜNLÜK GÜNCELLENİR, HEP TAZE. imzala.net Türk içtihat ve mevzuat arşivi: karar ve madde metni, atıf ağı, süre/faiz hesabı, künye doğrulama, dilekçe yazımı.",
+      "version": "1.1.5",
+      "category": "Tools & Integrations",
+      "author": "imzala.net",
+      "repository": "https://github.com/asimokat/imzala-eklenti",
+      "license": "MIT",
+      "codexPath": "plugins/asimokat/imzala-eklenti",
+      "skills": [
+        {
+          "name": "get-started",
+          "path": "plugins/asimokat/imzala-eklenti/skills/get-started/SKILL.md"
+        },
+        {
+          "name": "dilekce-yazimi",
+          "path": "plugins/asimokat/imzala-eklenti/skills/dilekce-yazimi/SKILL.md"
+        },
+        {
+          "name": "ictihat-arastirma",
+          "path": "plugins/asimokat/imzala-eklenti/skills/ictihat-arastirma/SKILL.md"
+        }
+      ],
+      "mcpServers": [],
+      "tools": {
+        "codex": true,
+        "claude": true,
+        "dsh": true,
+        "mcp": false
+      }
+    },
+    {
       "id": "installtally",
       "name": "installtally",
       "displayName": "InstallTally",
@@ -19757,6 +20075,47 @@
         "claude": true,
         "dsh": true,
         "mcp": true
+      }
+    },
+    {
+      "id": "iprwise",
+      "name": "iprwise",
+      "displayName": "IPRwise",
+      "description": "IPRwise global IP & WIPO intelligence (25 read-only tools): country IP facts for 191 jurisdictions with official sources, filing routes, statutory deadlines, official fees, Madrid/Hague/PCT data, 25,000+ IP attorneys and open tasks.",
+      "version": "1.2.3",
+      "category": "Tools & Integrations",
+      "author": "IPRwise",
+      "repository": "https://github.com/asimokat/iprwise-eklenti",
+      "license": "MIT",
+      "codexPath": "plugins/asimokat/iprwise-eklenti",
+      "skills": [
+        {
+          "name": "get-started",
+          "path": "plugins/asimokat/iprwise-eklenti/skills/get-started/SKILL.md"
+        },
+        {
+          "name": "ip-watch-and-leads",
+          "path": "plugins/asimokat/iprwise-eklenti/skills/ip-watch-and-leads/SKILL.md"
+        },
+        {
+          "name": "filing-strategy",
+          "path": "plugins/asimokat/iprwise-eklenti/skills/filing-strategy/SKILL.md"
+        },
+        {
+          "name": "refusal-triage",
+          "path": "plugins/asimokat/iprwise-eklenti/skills/refusal-triage/SKILL.md"
+        },
+        {
+          "name": "foreign-associate",
+          "path": "plugins/asimokat/iprwise-eklenti/skills/foreign-associate/SKILL.md"
+        }
+      ],
+      "mcpServers": [],
+      "tools": {
+        "codex": true,
+        "claude": true,
+        "dsh": true,
+        "mcp": false
       }
     },
     {
@@ -20480,7 +20839,7 @@
       "name": "linkedin-skills",
       "displayName": "LinkedIn Skills",
       "description": "12 Claude Code and Codex skills for LinkedIn marketing: post writing, comment drafting, reply handler (single + whole-thread sweep), hook extractor, humanizer (rewrite + audit + emoji + detector + rules sub-tools), profile optimizer, content planner, content repurposer, employee advocacy, thread monitor (author replies), engager analytics (likers + commenters ICP segmentation), interviewer (Story Bank of receipts, turning points and positions).",
-      "version": "1.1.31",
+      "version": "1.1.32",
       "category": "Tools & Integrations",
       "author": "Serge Bulaev",
       "repository": "https://github.com/sergebulaev/linkedin-skills",
@@ -21023,7 +21382,7 @@
       "name": "manuwright",
       "displayName": "ManuWright",
       "description": "Evidence-bound medical manuscript workflow. Requires the manuwright CLI of the same version.",
-      "version": "1.10.15",
+      "version": "1.11.3",
       "category": "Tools & Integrations",
       "author": "Sang-Min Park",
       "repository": "https://github.com/grotyx/Academic_writing_c_claudecode",
@@ -21224,6 +21583,35 @@
         "claude": true,
         "dsh": true,
         "mcp": true
+      }
+    },
+    {
+      "id": "mimikflow",
+      "name": "mimikflow",
+      "displayName": "MimikFlow",
+      "description": "Work your hot leads from your AI assistant: buying signals, multichannel follow-up (LinkedIn, email, WhatsApp), who to call first, replies to approve and booked meetings.",
+      "version": "1.2.1",
+      "category": "Tools & Integrations",
+      "author": "DanMind SASU",
+      "repository": "https://github.com/mohamedalani/mimikflow-mcp",
+      "license": "MIT",
+      "codexPath": "plugins/mohamedalani/mimikflow-mcp",
+      "skills": [
+        {
+          "name": "multichannel-follow-up",
+          "path": "plugins/mohamedalani/mimikflow-mcp/skills/multichannel-follow-up/SKILL.md"
+        },
+        {
+          "name": "hot-leads-daily-rundown",
+          "path": "plugins/mohamedalani/mimikflow-mcp/skills/hot-leads-daily-rundown/SKILL.md"
+        }
+      ],
+      "mcpServers": [],
+      "tools": {
+        "codex": true,
+        "claude": true,
+        "dsh": true,
+        "mcp": false
       }
     },
     {
@@ -21991,7 +22379,7 @@
       "name": "omnifire",
       "displayName": "OmniFire",
       "description": "Draft, schedule and publish social media posts, reply to comments and reviews, and track results.",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "category": "Tools & Integrations",
       "author": "NiceMatrix Technologies Inc.",
       "repository": "https://github.com/EasyJoy-Technologies/omnifire-agent-plugin",
@@ -22360,7 +22748,7 @@
       "name": "plori",
       "displayName": "plori",
       "description": "Create and drive plori cloud agents (each an AI agent in its own cloud environment) over MCP. Bundles the plori skill so Codex knows the connect flow and the tool surface.",
-      "version": "0.3.18",
+      "version": "0.3.19",
       "category": "Tools & Integrations",
       "author": "plori",
       "repository": "https://github.com/plori-ai/codex-plugin",
@@ -22613,8 +23001,8 @@
       "id": "pronounce",
       "name": "pronounce",
       "displayName": "Pronounce",
-      "description": "Pronounce developer jargon out loud — 1999+ confidence-tagged entries (Neon, Carbon, Hydrogen, Argon, GIF, JSON, JWT, …). Ships the pronounce-word skill and the pronounce MCP server.",
-      "version": "2.48.0",
+      "description": "Pronounce developer jargon out loud — 2000+ confidence-tagged entries (Neon, Carbon, Hydrogen, Argon, GIF, JSON, JWT, …). Ships the pronounce-word skill and the pronounce MCP server.",
+      "version": "2.49.0",
       "category": "Tools & Integrations",
       "author": "anzy-renlab-ai",
       "repository": "https://github.com/anzy-renlab-ai/pronounce",
@@ -22798,7 +23186,7 @@
       "name": "pushary",
       "displayName": "Pushary",
       "description": "Push notifications and human-in-the-loop for AI agents. Get a push when a task finishes, and answer the agent from your phone while you are away from the keyboard.",
-      "version": "0.1.10",
+      "version": "0.1.12",
       "category": "Tools & Integrations",
       "author": "Pushary",
       "repository": "https://github.com/Pushary/pushary-skill",
@@ -23033,7 +23421,7 @@
       "name": "remove-ai-watermarks",
       "displayName": "Remove AI Watermarks",
       "description": "Identify and remove AI provenance marks from images, video, audio, and text the user generated or edited, using the remove-ai-watermarks CLI.",
-      "version": "1.0.32",
+      "version": "1.0.33",
       "category": "Tools & Integrations",
       "author": "wiltodelta",
       "repository": "https://github.com/wiltodelta/remove-ai-watermarks",
@@ -23371,14 +23759,34 @@
       "id": "ru-marketplace-mcp",
       "name": "ru-marketplace-mcp",
       "displayName": "ru-marketplace-mcp",
-      "description": "Двенадцать площадок РФ и Китая (Wildberries, Ozon, Яндекс Маркет, Авито, Циан, AliExpress, Taobao, Детский мир, Мегамаркет, Lamoda, DNS, Ситилинк) как MCP-серверы и 14 навыков. Сравнение цен без ключей API.",
-      "version": "2.12.0",
+      "description": "51 площадка РФ и Китая (маркетплейсы, ПК-железо, 12 продуктовых сетей, 6 DIY, 4 аптеки, 5 цифровых площадок, книги, косметика, объявления и Циан) — 122 MCP-инструмента, 6 промптов и 53 навыка без ключей API по умолчанию.",
+      "version": "3.0.1",
       "category": "Tools & Integrations",
       "author": "Vladimir-Human",
       "repository": "https://github.com/Vladimir-Human/ru-marketplace-mcp",
       "license": "MIT",
       "codexPath": "plugins/Vladimir-Human/ru-marketplace-mcp",
       "skills": [
+        {
+          "name": "goldapple-connector",
+          "path": "plugins/Vladimir-Human/ru-marketplace-mcp/skills/goldapple-connector/SKILL.md"
+        },
+        {
+          "name": "dixy-connector",
+          "path": "plugins/Vladimir-Human/ru-marketplace-mcp/skills/dixy-connector/SKILL.md"
+        },
+        {
+          "name": "vseinstrumenti-connector",
+          "path": "plugins/Vladimir-Human/ru-marketplace-mcp/skills/vseinstrumenti-connector/SKILL.md"
+        },
+        {
+          "name": "youla-connector",
+          "path": "plugins/Vladimir-Human/ru-marketplace-mcp/skills/youla-connector/SKILL.md"
+        },
+        {
+          "name": "kns-connector",
+          "path": "plugins/Vladimir-Human/ru-marketplace-mcp/skills/kns-connector/SKILL.md"
+        },
         {
           "name": "mpstats-connector",
           "path": "plugins/Vladimir-Human/ru-marketplace-mcp/skills/mpstats-connector/SKILL.md"
@@ -23396,8 +23804,36 @@
           "path": "plugins/Vladimir-Human/ru-marketplace-mcp/skills/compare-prices/SKILL.md"
         },
         {
+          "name": "lavka-connector",
+          "path": "plugins/Vladimir-Human/ru-marketplace-mcp/skills/lavka-connector/SKILL.md"
+        },
+        {
+          "name": "metro-connector",
+          "path": "plugins/Vladimir-Human/ru-marketplace-mcp/skills/metro-connector/SKILL.md"
+        },
+        {
+          "name": "mvideo-connector",
+          "path": "plugins/Vladimir-Human/ru-marketplace-mcp/skills/mvideo-connector/SKILL.md"
+        },
+        {
+          "name": "magnit-connector",
+          "path": "plugins/Vladimir-Human/ru-marketplace-mcp/skills/magnit-connector/SKILL.md"
+        },
+        {
           "name": "ozon-connector",
           "path": "plugins/Vladimir-Human/ru-marketplace-mcp/skills/ozon-connector/SKILL.md"
+        },
+        {
+          "name": "ggsel-connector",
+          "path": "plugins/Vladimir-Human/ru-marketplace-mcp/skills/ggsel-connector/SKILL.md"
+        },
+        {
+          "name": "priceru-connector",
+          "path": "plugins/Vladimir-Human/ru-marketplace-mcp/skills/priceru-connector/SKILL.md"
+        },
+        {
+          "name": "petrovich-connector",
+          "path": "plugins/Vladimir-Human/ru-marketplace-mcp/skills/petrovich-connector/SKILL.md"
         },
         {
           "name": "aliexpress-connector",
@@ -23408,20 +23844,76 @@
           "path": "plugins/Vladimir-Human/ru-marketplace-mcp/skills/detmir-connector/SKILL.md"
         },
         {
+          "name": "auchan-connector",
+          "path": "plugins/Vladimir-Human/ru-marketplace-mcp/skills/auchan-connector/SKILL.md"
+        },
+        {
+          "name": "av-connector",
+          "path": "plugins/Vladimir-Human/ru-marketplace-mcp/skills/av-connector/SKILL.md"
+        },
+        {
           "name": "lamoda-connector",
           "path": "plugins/Vladimir-Human/ru-marketplace-mcp/skills/lamoda-connector/SKILL.md"
+        },
+        {
+          "name": "bit28-connector",
+          "path": "plugins/Vladimir-Human/ru-marketplace-mcp/skills/bit28-connector/SKILL.md"
+        },
+        {
+          "name": "chitaigorod-connector",
+          "path": "plugins/Vladimir-Human/ru-marketplace-mcp/skills/chitaigorod-connector/SKILL.md"
+        },
+        {
+          "name": "baucenter-connector",
+          "path": "plugins/Vladimir-Human/ru-marketplace-mcp/skills/baucenter-connector/SKILL.md"
         },
         {
           "name": "taobao-connector",
           "path": "plugins/Vladimir-Human/ru-marketplace-mcp/skills/taobao-connector/SKILL.md"
         },
         {
+          "name": "lemanapro-connector",
+          "path": "plugins/Vladimir-Human/ru-marketplace-mcp/skills/lemanapro-connector/SKILL.md"
+        },
+        {
           "name": "citilink-connector",
           "path": "plugins/Vladimir-Human/ru-marketplace-mcp/skills/citilink-connector/SKILL.md"
         },
         {
+          "name": "compday-connector",
+          "path": "plugins/Vladimir-Human/ru-marketplace-mcp/skills/compday-connector/SKILL.md"
+        },
+        {
+          "name": "yandex-eda-connector",
+          "path": "plugins/Vladimir-Human/ru-marketplace-mcp/skills/yandex-eda-connector/SKILL.md"
+        },
+        {
+          "name": "wmcentre-connector",
+          "path": "plugins/Vladimir-Human/ru-marketplace-mcp/skills/wmcentre-connector/SKILL.md"
+        },
+        {
           "name": "marketplace",
           "path": "plugins/Vladimir-Human/ru-marketplace-mcp/skills/marketplace/SKILL.md"
+        },
+        {
+          "name": "eapteka-connector",
+          "path": "plugins/Vladimir-Human/ru-marketplace-mcp/skills/eapteka-connector/SKILL.md"
+        },
+        {
+          "name": "plati-connector",
+          "path": "plugins/Vladimir-Human/ru-marketplace-mcp/skills/plati-connector/SKILL.md"
+        },
+        {
+          "name": "funpay-connector",
+          "path": "plugins/Vladimir-Human/ru-marketplace-mcp/skills/funpay-connector/SKILL.md"
+        },
+        {
+          "name": "nix-connector",
+          "path": "plugins/Vladimir-Human/ru-marketplace-mcp/skills/nix-connector/SKILL.md"
+        },
+        {
+          "name": "regard-connector",
+          "path": "plugins/Vladimir-Human/ru-marketplace-mcp/skills/regard-connector/SKILL.md"
         },
         {
           "name": "dns-connector",
@@ -23432,12 +23924,64 @@
           "path": "plugins/Vladimir-Human/ru-marketplace-mcp/skills/yandex-connector/SKILL.md"
         },
         {
+          "name": "uteka-connector",
+          "path": "plugins/Vladimir-Human/ru-marketplace-mcp/skills/uteka-connector/SKILL.md"
+        },
+        {
+          "name": "maxidom-connector",
+          "path": "plugins/Vladimir-Human/ru-marketplace-mcp/skills/maxidom-connector/SKILL.md"
+        },
+        {
+          "name": "lenta-connector",
+          "path": "plugins/Vladimir-Human/ru-marketplace-mcp/skills/lenta-connector/SKILL.md"
+        },
+        {
+          "name": "pyaterochka-connector",
+          "path": "plugins/Vladimir-Human/ru-marketplace-mcp/skills/pyaterochka-connector/SKILL.md"
+        },
+        {
           "name": "cian-connector",
           "path": "plugins/Vladimir-Human/ru-marketplace-mcp/skills/cian-connector/SKILL.md"
         },
         {
+          "name": "apteka-connector",
+          "path": "plugins/Vladimir-Human/ru-marketplace-mcp/skills/apteka-connector/SKILL.md"
+        },
+        {
+          "name": "onlinetrade-connector",
+          "path": "plugins/Vladimir-Human/ru-marketplace-mcp/skills/onlinetrade-connector/SKILL.md"
+        },
+        {
+          "name": "vkusvill-connector",
+          "path": "plugins/Vladimir-Human/ru-marketplace-mcp/skills/vkusvill-connector/SKILL.md"
+        },
+        {
+          "name": "zdravcity-connector",
+          "path": "plugins/Vladimir-Human/ru-marketplace-mcp/skills/zdravcity-connector/SKILL.md"
+        },
+        {
+          "name": "playerok-connector",
+          "path": "plugins/Vladimir-Human/ru-marketplace-mcp/skills/playerok-connector/SKILL.md"
+        },
+        {
+          "name": "domlenta-connector",
+          "path": "plugins/Vladimir-Human/ru-marketplace-mcp/skills/domlenta-connector/SKILL.md"
+        },
+        {
+          "name": "perekrestok-connector",
+          "path": "plugins/Vladimir-Human/ru-marketplace-mcp/skills/perekrestok-connector/SKILL.md"
+        },
+        {
+          "name": "eldorado-connector",
+          "path": "plugins/Vladimir-Human/ru-marketplace-mcp/skills/eldorado-connector/SKILL.md"
+        },
+        {
           "name": "avito-connector",
           "path": "plugins/Vladimir-Human/ru-marketplace-mcp/skills/avito-connector/SKILL.md"
+        },
+        {
+          "name": "globus-connector",
+          "path": "plugins/Vladimir-Human/ru-marketplace-mcp/skills/globus-connector/SKILL.md"
         }
       ],
       "mcpServers": [
@@ -23799,11 +24343,31 @@
       }
     },
     {
+      "id": "sendbird-client",
+      "name": "sendbird-client",
+      "displayName": "Sendbird Client Plugin",
+      "description": "Add Sendbird Chat (including authentication and sessions), UIKit, and Calls to iOS, Android, React, and React Native apps from Claude Code or Codex, writing code from verified documentation and the Sendbird SDK you have installed. It runs local shell scripts as hooks. See \"What runs on your machine\" in the README.",
+      "version": "1.0.9",
+      "category": "Tools & Integrations",
+      "author": "Sendbird",
+      "repository": "https://github.com/sendbird/sendbird-client-plugin",
+      "license": "Apache-2.0",
+      "codexPath": "plugins/sendbird/sendbird-client-plugin",
+      "skills": [],
+      "mcpServers": [],
+      "tools": {
+        "codex": true,
+        "claude": false,
+        "dsh": false,
+        "mcp": false
+      }
+    },
+    {
       "id": "sendpaper",
       "name": "sendpaper",
       "displayName": "Sendpaper",
       "description": "Print and mail real postcards and letters to US addresses via USPS First-Class. The agent drafts the mail and shows an exact print preview; you pay on Sendpaper's checkout page, or approve a one-time Stripe Link payment.",
-      "version": "1.0.8",
+      "version": "1.0.9",
       "category": "Tools & Integrations",
       "author": "Sendpaper",
       "repository": "https://github.com/ryan-tish/sendpaper-plugin",
@@ -24178,6 +24742,57 @@
       }
     },
     {
+      "id": "slatebox",
+      "name": "slatebox",
+      "displayName": "Slatebox",
+      "description": "Open-source team canvas for people and agents. Draw mind maps, flowcharts, Gantt project plans, boards and presentations as real notes and lines on a slate your team edits live, then read slates back, comment on them and ask the Slatebox agent to help.",
+      "version": "0.2.3",
+      "category": "Tools & Integrations",
+      "author": "Slatebox LLC",
+      "repository": "https://github.com/Slatebox/slatebox-plugin",
+      "license": "MIT",
+      "codexPath": "plugins/Slatebox/slatebox-plugin",
+      "skills": [
+        {
+          "name": "read-slate",
+          "path": "plugins/Slatebox/slatebox-plugin/skills/read-slate/SKILL.md"
+        },
+        {
+          "name": "present-slate",
+          "path": "plugins/Slatebox/slatebox-plugin/skills/present-slate/SKILL.md"
+        },
+        {
+          "name": "ask-slatebox-agent",
+          "path": "plugins/Slatebox/slatebox-plugin/skills/ask-slatebox-agent/SKILL.md"
+        },
+        {
+          "name": "make-flowchart",
+          "path": "plugins/Slatebox/slatebox-plugin/skills/make-flowchart/SKILL.md"
+        },
+        {
+          "name": "add-smart-board",
+          "path": "plugins/Slatebox/slatebox-plugin/skills/add-smart-board/SKILL.md"
+        },
+        {
+          "name": "make-mind-map",
+          "path": "plugins/Slatebox/slatebox-plugin/skills/make-mind-map/SKILL.md"
+        },
+        {
+          "name": "plan-project",
+          "path": "plugins/Slatebox/slatebox-plugin/skills/plan-project/SKILL.md"
+        }
+      ],
+      "mcpServers": [
+        "slatebox"
+      ],
+      "tools": {
+        "codex": true,
+        "claude": true,
+        "dsh": true,
+        "mcp": true
+      }
+    },
+    {
       "id": "sofya",
       "name": "sofya",
       "displayName": "Sofya",
@@ -24308,30 +24923,44 @@
       }
     },
     {
-      "id": "sponge",
-      "name": "sponge",
-      "displayName": "Sponge",
-      "description": "Save articles and PDFs to a reading library captured by a computer you control. Highlight passages, keep notes, and find ideas through search or your coding agent.",
-      "version": "0.1.9",
+      "id": "spellwarden",
+      "name": "spellwarden",
+      "displayName": "Spellwarden scanner",
+      "description": "Scans agent skills, plugins, marketplaces and MCP servers with the open-source Spellwarden scanner on your machine before you install them. Also judges whether findings are real, checks updates and your own content before you publish, and sets up the scan in CI.",
+      "version": "1.14.0",
       "category": "Tools & Integrations",
-      "author": "Hraness",
-      "repository": "https://github.com/hraness/product-skills",
-      "license": "MIT",
-      "codexPath": "plugins/hraness/product-skills/plugins/sponge",
+      "author": "Spellwarden",
+      "repository": "https://github.com/spellwarden-ai/agent-plugin",
+      "license": "Apache-2.0",
+      "codexPath": "plugins/spellwarden-ai/agent-plugin",
       "skills": [
         {
-          "name": "sponge",
-          "path": "plugins/hraness/product-skills/plugins/sponge/skills/sponge/SKILL.md"
+          "name": "triage-findings",
+          "path": "plugins/spellwarden-ai/agent-plugin/skills/triage-findings/SKILL.md"
+        },
+        {
+          "name": "check-before-publish",
+          "path": "plugins/spellwarden-ai/agent-plugin/skills/check-before-publish/SKILL.md"
+        },
+        {
+          "name": "scan-before-install",
+          "path": "plugins/spellwarden-ai/agent-plugin/skills/scan-before-install/SKILL.md"
+        },
+        {
+          "name": "check-content-update",
+          "path": "plugins/spellwarden-ai/agent-plugin/skills/check-content-update/SKILL.md"
+        },
+        {
+          "name": "add-scan-to-ci",
+          "path": "plugins/spellwarden-ai/agent-plugin/skills/add-scan-to-ci/SKILL.md"
         }
       ],
-      "mcpServers": [
-        "sponge"
-      ],
+      "mcpServers": [],
       "tools": {
         "codex": true,
         "claude": true,
         "dsh": true,
-        "mcp": true
+        "mcp": false
       }
     },
     {
@@ -24438,7 +25067,7 @@
       "name": "story-skills",
       "displayName": "Story Skills",
       "description": "A suite of cross-referenced skills and CLI maintenance tools for end-to-end fiction writing in markdown, in English or any other language. Covers premise development, story initialization, character management, worldbuilding, plot structure, theme, scene craft, outlined and discovery drafting, chapter writing, interactive fiction with branching paths, series and sequels, verse, genre craft, voice and style, line editing, revision passes, continuity, pacing and fair-play checks, beta-reader feedback and simulated reader panels, editorial review, research, query letters and submission tracking, publishing and print production, adaptation, validation, reporting, indexing, word counts, and manuscript export.",
-      "version": "0.25.0",
+      "version": "0.26.0",
       "category": "Tools & Integrations",
       "author": "Daniel Dewhurst",
       "repository": "https://github.com/danjdewhurst/story-skills",
@@ -24735,7 +25364,7 @@
       "name": "sysknife",
       "displayName": "SysKnife",
       "description": "Linux sysadmin co-pilot as an MCP server: plain-language requests become typed, risk-classified actions that a privileged daemon runs only after out-of-band terminal approval, with an Ed25519-signed audit chain and automatic rollback.",
-      "version": "0.31.0",
+      "version": "0.32.0",
       "category": "Tools & Integrations",
       "author": "LACS Project",
       "repository": "https://github.com/lacs-project/sysknife",
@@ -24782,7 +25411,7 @@
       "name": "taisly-agent-kit",
       "displayName": "Taisly Agent Kit",
       "description": "Publish short-form videos to TikTok, Instagram Reels, YouTube Shorts, X, and Facebook from Codex through Taisly.",
-      "version": "0.2.10",
+      "version": "0.3.2",
       "category": "Tools & Integrations",
       "author": "Taisly",
       "repository": "https://github.com/taisly/agent",
@@ -25395,7 +26024,7 @@
       "name": "ultrafast",
       "displayName": "ultrafast",
       "description": "Shaders, 3D, motion type and camera optics, written by your agent and rendered on the GPU. The ultrafast skill (the document format and the check, look, review and export loop) and the local MCP server, uf mcp, with 20 tools. Needs the uf command: curl -fsSL https://ultrafast.mov/install.sh | sh",
-      "version": "0.2.3",
+      "version": "0.3.0",
       "category": "Tools & Integrations",
       "author": "ultrafast",
       "repository": "https://github.com/ultrafastmov/ultrafast",
@@ -25655,6 +26284,10 @@
         {
           "name": "make-a-woke-profile-with-chatgpt",
           "path": "plugins/vargHQ/skills/make-a-woke-profile-with-chatgpt/SKILL.md"
+        },
+        {
+          "name": "flux-3-1-image",
+          "path": "plugins/vargHQ/skills/flux-3-1-image/SKILL.md"
         },
         {
           "name": "varg-character-cartoon",
@@ -26018,6 +26651,41 @@
       }
     },
     {
+      "id": "viewlify",
+      "name": "viewlify",
+      "displayName": "Viewlify TikTok data",
+      "description": "Public TikTok data for Codex: videos that beat their creator's usual views, trends, hashtags and sounds by niche, plus three skills for research, video ideas and a weekly trend watch.",
+      "version": "1.0.1",
+      "category": "Tools & Integrations",
+      "author": "Viewlify",
+      "repository": "https://github.com/benjaminb10/viewlify-mcp",
+      "license": "MIT",
+      "codexPath": "plugins/benjaminb10/viewlify-mcp",
+      "skills": [
+        {
+          "name": "tiktok-trend-watch",
+          "path": "plugins/benjaminb10/viewlify-mcp/skills/tiktok-trend-watch/SKILL.md"
+        },
+        {
+          "name": "tiktok-video-ideas",
+          "path": "plugins/benjaminb10/viewlify-mcp/skills/tiktok-video-ideas/SKILL.md"
+        },
+        {
+          "name": "tiktok-outlier-research",
+          "path": "plugins/benjaminb10/viewlify-mcp/skills/tiktok-outlier-research/SKILL.md"
+        }
+      ],
+      "mcpServers": [
+        "viewlify"
+      ],
+      "tools": {
+        "codex": true,
+        "claude": true,
+        "dsh": true,
+        "mcp": true
+      }
+    },
+    {
       "id": "voicemoat-skills",
       "name": "voicemoat-skills",
       "displayName": "VoiceMoat Skills",
@@ -26223,7 +26891,7 @@
       "name": "webly",
       "displayName": "Webly",
       "description": "Publish a website, or share files and folders, at a live URL in seconds with no account. The person can claim it, edit it over MCP, and publish drafts they approve.",
-      "version": "0.15.11",
+      "version": "0.15.12",
       "category": "Tools & Integrations",
       "author": "Webly",
       "repository": "https://github.com/Webly-AI/webly-plugin",
@@ -26440,6 +27108,26 @@
       }
     },
     {
+      "id": "workouter",
+      "name": "workouter",
+      "displayName": "Workouter",
+      "description": "Build structured workouts and training plans with Codex and send them to Apple Watch: intervals, tempo runs, EMOMs, circuits, swim sets and strength. Garmin coming soon.",
+      "version": "1.0.0",
+      "category": "Tools & Integrations",
+      "author": "Workouter LLC",
+      "repository": "https://github.com/workouter-co/agent-plugins",
+      "license": "MIT",
+      "codexPath": "plugins/workouter-co/agent-plugins",
+      "skills": [],
+      "mcpServers": [],
+      "tools": {
+        "codex": true,
+        "claude": false,
+        "dsh": false,
+        "mcp": false
+      }
+    },
+    {
       "id": "worktable",
       "name": "worktable",
       "displayName": "Worktable",
@@ -26495,7 +27183,7 @@
       "name": "x-skills",
       "displayName": "X (Twitter) Skills",
       "description": "9 Claude Code and Codex skills for X (Twitter) marketing: single-tweet writing, long-form thread building, AI-tell humanizer with pre-publish audit, viral hook extraction, reply and quote-tweet drafting, profile optimization, content repurposing, audience insights, and weekly content planning. Publora is the default publish layer for tweets and threads.",
-      "version": "1.0.39",
+      "version": "1.0.40",
       "category": "Tools & Integrations",
       "author": "Serge Bulaev",
       "repository": "https://github.com/sergebulaev/x-skills",
