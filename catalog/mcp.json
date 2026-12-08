@@ -86,6 +86,13 @@
     "path": "plugins/BB-84C/bgs-modding-superpowers/.mcp.json"
   },
   {
+    "plugin": "cachescope",
+    "servers": [
+      "cachescope"
+    ],
+    "path": "plugins/TranHoaiPhu/cachescope/.mcp.json"
+  },
+  {
     "plugin": "casefile",
     "servers": [
       "casefile"
@@ -1307,6 +1314,13 @@
     "path": "plugins/sandeepkumar466/shellway-agent/.mcp.json"
   },
   {
+    "plugin": "shipkey",
+    "servers": [
+      "shipkey"
+    ],
+    "path": "plugins/chekusu/shipkey-agent-plugin/.mcp.json"
+  },
+  {
     "plugin": "shots",
     "servers": [
       "shots"
@@ -1523,6 +1537,13 @@
       "xquik"
     ],
     "path": "plugins/Xquik-dev/x-twitter-scraper/.mcp.json"
+  },
+  {
+    "plugin": "xle",
+    "servers": [
+      "xle"
+    ],
+    "path": "plugins/kodatahq/xle/.mcp.json"
   },
   {
     "plugin": "yandex-direct-for-all",

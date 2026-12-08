@@ -1,16 +1,16 @@
 {
   "summary": {
     "schema": 1,
-    "generatedAt": "2026-12-07T12:43:16.730067+00:00",
+    "generatedAt": "2026-12-08T13:57:48.498586+00:00",
     "marketplace": "awesome-codex-plugins",
     "displayName": "Awesome Codex Plugins",
     "totals": {
-      "plugins": 527,
-      "with_skills": 480,
-      "with_mcp": 218,
+      "plugins": 533,
+      "with_skills": 486,
+      "with_mcp": 221,
       "codex_only": 25
     },
-    "skillCount": 4028
+    "skillCount": 4052
   },
   "plugins": [
     {
@@ -187,7 +187,7 @@
       "name": "aegis",
       "displayName": "Aegis",
       "description": "An agentic skills framework & software development methodology that works: planning, TDD, debugging, and collaboration workflows.",
-      "version": "2.16.1",
+      "version": "2.17.0",
       "category": "Development & Workflow",
       "author": "Aegis Maintainers",
       "repository": "https://github.com/GanyuanRan/Aegis",
@@ -364,7 +364,7 @@
       "name": "agent-guard",
       "displayName": "Agent Guard",
       "description": "Local-by-default, no-telemetry hooks inspect user prompts, supported tool inputs, outputs, and changed files in every enabled Claude Code or Codex session to block or mask secret leaks. Includes opt-in PII filtering and Git/CI backstops.",
-      "version": "3.18.0",
+      "version": "3.18.3",
       "category": "Development & Workflow",
       "author": "Agent Guard contributors",
       "repository": "https://github.com/JeongJaeSoon/agent-guard",
@@ -1732,6 +1732,33 @@
       }
     },
     {
+      "id": "cachescope",
+      "name": "cachescope",
+      "displayName": "cachescope",
+      "description": "Audit prompt cache hit rate, diagnose token waste by root cause, and simulate 5m vs 1h TTL ROI across Claude Code, Pi, and Codex CLI sessions.",
+      "version": "0.2.0",
+      "category": "Development & Workflow",
+      "author": "TranHoaiPhu",
+      "repository": "https://github.com/TranHoaiPhu/cachescope",
+      "license": "MIT",
+      "codexPath": "plugins/TranHoaiPhu/cachescope",
+      "skills": [
+        {
+          "name": "cachescope",
+          "path": "plugins/TranHoaiPhu/cachescope/skills/cachescope/SKILL.md"
+        }
+      ],
+      "mcpServers": [
+        "cachescope"
+      ],
+      "tools": {
+        "codex": true,
+        "claude": true,
+        "dsh": true,
+        "mcp": true
+      }
+    },
+    {
       "id": "casefile",
       "name": "casefile",
       "displayName": "Casefile",
@@ -2010,7 +2037,7 @@
       "name": "claude-octopus",
       "displayName": "Claude Octopus",
       "description": "Multi-LLM orchestration with Double Diamond workflows, provider routing, safety gates, and automation. Dispatches to Codex, Antigravity, Cursor CLI, Grok, Copilot, Qwen, Perplexity, OpenRouter, OrcaRouter, Ollama, OpenCode, and Kimi Code from a single plugin.",
-      "version": "11.32.9",
+      "version": "11.32.12",
       "category": "Development & Workflow",
       "author": "nyldn",
       "repository": "https://github.com/nyldn/claude-octopus",
@@ -6265,11 +6292,56 @@
       }
     },
     {
+      "id": "lgui",
+      "name": "lgui",
+      "displayName": "LGUI",
+      "description": "Agent-authored, browser-first FairyGUI UI workflows with shared TypeScript and Unity/PuerTS migration.",
+      "version": "0.6.0",
+      "category": "Development & Workflow",
+      "author": "LumioGames",
+      "repository": "https://github.com/LumioGames/LGUI",
+      "license": "PolyForm-Shield-1.0.0",
+      "codexPath": "plugins/LumioGames/LGUI",
+      "skills": [
+        {
+          "name": "lgui-ui",
+          "path": "plugins/LumioGames/LGUI/skills/lgui-ui/SKILL.md"
+        },
+        {
+          "name": "lgui-setup",
+          "path": "plugins/LumioGames/LGUI/skills/lgui-setup/SKILL.md"
+        },
+        {
+          "name": "lgui-unity",
+          "path": "plugins/LumioGames/LGUI/skills/lgui-unity/SKILL.md"
+        },
+        {
+          "name": "lgui-code",
+          "path": "plugins/LumioGames/LGUI/skills/lgui-code/SKILL.md"
+        },
+        {
+          "name": "lgui-ux",
+          "path": "plugins/LumioGames/LGUI/skills/lgui-ux/SKILL.md"
+        },
+        {
+          "name": "lgui-verify",
+          "path": "plugins/LumioGames/LGUI/skills/lgui-verify/SKILL.md"
+        }
+      ],
+      "mcpServers": [],
+      "tools": {
+        "codex": true,
+        "claude": true,
+        "dsh": true,
+        "mcp": false
+      }
+    },
+    {
       "id": "lightkeeper",
       "name": "lightkeeper",
       "displayName": "Lightkeeper",
-      "description": "Lightkeeper: an Obsidian-compatible knowledge map of your codebase, kept outside the repo and kept honest by hooks: the agent reads the map before it edits and updates it before it stops.",
-      "version": "2.11.2",
+      "description": "Lightkeeper: an Obsidian-compatible knowledge map of your codebase, kept outside the repo and kept honest by hooks: the agent reads the map before it edits and updates it before it stops. Built for systems where one change reaches several places.",
+      "version": "2.11.3",
       "category": "Development & Workflow",
       "author": "Light5566",
       "repository": "https://github.com/Light5566/claude-lightkeeper",
@@ -6322,7 +6394,7 @@
       "name": "loom",
       "displayName": "ClickHouse Loom",
       "description": "Shared long-term memory and code intelligence for Codex, self-hosted on ClickHouse. MCP tools to save and recall decisions, preferences and corrections across sessions and teammates; lifecycle hooks that capture each session with no model call; a code index that answers where-is, who-calls and blast-radius questions with line-accurate units instead of whole-file reads.",
-      "version": "1.2.190",
+      "version": "1.2.196",
       "category": "Development & Workflow",
       "author": "ClickHouse",
       "repository": "https://github.com/ClickHouse/loom",
@@ -6387,6 +6459,51 @@
         {
           "name": "loupe",
           "path": "plugins/pallgeuer/la-dev-codex-plugins/plugins/la-review/skills/loupe/SKILL.md"
+        }
+      ],
+      "mcpServers": [],
+      "tools": {
+        "codex": true,
+        "claude": true,
+        "dsh": true,
+        "mcp": false
+      }
+    },
+    {
+      "id": "lumio",
+      "name": "lumio",
+      "displayName": "LumioAgentSpec",
+      "description": "通用开发项目管理 Agent 框架：主 loop 调度、reviewer 对抗审查、方法论技能集、强制在场的红线规则",
+      "version": "1.1.1",
+      "category": "Development & Workflow",
+      "author": "LumioGames",
+      "repository": "https://github.com/LumioGames/LumioAgentSpec",
+      "license": "MIT",
+      "codexPath": "plugins/LumioGames/LumioAgentSpec",
+      "skills": [
+        {
+          "name": "brainstorming",
+          "path": "plugins/LumioGames/LumioAgentSpec/skills/brainstorming/SKILL.md"
+        },
+        {
+          "name": "test-driven-development",
+          "path": "plugins/LumioGames/LumioAgentSpec/skills/test-driven-development/SKILL.md"
+        },
+        {
+          "name": "systematic-debugging",
+          "path": "plugins/LumioGames/LumioAgentSpec/skills/systematic-debugging/SKILL.md"
+        },
+        {
+          "name": "writing-plans",
+          "path": "plugins/LumioGames/LumioAgentSpec/skills/writing-plans/SKILL.md"
+        },
+        {
+          "name": "spec-steward",
+          "path": "plugins/LumioGames/LumioAgentSpec/skills/spec-steward/SKILL.md"
+        },
+        {
+          "name": "subagent-driven-development",
+          "path": "plugins/LumioGames/LumioAgentSpec/skills/subagent-driven-development/SKILL.md"
         }
       ],
       "mcpServers": [],
@@ -6640,7 +6757,7 @@
       "name": "memtomem",
       "displayName": "memtomem",
       "description": "Markdown-first long-term memory shared across your coding agents: one local memtomem store, searchable from Hermes, Claude Code, Codex CLI and Kimi Code.",
-      "version": "0.1.32",
+      "version": "0.1.33",
       "category": "Development & Workflow",
       "author": "memtomem",
       "repository": "https://github.com/memtomem/memtomem",
@@ -6728,7 +6845,7 @@
       "name": "agent-kit",
       "displayName": "Mission Kit",
       "description": "Mission Kit core skills: HITL gates, plan backlog and onboarding, QA, external plan review. The full kit (slash commands, plans, HANDOFF, staging-then-prod git flow) installs with npx @dadado/agent-kit-cli@latest install.",
-      "version": "6.29.0",
+      "version": "6.30.0",
       "category": "Development & Workflow",
       "author": "agent-kit-startup",
       "repository": "https://github.com/agent-kit-startup/agent-kit",
@@ -10597,7 +10714,7 @@
       "name": "somnia",
       "displayName": "Somnia",
       "description": "Sleep-stage long-term memory for Codex and AI agents — distills idle sessions into scoped, quote-verified memories and syncs workspace rules.",
-      "version": "1.3.3",
+      "version": "1.3.6",
       "category": "Development & Workflow",
       "author": "Cliping2077",
       "repository": "https://github.com/Cliping2077/somnia",
@@ -11369,7 +11486,7 @@
       "name": "supercov",
       "displayName": "Supercov",
       "description": "Test coverage for coding agents: finds the code your tests miss and which test covers each line, in Vitest, Jest, pytest, Playwright, Go, Rust, Java and more.",
-      "version": "4.34.0",
+      "version": "4.35.0",
       "category": "Development & Workflow",
       "author": "Supercorp",
       "repository": "https://github.com/supercorp-ai/supercov",
@@ -11527,11 +11644,11 @@
       }
     },
     {
-      "id": "design",
-      "name": "design",
-      "displayName": "Design",
-      "description": "Design skills — UX psychology, visual design, logo design, link previews, accessibility, Apple featuring readiness, and App Store regional pricing for web, SaaS, and mobile apps",
-      "version": "2.20.1",
+      "id": "business",
+      "name": "business",
+      "displayName": "Business",
+      "description": "Business skills — monetisation, pricing, idea validation, reporting, fact-checking, and proposals",
+      "version": "2.21.0",
       "category": "Development & Workflow",
       "author": "Tartiner Labs",
       "repository": "https://github.com/tartinerlabs/skills",
@@ -11543,8 +11660,20 @@
           "path": "plugins/tartinerlabs/skills/skills/link-previews/SKILL.md"
         },
         {
+          "name": "pricing",
+          "path": "plugins/tartinerlabs/skills/skills/pricing/SKILL.md"
+        },
+        {
           "name": "ux-psychology",
           "path": "plugins/tartinerlabs/skills/skills/ux-psychology/SKILL.md"
+        },
+        {
+          "name": "fact-check",
+          "path": "plugins/tartinerlabs/skills/skills/fact-check/SKILL.md"
+        },
+        {
+          "name": "idea-validation",
+          "path": "plugins/tartinerlabs/skills/skills/idea-validation/SKILL.md"
         },
         {
           "name": "apple-featuring",
@@ -11555,12 +11684,24 @@
           "path": "plugins/tartinerlabs/skills/skills/regional-pricing/SKILL.md"
         },
         {
+          "name": "proposal",
+          "path": "plugins/tartinerlabs/skills/skills/proposal/SKILL.md"
+        },
+        {
           "name": "accessibility",
           "path": "plugins/tartinerlabs/skills/skills/accessibility/SKILL.md"
         },
         {
+          "name": "business-report",
+          "path": "plugins/tartinerlabs/skills/skills/business-report/SKILL.md"
+        },
+        {
           "name": "logo-design",
           "path": "plugins/tartinerlabs/skills/skills/logo-design/SKILL.md"
+        },
+        {
+          "name": "monetisation",
+          "path": "plugins/tartinerlabs/skills/skills/monetisation/SKILL.md"
         },
         {
           "name": "visual-design",
@@ -13688,7 +13829,7 @@
       "name": "box",
       "displayName": "box",
       "description": "Build, test, screenshot and debug iOS and Android apps from any machine: your coding agent runs Xcode on a real Mac and gets the result back.",
-      "version": "0.1.53",
+      "version": "0.1.57",
       "category": "Development & Workflow",
       "author": "IDEALAB",
       "repository": "https://github.com/Xeno-CI/box-cli",
@@ -13926,7 +14067,7 @@
       "name": "amq-cli",
       "displayName": "Agent Message Queue",
       "description": "Agent Message Queue - file-based inter-agent messaging with co-op mode, cross-project federation, and orchestrator integrations",
-      "version": "0.224.0",
+      "version": "0.230.0",
       "category": "Tools & Integrations",
       "author": "Aviv Sinai",
       "repository": "https://github.com/avivsinai/agent-message-queue",
@@ -14185,7 +14326,7 @@
       "category": "Tools & Integrations",
       "author": "AI Science Tracker",
       "repository": "https://github.com/marcello-pichini/ai-science-tracker",
-      "license": "CC-BY-4.0",
+      "license": "MIT",
       "codexPath": "plugins/marcello-pichini/ai-science-tracker",
       "skills": [
         {
@@ -14867,7 +15008,7 @@
       "name": "bkt",
       "displayName": "Bitbucket CLI",
       "description": "Bitbucket CLI - manage repos, PRs, branches, webhooks, and pipelines for both Data Center and Cloud",
-      "version": "0.42.0",
+      "version": "0.42.1",
       "category": "Tools & Integrations",
       "author": "Aviv Sinai",
       "repository": "https://github.com/avivsinai/bitbucket-cli",
@@ -15016,7 +15157,7 @@
       "name": "bull-estate",
       "displayName": "Bull Estate",
       "description": "Turn a sketch, a 2D floor plan or listing photos into a Blender 3D model, visualizations true to that model, and narrated listing films. Property tour videos, virtual staging with before/after, floor plan to walkthrough, launch films from architectural renders, twilight and luxury exteriors, on-camera presenters and voiceover in English and Hebrew, music, captions, branded price and agent overlays, and 9:16 reels for Instagram, TikTok and YouTube Shorts. Bull Estate works in Claude, Claude Code, ChatGPT and Codex. After adding, connect the Bull Estate server and sign in.",
-      "version": "0.5.5",
+      "version": "0.5.6",
       "category": "Tools & Integrations",
       "author": "Bull Estate",
       "repository": "https://github.com/bullestate/bull-estate",
@@ -19509,8 +19650,8 @@
       "id": "fetchproof",
       "name": "fetchproof",
       "displayName": "Fetchproof",
-      "description": "Agent Skills for live public data: creator teardowns, viral hook and outlier research for YouTube and TikTok, Meta Ad Library competitor research, YouTube transcripts, and Reddit pain-point research. For Claude Code, Codex, and Cursor.",
-      "version": "0.4.0",
+      "description": "Agent Skills for live public data: creator teardowns, viral hook and outlier research for YouTube and TikTok, Meta Ad Library competitor research, YouTube transcripts, Reddit pain-point research, and YouTube sponsor discovery. For Claude Code, Codex, and Cursor.",
+      "version": "0.5.0",
       "category": "Tools & Integrations",
       "author": "Fetchproof",
       "repository": "https://github.com/fetchproof/skill",
@@ -19520,6 +19661,10 @@
         {
           "name": "youtube-transcript",
           "path": "plugins/fetchproof/skill/skills/youtube-transcript/SKILL.md"
+        },
+        {
+          "name": "sponsor-discovery",
+          "path": "plugins/fetchproof/skill/skills/sponsor-discovery/SKILL.md"
         },
         {
           "name": "meta-ad-spy",
@@ -21382,7 +21527,7 @@
       "name": "manuwright",
       "displayName": "ManuWright",
       "description": "Evidence-bound medical manuscript workflow. Requires the manuwright CLI of the same version.",
-      "version": "1.11.3",
+      "version": "1.11.7",
       "category": "Tools & Integrations",
       "author": "Sang-Min Park",
       "repository": "https://github.com/grotyx/Academic_writing_c_claudecode",
@@ -23001,8 +23146,8 @@
       "id": "pronounce",
       "name": "pronounce",
       "displayName": "Pronounce",
-      "description": "Pronounce developer jargon out loud — 2000+ confidence-tagged entries (Neon, Carbon, Hydrogen, Argon, GIF, JSON, JWT, …). Ships the pronounce-word skill and the pronounce MCP server.",
-      "version": "2.49.0",
+      "description": "Pronounce developer jargon out loud — 2005+ confidence-tagged entries (Neon, Carbon, Hydrogen, Argon, GIF, JSON, JWT, …). Ships the pronounce-word skill and the pronounce MCP server.",
+      "version": "2.50.0",
       "category": "Tools & Integrations",
       "author": "anzy-renlab-ai",
       "repository": "https://github.com/anzy-renlab-ai/pronounce",
@@ -24260,6 +24405,35 @@
       }
     },
     {
+      "id": "scrapingbee-cli",
+      "name": "scrapingbee-cli",
+      "displayName": "ScrapingBee",
+      "description": "Fetch and read any web page, search the web, crawl a site, or pull structured data out of pages — whenever a task needs content from a website. Handles JavaScript, CAPTCHAs and anti-bot blocking that curl, requests and headless browsers fail on. Plain-English field extraction with --ai-extract-rules, --smart-extract to return only the part you need, Google/Amazon/Walmart/YouTube/ChatGPT JSON endpoints, batch, crawl and cron scheduling.",
+      "version": "1.6.0",
+      "category": "Tools & Integrations",
+      "author": "ScrapingBee",
+      "repository": "https://github.com/ScrapingBee/scrapingbee-cli",
+      "license": "MIT",
+      "codexPath": "plugins/ScrapingBee/scrapingbee-cli",
+      "skills": [
+        {
+          "name": "scrapingbee-cli-guard",
+          "path": "plugins/ScrapingBee/scrapingbee-cli/skills/scrapingbee-cli-guard/SKILL.md"
+        },
+        {
+          "name": "scrapingbee-cli",
+          "path": "plugins/ScrapingBee/scrapingbee-cli/skills/scrapingbee-cli/SKILL.md"
+        }
+      ],
+      "mcpServers": [],
+      "tools": {
+        "codex": true,
+        "claude": true,
+        "dsh": true,
+        "mcp": false
+      }
+    },
+    {
       "id": "sectionsight",
       "name": "sectionsight",
       "displayName": "sectionsight",
@@ -24367,7 +24541,7 @@
       "name": "sendpaper",
       "displayName": "Sendpaper",
       "description": "Print and mail real postcards and letters to US addresses via USPS First-Class. The agent drafts the mail and shows an exact print preview; you pay on Sendpaper's checkout page, or approve a one-time Stripe Link payment.",
-      "version": "1.0.9",
+      "version": "1.0.13",
       "category": "Tools & Integrations",
       "author": "Sendpaper",
       "repository": "https://github.com/ryan-tish/sendpaper-plugin",
@@ -24651,6 +24825,33 @@
       ],
       "mcpServers": [
         "shellway"
+      ],
+      "tools": {
+        "codex": true,
+        "claude": true,
+        "dsh": true,
+        "mcp": true
+      }
+    },
+    {
+      "id": "shipkey",
+      "name": "shipkey",
+      "displayName": "shipkey",
+      "description": "Keys for your coding agent without handing it your keys: ask your own shipkey deployment for a short-lived grant, approve it on your phone with a passkey, and call model APIs through your gateway.",
+      "version": "0.4.0",
+      "category": "Tools & Integrations",
+      "author": "Chekusu",
+      "repository": "https://shipkey.dev",
+      "license": "MIT",
+      "codexPath": "plugins/chekusu/shipkey-agent-plugin",
+      "skills": [
+        {
+          "name": "shipkey",
+          "path": "plugins/chekusu/shipkey-agent-plugin/skills/shipkey/SKILL.md"
+        }
+      ],
+      "mcpServers": [
+        "shipkey"
       ],
       "tools": {
         "codex": true,
@@ -25364,7 +25565,7 @@
       "name": "sysknife",
       "displayName": "SysKnife",
       "description": "Linux sysadmin co-pilot as an MCP server: plain-language requests become typed, risk-classified actions that a privileged daemon runs only after out-of-band terminal approval, with an Ed25519-signed audit chain and automatic rollback.",
-      "version": "0.32.0",
+      "version": "0.32.1",
       "category": "Tools & Integrations",
       "author": "LACS Project",
       "repository": "https://github.com/lacs-project/sysknife",
@@ -27266,6 +27467,33 @@
       ],
       "mcpServers": [
         "xquik"
+      ],
+      "tools": {
+        "codex": true,
+        "claude": true,
+        "dsh": true,
+        "mcp": true
+      }
+    },
+    {
+      "id": "xle",
+      "name": "xle",
+      "displayName": "xle",
+      "description": "xle edits Excel files (.xlsx, .xlsm) without breaking them: it changes only the cells you ask for, keeps charts, pivot tables, macros and formatting exactly as they were, and shows you what changed. Try /xle:demo.",
+      "version": "0.1.0+10faf17",
+      "category": "Tools & Integrations",
+      "author": "kodatahq",
+      "repository": "https://github.com/kodatahq/xle",
+      "license": "AGPL-3.0-only",
+      "codexPath": "plugins/kodatahq/xle",
+      "skills": [
+        {
+          "name": "xle",
+          "path": "plugins/kodatahq/xle/skills/xle/SKILL.md"
+        }
+      ],
+      "mcpServers": [
+        "xle"
       ],
       "tools": {
         "codex": true,

@@ -1070,6 +1070,11 @@
     "path": "plugins/dooly6276/claude-bulkhead/skills/bulkhead/SKILL.md"
   },
   {
+    "plugin": "cachescope",
+    "skill": "cachescope",
+    "path": "plugins/TranHoaiPhu/cachescope/skills/cachescope/SKILL.md"
+  },
+  {
     "plugin": "casefile",
     "skill": "casefile",
     "path": "plugins/x4cc3/casefile/skills/casefile/SKILL.md"
@@ -4440,6 +4445,36 @@
     "path": "plugins/goul4rt/lgpd-skills/skills/lgpd-ropa/SKILL.md"
   },
   {
+    "plugin": "lgui",
+    "skill": "lgui-ui",
+    "path": "plugins/LumioGames/LGUI/skills/lgui-ui/SKILL.md"
+  },
+  {
+    "plugin": "lgui",
+    "skill": "lgui-setup",
+    "path": "plugins/LumioGames/LGUI/skills/lgui-setup/SKILL.md"
+  },
+  {
+    "plugin": "lgui",
+    "skill": "lgui-unity",
+    "path": "plugins/LumioGames/LGUI/skills/lgui-unity/SKILL.md"
+  },
+  {
+    "plugin": "lgui",
+    "skill": "lgui-code",
+    "path": "plugins/LumioGames/LGUI/skills/lgui-code/SKILL.md"
+  },
+  {
+    "plugin": "lgui",
+    "skill": "lgui-ux",
+    "path": "plugins/LumioGames/LGUI/skills/lgui-ux/SKILL.md"
+  },
+  {
+    "plugin": "lgui",
+    "skill": "lgui-verify",
+    "path": "plugins/LumioGames/LGUI/skills/lgui-verify/SKILL.md"
+  },
+  {
     "plugin": "lightkeeper",
     "skill": "vault-sync",
     "path": "plugins/Light5566/claude-lightkeeper/skills/vault-sync/SKILL.md"
@@ -4498,6 +4533,36 @@
     "plugin": "la-review",
     "skill": "loupe",
     "path": "plugins/pallgeuer/la-dev-codex-plugins/plugins/la-review/skills/loupe/SKILL.md"
+  },
+  {
+    "plugin": "lumio",
+    "skill": "brainstorming",
+    "path": "plugins/LumioGames/LumioAgentSpec/skills/brainstorming/SKILL.md"
+  },
+  {
+    "plugin": "lumio",
+    "skill": "test-driven-development",
+    "path": "plugins/LumioGames/LumioAgentSpec/skills/test-driven-development/SKILL.md"
+  },
+  {
+    "plugin": "lumio",
+    "skill": "systematic-debugging",
+    "path": "plugins/LumioGames/LumioAgentSpec/skills/systematic-debugging/SKILL.md"
+  },
+  {
+    "plugin": "lumio",
+    "skill": "writing-plans",
+    "path": "plugins/LumioGames/LumioAgentSpec/skills/writing-plans/SKILL.md"
+  },
+  {
+    "plugin": "lumio",
+    "skill": "spec-steward",
+    "path": "plugins/LumioGames/LumioAgentSpec/skills/spec-steward/SKILL.md"
+  },
+  {
+    "plugin": "lumio",
+    "skill": "subagent-driven-development",
+    "path": "plugins/LumioGames/LumioAgentSpec/skills/subagent-driven-development/SKILL.md"
   },
   {
     "plugin": "macbox",
@@ -8700,37 +8765,67 @@
     "path": "plugins/frumu-ai/tandem-codex-plugin/skills/tandem-workflow-plan-mode/SKILL.md"
   },
   {
-    "plugin": "design",
+    "plugin": "business",
     "skill": "link-previews",
     "path": "plugins/tartinerlabs/skills/skills/link-previews/SKILL.md"
   },
   {
-    "plugin": "design",
+    "plugin": "business",
+    "skill": "pricing",
+    "path": "plugins/tartinerlabs/skills/skills/pricing/SKILL.md"
+  },
+  {
+    "plugin": "business",
     "skill": "ux-psychology",
     "path": "plugins/tartinerlabs/skills/skills/ux-psychology/SKILL.md"
   },
   {
-    "plugin": "design",
+    "plugin": "business",
+    "skill": "fact-check",
+    "path": "plugins/tartinerlabs/skills/skills/fact-check/SKILL.md"
+  },
+  {
+    "plugin": "business",
+    "skill": "idea-validation",
+    "path": "plugins/tartinerlabs/skills/skills/idea-validation/SKILL.md"
+  },
+  {
+    "plugin": "business",
     "skill": "apple-featuring",
     "path": "plugins/tartinerlabs/skills/skills/apple-featuring/SKILL.md"
   },
   {
-    "plugin": "design",
+    "plugin": "business",
     "skill": "regional-pricing",
     "path": "plugins/tartinerlabs/skills/skills/regional-pricing/SKILL.md"
   },
   {
-    "plugin": "design",
+    "plugin": "business",
+    "skill": "proposal",
+    "path": "plugins/tartinerlabs/skills/skills/proposal/SKILL.md"
+  },
+  {
+    "plugin": "business",
     "skill": "accessibility",
     "path": "plugins/tartinerlabs/skills/skills/accessibility/SKILL.md"
   },
   {
-    "plugin": "design",
+    "plugin": "business",
+    "skill": "business-report",
+    "path": "plugins/tartinerlabs/skills/skills/business-report/SKILL.md"
+  },
+  {
+    "plugin": "business",
     "skill": "logo-design",
     "path": "plugins/tartinerlabs/skills/skills/logo-design/SKILL.md"
   },
   {
-    "plugin": "design",
+    "plugin": "business",
+    "skill": "monetisation",
+    "path": "plugins/tartinerlabs/skills/skills/monetisation/SKILL.md"
+  },
+  {
+    "plugin": "business",
     "skill": "visual-design",
     "path": "plugins/tartinerlabs/skills/skills/visual-design/SKILL.md"
   },
@@ -15006,6 +15101,11 @@
   },
   {
     "plugin": "fetchproof",
+    "skill": "sponsor-discovery",
+    "path": "plugins/fetchproof/skill/skills/sponsor-discovery/SKILL.md"
+  },
+  {
+    "plugin": "fetchproof",
     "skill": "meta-ad-spy",
     "path": "plugins/fetchproof/skill/skills/meta-ad-spy/SKILL.md"
   },
@@ -17980,6 +18080,16 @@
     "path": "plugins/ScrapeGraphAI/just-scrape/skills/just-scrape/SKILL.md"
   },
   {
+    "plugin": "scrapingbee-cli",
+    "skill": "scrapingbee-cli-guard",
+    "path": "plugins/ScrapingBee/scrapingbee-cli/skills/scrapingbee-cli-guard/SKILL.md"
+  },
+  {
+    "plugin": "scrapingbee-cli",
+    "skill": "scrapingbee-cli",
+    "path": "plugins/ScrapingBee/scrapingbee-cli/skills/scrapingbee-cli/SKILL.md"
+  },
+  {
     "plugin": "sectionsight",
     "skill": "sectionsight",
     "path": "plugins/Majny/sectionsight/skills/sectionsight/SKILL.md"
@@ -18173,6 +18283,11 @@
     "plugin": "shellway",
     "skill": "shellway",
     "path": "plugins/sandeepkumar466/shellway-agent/skills/shellway/SKILL.md"
+  },
+  {
+    "plugin": "shipkey",
+    "skill": "shipkey",
+    "path": "plugins/chekusu/shipkey-agent-plugin/skills/shipkey/SKILL.md"
   },
   {
     "plugin": "shots",
@@ -19953,6 +20068,11 @@
     "plugin": "x-twitter-scraper",
     "skill": "xquik-social-research",
     "path": "plugins/Xquik-dev/x-twitter-scraper/skills/xquik-social-research/SKILL.md"
+  },
+  {
+    "plugin": "xle",
+    "skill": "xle",
+    "path": "plugins/kodatahq/xle/skills/xle/SKILL.md"
   },
   {
     "plugin": "yandex-direct-for-all",
