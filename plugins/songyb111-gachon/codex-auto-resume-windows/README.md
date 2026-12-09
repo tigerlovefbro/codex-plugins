@@ -61,7 +61,7 @@ setting, the notification, the command line, the safety model and privacy in ful
 
 ## Install
 
-**Windows 10/11. No Python needed. No administrator rights.**
+**Windows 10/11. Nothing to install first. No administrator rights.**
 
 It comes in two editions, of which you install one. **Standard**, the default and the one the routes
 below install, keeps every one of the project's standards - every promise on this page among them.
@@ -235,7 +235,7 @@ its provenance marker), and Windows registrations that belong to this installati
 
 Built by **songyb111-gachon** with the assistance of two AI development tools, OpenAI Codex and
 Anthropic Claude Code; [CONTRIBUTORS.md](docs/CONTRIBUTORS.md) has the full breakdown. Thanks to everyone who
-reported a problem, suggested a feature, tested a fix or sent one - [@cervinho](https://github.com/cervinho), [@barkshah2002-pixel](https://github.com/barkshah2002-pixel), [@ZionZhang42](https://github.com/ZionZhang42), [@aca22jy](https://github.com/aca22jy), [@Hunweibyn](https://github.com/Hunweibyn), [@TheEleage](https://github.com/TheEleage), [@Zephreo](https://github.com/Zephreo), [@Kdevaulo](https://github.com/Kdevaulo), [@weng-wen-jun](https://github.com/weng-wen-jun), [@kano0222](https://github.com/kano0222), [@CuuuuteBrainGoo](https://github.com/CuuuuteBrainGoo), [@Chen017](https://github.com/Chen017), [@Amin-Tgz](https://github.com/Amin-Tgz), [@7Magicbunny](https://github.com/7Magicbunny), [@a115599663322](https://github.com/a115599663322), [@harshespop](https://github.com/harshespop) and [@godadom](https://github.com/godadom) among them;
+reported a problem, suggested a feature, tested a fix or sent one - [@cervinho](https://github.com/cervinho), [@barkshah2002-pixel](https://github.com/barkshah2002-pixel), [@ZionZhang42](https://github.com/ZionZhang42), [@aca22jy](https://github.com/aca22jy), [@Hunweibyn](https://github.com/Hunweibyn), [@TheEleage](https://github.com/TheEleage), [@Zephreo](https://github.com/Zephreo), [@Kdevaulo](https://github.com/Kdevaulo), [@weng-wen-jun](https://github.com/weng-wen-jun), [@kano0222](https://github.com/kano0222), [@CuuuuteBrainGoo](https://github.com/CuuuuteBrainGoo), [@Chen017](https://github.com/Chen017), [@Amin-Tgz](https://github.com/Amin-Tgz), [@7Magicbunny](https://github.com/7Magicbunny), [@a115599663322](https://github.com/a115599663322), [@harshespop](https://github.com/harshespop), [@godadom](https://github.com/godadom) and [@umeyir061](https://github.com/umeyir061) among them;
 [CONTRIBUTORS.md](docs/CONTRIBUTORS.md) says what each of them helped with, and the [changelog](docs/CHANGELOG.md)
 names them beside the changes it led to.
 

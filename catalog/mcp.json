@@ -846,6 +846,13 @@
     "path": "plugins/devault-design/chatgpt-plugin/.mcp.json"
   },
   {
+    "plugin": "devplan",
+    "servers": [
+      "devplan"
+    ],
+    "path": "plugins/devplaninc/devplan-plugins/.mcp.json"
+  },
+  {
     "plugin": "dodopayments",
     "servers": [
       "dodopayments"
@@ -923,6 +930,20 @@
       "host0"
     ],
     "path": "plugins/host0-ai/skills/.mcp.json"
+  },
+  {
+    "plugin": "imagera",
+    "servers": [
+      "imagera"
+    ],
+    "path": "plugins/alexadams6ix/imagera-skills/.mcp.json"
+  },
+  {
+    "plugin": "imba-agent",
+    "servers": [
+      "imba-agent-docs"
+    ],
+    "path": "plugins/IMBAwallet/agent-mcp/.mcp.json"
   },
   {
     "plugin": "installtally",
@@ -1035,6 +1056,13 @@
       "mnemoverse"
     ],
     "path": "plugins/mnemoverse/claude-plugin/.mcp.json"
+  },
+  {
+    "plugin": "mint",
+    "servers": [
+      "mint"
+    ],
+    "path": "plugins/mintdotgg/mint-agent-skills/.mcp.json"
   },
   {
     "plugin": "moltnode",
@@ -1452,6 +1480,13 @@
       "hippocampus"
     ],
     "path": "plugins/thalius-ai/hippocampus-plugin/.mcp.json"
+  },
+  {
+    "plugin": "threadfox-lite",
+    "servers": [
+      "threadfox-lite"
+    ],
+    "path": "plugins/amflimited/threadfox-lite/.mcp.json"
   },
   {
     "plugin": "tossithere",

@@ -2773,7 +2773,7 @@
       },
       "category": "Development & Workflow",
       "description": "Evidence-backed ROADMAP.md workflows for AI coding agents with validation, sync, and roadmap generation across any tech stack.",
-      "icon": "./plugins/PapiScholz/roadmapsmith/legacy/assets/palette.png"
+      "icon": "./plugins/PapiScholz/roadmapsmith/assets/palette.png"
     },
     {
       "name": "runtype-skills",
@@ -4784,7 +4784,7 @@
       },
       "category": "Tools & Integrations",
       "description": "Web and product analytics: traffic, funnels, errors, Web Vitals, replays, and why a metric moved, through a hosted MCP server with OAuth sign-in, plus a skill for adding Databuddy tracking to an app.",
-      "icon": "./plugins/databuddy-analytics/skills/assets/logo.png"
+      "icon": "./plugins/databuddy-analytics/skills/.claude-plugin/icon.png"
     },
     {
       "name": "dataxapi",
@@ -4920,6 +4920,21 @@
       "category": "Tools & Integrations",
       "description": "Search real UI design references from shipped websites and apps, analyze design patterns across the library, and fetch ready-made design systems as Tailwind, CSS variables, shadcn/ui or DESIGN.md through Devault's hosted MCP server.",
       "icon": "./plugins/devault-design/chatgpt-plugin/assets/logo.png"
+    },
+    {
+      "name": "devplan",
+      "displayName": "Devplan (devplan.com)",
+      "source": {
+        "source": "local",
+        "path": "./plugins/devplaninc/devplan-plugins"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Tools & Integrations",
+      "description": "Hosted MCP server with OAuth sign-in and skills that give Codex a team's product memory: what customers asked for, what the team decided and what actually shipped, with every answer traced to its source.",
+      "icon": "./plugins/devplaninc/devplan-plugins/assets/icon.png"
     },
     {
       "name": "dex",
@@ -5365,6 +5380,35 @@
       "category": "Tools & Integrations",
       "description": "Publishes files, sites and apps with a shared database to a link you can share, and manages them through a remote MCP server.",
       "icon": "./plugins/host0-ai/skills/assets/icon.png"
+    },
+    {
+      "name": "imagera",
+      "displayName": "Imagera",
+      "source": {
+        "source": "local",
+        "path": "./plugins/alexadams6ix/imagera-skills"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Tools & Integrations",
+      "description": "Generate and edit images, video, voice and music through the hosted Imagera MCP server (OAuth sign-in) and 37 skills, with the credit cost stated before each run. Website: https://imagera.ai/mcp",
+      "icon": "./plugins/alexadams6ix/imagera-skills/assets/logo.svg"
+    },
+    {
+      "name": "imba-agent",
+      "displayName": "IMBA Wallet Agent MCP",
+      "source": {
+        "source": "local",
+        "path": "./plugins/IMBAwallet/agent-mcp"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Tools & Integrations",
+      "description": "MCP server and Agent Skill (keyless Streamable HTTP docs + Ed25519 prepaid spend) for virtual Visa/Mastercard cards, 150+ country travel eSIMs, and ~20,000 gift cards."
     },
     {
       "name": "imzala",
@@ -5935,6 +5979,21 @@
       "icon": "./plugins/mohamedalani/mimikflow-mcp/assets/icon.png"
     },
     {
+      "name": "mint",
+      "displayName": "Mint",
+      "source": {
+        "source": "local",
+        "path": "./plugins/mintdotgg/mint-agent-skills"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Tools & Integrations",
+      "description": "Search 8,573+ free CC0 1.0 GLB 3D models and generate or revise PBR 3D assets through Mint's hosted MCP server (`https://mcp.mint.gg/mcp`) with OAuth 2.1 and companion Codex skills.",
+      "icon": "./plugins/mintdotgg/mint-agent-skills/assets/mint_icon_mint.png"
+    },
+    {
       "name": "mobazha",
       "displayName": "Mobazha",
       "source": {
@@ -6183,7 +6242,7 @@
       },
       "category": "Tools & Integrations",
       "description": "MCP access and initiative-aware skills for organizational workflows.",
-      "icon": "./plugins/useorgx/orgx-codex-plugin/assets/icon.png"
+      "icon": "./plugins/useorgx/orgx-codex-plugin/assets/logo.png"
     },
     {
       "name": "osmo",
@@ -7025,8 +7084,7 @@
         "authentication": "ON_INSTALL"
       },
       "category": "Tools & Integrations",
-      "description": "Free, open-source team canvas for people and agents: draw mind maps, flowcharts, project plans, smart boards and presentations as slates your team edits live, then read them back and comment, through the hosted Slatebox MCP server with OAuth sign-in and seven skills.",
-      "icon": "./plugins/Slatebox/slatebox-plugin/assets/slatebox-icon-512.png"
+      "description": "Free, open-source team canvas for people and agents: draw mind maps, flowcharts, project plans, smart boards and presentations as slates your team edits live, then read them back and comment, through the hosted Slatebox MCP server with OAuth sign-in and seven skills."
     },
     {
       "name": "sofya",
@@ -7398,6 +7456,21 @@
       "category": "Tools & Integrations",
       "description": "Thermal-fluid mechanical engineering research workflow for literature review, technical writing, data analysis, presentations, proposals, coding, and AI/ML tools.",
       "icon": "./plugins/hanhuark/mechanical-engineering-research-skill/assets/icon.svg"
+    },
+    {
+      "name": "threadfox-lite",
+      "displayName": "ThreadFox Lite",
+      "source": {
+        "source": "local",
+        "path": "./plugins/amflimited/threadfox-lite"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Tools & Integrations",
+      "description": "Read-only Reddit research tools and the reddit-rules-first skill for Codex.",
+      "icon": "./plugins/amflimited/threadfox-lite/icon.png"
     },
     {
       "name": "tokenchronicle",
