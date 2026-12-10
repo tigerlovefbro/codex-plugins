@@ -81,7 +81,8 @@
     "servers": [
       "xedit",
       "bgs_kb",
-      "mo2"
+      "mo2",
+      "bgs_scene"
     ],
     "path": "plugins/BB-84C/bgs-modding-superpowers/.mcp.json"
   },
@@ -1073,6 +1074,13 @@
     "path": "plugins/tuantqse90/moltnode-mcp/.mcp.json"
   },
   {
+    "plugin": "movekit",
+    "servers": [
+      "movekit"
+    ],
+    "path": "plugins/movekit-dev/agent-skills/.mcp.json"
+  },
+  {
     "plugin": "notfair",
     "servers": [
       "NotFair"
@@ -1141,6 +1149,13 @@
       "phonedriver"
     ],
     "path": "plugins/hridaya423/phonedriver/.mcp.json"
+  },
+  {
+    "plugin": "pinnfeed",
+    "servers": [
+      "pinnfeed"
+    ],
+    "path": "plugins/pinnfeed/pinnfeed-mcp/.mcp.json"
   },
   {
     "plugin": "placecall",
