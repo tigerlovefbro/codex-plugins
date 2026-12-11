@@ -12,6 +12,7 @@ An agent plugin for Bethesda Game Studio modpack curation. Installs on OpenCode,
   - `using-bgs-modding-superpowers` — per-session bootstrap.
   - `setting-up-bgs-modding-environment` — first-run install orchestrator (MO2 detect → control plane → optional xEdit download → dev-log / changelog init → semantic smoke test).
   - `xedit-automation` + `xedit-conflict-audit` — the hub skill and the W2 conflict-audit workflow.
+  - `using-bgs-scene` — render a cell or record from a live xEdit session, move the camera in a resident scene, and confirm in-memory edits visually (`scene_view` / `scene_start` / `scene_camera` / `scene_apply_records`).
   - `writing-modpack-devlog`, `writing-modpack-changelog` — create and maintain your modpack project's documentation at runtime.
 
 ## Install
@@ -94,7 +95,7 @@ The repo carries the materialized plugin tree at `plugins/bgs-modding-superpower
 
 ### DeepSeek Harness (Windows)
 
-Follow the [DSH adapter guide](scripts/dsh/README.md) to prepare one local bundle for MO2, xEdit, the KB, and skills. Select the MO2 instance and xEdit target when calling the tools, not by installing a bundle for each game.
+Follow the [DSH adapter guide](scripts/dsh/README.md) to prepare one local bundle for MO2, xEdit, the KB, scene rendering, and skills. Select the game at runtime. After installation, [render a Skyrim interior and move the camera](docs/dsh-quickstart.md) without modifying game files.
 
 ## First run
 

@@ -158,6 +158,14 @@
     "path": "plugins/davidmosiah/delx-plugins/.mcp.json"
   },
   {
+    "plugin": "dsh-sw-cad",
+    "servers": [
+      "autocad",
+      "solidworks"
+    ],
+    "path": "plugins/27painter/dsh-sw-cad/.mcp.json"
+  },
+  {
     "plugin": "e2e",
     "servers": [
       "e2e"
@@ -170,6 +178,13 @@
       "ejentum"
     ],
     "path": "plugins/ejentum/ejentum-mcp/.mcp.json"
+  },
+  {
+    "plugin": "forge-anything",
+    "servers": [
+      "forge-anything"
+    ],
+    "path": "plugins/galyarderlabs/forge-anything/.mcp.json"
   },
   {
     "plugin": "gitranks-contribute",
@@ -459,6 +474,13 @@
     "path": "plugins/menantonio83-hue/codex-plugin-tnt-risk-api/.mcp.json"
   },
   {
+    "plugin": "todox",
+    "servers": [
+      "todox"
+    ],
+    "path": "plugins/beydemirfurkan/todox/.mcp.json"
+  },
+  {
     "plugin": "token-optimizer",
     "servers": [
       "token-optimizer"
@@ -471,6 +493,13 @@
       "unforgit"
     ],
     "path": "plugins/MiguelMedeiros/unforgit-codex-plugin/.mcp.json"
+  },
+  {
+    "plugin": "vibe-gaming",
+    "servers": [
+      "tripo"
+    ],
+    "path": "plugins/TripoGrowthLab/vibe-gaming-interactive-playbook/.mcp.json"
   },
   {
     "plugin": "waggle",
@@ -905,6 +934,13 @@
     "path": "plugins/FeedMCP/codex-feedmcp/.mcp.json"
   },
   {
+    "plugin": "fontego",
+    "servers": [
+      "fontego"
+    ],
+    "path": "plugins/fontego-ai/fontego-plugin/.mcp.json"
+  },
+  {
     "plugin": "fxmacrodata",
     "servers": [
       "FXMacroData"
@@ -1137,6 +1173,13 @@
     "path": null
   },
   {
+    "plugin": "pageree",
+    "servers": [
+      "pageree"
+    ],
+    "path": "plugins/Pageree/agent-plugin/.mcp.json"
+  },
+  {
     "plugin": "papersflow-codex-plugin",
     "servers": [
       "papersflow-mcp"
@@ -1301,11 +1344,25 @@
     "path": "plugins/runlater-app/runlater-plugin/.mcp.json"
   },
   {
+    "plugin": "safetocall",
+    "servers": [
+      "safetocall"
+    ],
+    "path": "plugins/AvrahamAdvisory/safetocall-plugins/.mcp.json"
+  },
+  {
     "plugin": "scrapely",
     "servers": [
       "scrapely"
     ],
     "path": "plugins/scrapely-app/scrapely-mcp/.mcp.json"
+  },
+  {
+    "plugin": "screenhawk",
+    "servers": [
+      "screenhawk"
+    ],
+    "path": "plugins/trollwick/screenhawk/.mcp.json"
   },
   {
     "plugin": "self-starter",
@@ -1406,11 +1463,25 @@
     "path": "plugins/angelon000/sonnaru-mcp/.mcp.json"
   },
   {
+    "plugin": "spaicely",
+    "servers": [
+      "spaicely"
+    ],
+    "path": "plugins/spaicely/agent-plugins/.mcp.json"
+  },
+  {
     "plugin": "stalkchain",
     "servers": [
       "stalkchain"
     ],
     "path": "plugins/StalkC/stalkchain-plugin/.mcp.json"
+  },
+  {
+    "plugin": "staticbox-staging-checks",
+    "servers": [
+      "staticbox-staging"
+    ],
+    "path": "plugins/staticbox-co/staticbox-staging-checks/.mcp.json"
   },
   {
     "plugin": "storyflo-codex-plugin",
@@ -1580,6 +1651,13 @@
       "worktable"
     ],
     "path": "plugins/worktable/worktable-plugin/.mcp.json"
+  },
+  {
+    "plugin": "wunderlust",
+    "servers": [
+      "wunderlust"
+    ],
+    "path": "plugins/wunderlustxyz/wunderlust/.mcp.json"
   },
   {
     "plugin": "x-twitter-scraper",

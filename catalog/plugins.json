@@ -1,16 +1,16 @@
 {
   "summary": {
     "schema": 1,
-    "generatedAt": "2026-12-10T17:46:04.884779+00:00",
+    "generatedAt": "2026-12-11T19:02:04.102180+00:00",
     "marketplace": "awesome-codex-plugins",
     "displayName": "Awesome Codex Plugins",
     "totals": {
-      "plugins": 540,
-      "with_skills": 493,
-      "with_mcp": 228,
-      "codex_only": 25
+      "plugins": 565,
+      "with_skills": 516,
+      "with_mcp": 239,
+      "codex_only": 27
     },
-    "skillCount": 4119
+    "skillCount": 4475
   },
   "plugins": [
     {
@@ -531,7 +531,7 @@
       "name": "agentavow-trust",
       "displayName": "AgentAvow Trust",
       "description": "Checks your MCP servers and packages with AgentAvow before Codex uses them. When a session starts it checks the servers in ~/.codex/config.toml and a trusted project's .codex/config.toml. When Codex runs codex mcp add, or installs a package by name with npm, pnpm, yarn, bun, pip, uv, pipx or poetry, it checks that exact version first: Do not connect stops the step and says why, Review before you connect is a one-line note, and Safe to connect stays silent. Every answer has its reason and a signed 0-100 trust score you can verify offline, plus an adoption score. Also bundles the AgentAvow connector and the scan-before-connect skill. The hooks run only while you trust them (/hooks). Fail-open. What leaves your machine: the server URL or package name being checked, and a random install ID used only to count active installs, also sent once a day with the plugin version and app type (turn it off with AGENTAVOW_ANON_ID=off).",
-      "version": "0.1.59",
+      "version": "0.1.64",
       "category": "Development & Workflow",
       "author": "AgentAvow",
       "repository": "https://github.com/AgentAvow/agentavow-codex-plugin",
@@ -867,6 +867,51 @@
       }
     },
     {
+      "id": "agy",
+      "name": "agy",
+      "displayName": "Antigravity CLI",
+      "description": "Break Antigravity CLI (agy) out of harness silos — zero-dependency bridge for Claude Code, Codex, and any SKILL.md harness (review, media, resume).",
+      "version": "0.3.0",
+      "category": "Development & Workflow",
+      "author": "CLYEH",
+      "repository": "https://github.com/CLYEH/agy-harnessless",
+      "license": "Apache-2.0",
+      "codexPath": "plugins/CLYEH/agy-harnessless",
+      "skills": [
+        {
+          "name": "agy-media",
+          "path": "plugins/CLYEH/agy-harnessless/codex-skills/agy-media/SKILL.md"
+        },
+        {
+          "name": "agy-review",
+          "path": "plugins/CLYEH/agy-harnessless/codex-skills/agy-review/SKILL.md"
+        },
+        {
+          "name": "agy-import",
+          "path": "plugins/CLYEH/agy-harnessless/codex-skills/agy-import/SKILL.md"
+        },
+        {
+          "name": "agy-critique",
+          "path": "plugins/CLYEH/agy-harnessless/codex-skills/agy-critique/SKILL.md"
+        },
+        {
+          "name": "agy",
+          "path": "plugins/CLYEH/agy-harnessless/codex-skills/agy/SKILL.md"
+        },
+        {
+          "name": "agy-delegate",
+          "path": "plugins/CLYEH/agy-harnessless/codex-skills/agy-delegate/SKILL.md"
+        }
+      ],
+      "mcpServers": [],
+      "tools": {
+        "codex": true,
+        "claude": true,
+        "dsh": true,
+        "mcp": false
+      }
+    },
+    {
       "id": "harness-daily",
       "name": "harness-daily",
       "displayName": "AI Coding Daily Report",
@@ -1085,7 +1130,7 @@
       "name": "repobrain",
       "displayName": "repobrain",
       "description": "Repository knowledge engine plugin (Codex CLI). Bundles slash commands (/rb-setup, /rb-init, /rb-refresh, /rb-ask) plus the agent-repo-init skill. Backed by the rb-ask / rb-refresh CLI; MCP optional.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "category": "Development & Workflow",
       "author": "",
       "repository": "",
@@ -1274,6 +1319,227 @@
       }
     },
     {
+      "id": "awesome-agent-skills",
+      "name": "awesome-agent-skills",
+      "displayName": "Awesome Agent Skills",
+      "description": "Skills for AI coding agents: code review, test writing, design docs, debugging, security and dependency audits, git history surgery, refactoring, copywriting, and cleaning up AI-written code and text. Every skill is a plain SKILL.md folder under the open Agent Skills standard, stack-agnostic, and ends with the check that proves its claim.",
+      "version": "1.19.1",
+      "category": "Development & Workflow",
+      "author": "Khasky",
+      "repository": "https://github.com/khasky/awesome-agent-skills",
+      "license": "MIT",
+      "codexPath": "plugins/khasky/awesome-agent-skills",
+      "skills": [
+        {
+          "name": "awesome-privacy-audit",
+          "path": "plugins/khasky/awesome-agent-skills/skills/awesome-privacy-audit/SKILL.md"
+        },
+        {
+          "name": "awesome-dependency-upgrade",
+          "path": "plugins/khasky/awesome-agent-skills/skills/awesome-dependency-upgrade/SKILL.md"
+        },
+        {
+          "name": "awesome-test-writing",
+          "path": "plugins/khasky/awesome-agent-skills/skills/awesome-test-writing/SKILL.md"
+        },
+        {
+          "name": "awesome-landing-audit",
+          "path": "plugins/khasky/awesome-agent-skills/skills/awesome-landing-audit/SKILL.md"
+        },
+        {
+          "name": "awesome-regression-sweep",
+          "path": "plugins/khasky/awesome-agent-skills/skills/awesome-regression-sweep/SKILL.md"
+        },
+        {
+          "name": "awesome-accessibility-audit",
+          "path": "plugins/khasky/awesome-agent-skills/skills/awesome-accessibility-audit/SKILL.md"
+        },
+        {
+          "name": "awesome-test-gap-audit",
+          "path": "plugins/khasky/awesome-agent-skills/skills/awesome-test-gap-audit/SKILL.md"
+        },
+        {
+          "name": "awesome-dependency-audit",
+          "path": "plugins/khasky/awesome-agent-skills/skills/awesome-dependency-audit/SKILL.md"
+        },
+        {
+          "name": "awesome-claims-audit",
+          "path": "plugins/khasky/awesome-agent-skills/skills/awesome-claims-audit/SKILL.md"
+        },
+        {
+          "name": "awesome-content-image-adapter",
+          "path": "plugins/khasky/awesome-agent-skills/skills/awesome-content-image-adapter/SKILL.md"
+        },
+        {
+          "name": "awesome-seo-audit",
+          "path": "plugins/khasky/awesome-agent-skills/skills/awesome-seo-audit/SKILL.md"
+        },
+        {
+          "name": "awesome-agents-md-generator",
+          "path": "plugins/khasky/awesome-agent-skills/skills/awesome-agents-md-generator/SKILL.md"
+        },
+        {
+          "name": "awesome-git-author-rewrite",
+          "path": "plugins/khasky/awesome-agent-skills/skills/awesome-git-author-rewrite/SKILL.md"
+        },
+        {
+          "name": "awesome-copywriting",
+          "path": "plugins/khasky/awesome-agent-skills/skills/awesome-copywriting/SKILL.md"
+        },
+        {
+          "name": "awesome-performance-audit",
+          "path": "plugins/khasky/awesome-agent-skills/skills/awesome-performance-audit/SKILL.md"
+        },
+        {
+          "name": "awesome-content-campaign",
+          "path": "plugins/khasky/awesome-agent-skills/skills/awesome-content-campaign/SKILL.md"
+        },
+        {
+          "name": "awesome-logging-standards",
+          "path": "plugins/khasky/awesome-agent-skills/skills/awesome-logging-standards/SKILL.md"
+        },
+        {
+          "name": "awesome-code-standards",
+          "path": "plugins/khasky/awesome-agent-skills/skills/awesome-code-standards/SKILL.md"
+        },
+        {
+          "name": "awesome-bug-fix",
+          "path": "plugins/khasky/awesome-agent-skills/skills/awesome-bug-fix/SKILL.md"
+        },
+        {
+          "name": "awesome-skills-purge",
+          "path": "plugins/khasky/awesome-agent-skills/skills/awesome-skills-purge/SKILL.md"
+        },
+        {
+          "name": "awesome-git-history-rebuild",
+          "path": "plugins/khasky/awesome-agent-skills/skills/awesome-git-history-rebuild/SKILL.md"
+        },
+        {
+          "name": "awesome-api-design",
+          "path": "plugins/khasky/awesome-agent-skills/skills/awesome-api-design/SKILL.md"
+        },
+        {
+          "name": "awesome-error-standards",
+          "path": "plugins/khasky/awesome-agent-skills/skills/awesome-error-standards/SKILL.md"
+        },
+        {
+          "name": "awesome-design-doc",
+          "path": "plugins/khasky/awesome-agent-skills/skills/awesome-design-doc/SKILL.md"
+        },
+        {
+          "name": "awesome-code-docs",
+          "path": "plugins/khasky/awesome-agent-skills/skills/awesome-code-docs/SKILL.md"
+        },
+        {
+          "name": "awesome-git-commit-plan",
+          "path": "plugins/khasky/awesome-agent-skills/skills/awesome-git-commit-plan/SKILL.md"
+        },
+        {
+          "name": "awesome-code-explainer",
+          "path": "plugins/khasky/awesome-agent-skills/skills/awesome-code-explainer/SKILL.md"
+        },
+        {
+          "name": "awesome-slop-audit",
+          "path": "plugins/khasky/awesome-agent-skills/skills/awesome-slop-audit/SKILL.md"
+        },
+        {
+          "name": "awesome-root-cause",
+          "path": "plugins/khasky/awesome-agent-skills/skills/awesome-root-cause/SKILL.md"
+        },
+        {
+          "name": "awesome-code-review",
+          "path": "plugins/khasky/awesome-agent-skills/skills/awesome-code-review/SKILL.md"
+        },
+        {
+          "name": "awesome-code-review-feedback",
+          "path": "plugins/khasky/awesome-agent-skills/skills/awesome-code-review-feedback/SKILL.md"
+        },
+        {
+          "name": "awesome-grammar-check",
+          "path": "plugins/khasky/awesome-agent-skills/skills/awesome-grammar-check/SKILL.md"
+        },
+        {
+          "name": "awesome-content-repurpose",
+          "path": "plugins/khasky/awesome-agent-skills/skills/awesome-content-repurpose/SKILL.md"
+        },
+        {
+          "name": "awesome-humanize-en",
+          "path": "plugins/khasky/awesome-agent-skills/skills/awesome-humanize-en/SKILL.md"
+        },
+        {
+          "name": "awesome-architecture-audit",
+          "path": "plugins/khasky/awesome-agent-skills/skills/awesome-architecture-audit/SKILL.md"
+        },
+        {
+          "name": "awesome-translate-ru-en",
+          "path": "plugins/khasky/awesome-agent-skills/skills/awesome-translate-ru-en/SKILL.md"
+        },
+        {
+          "name": "awesome-security-audit",
+          "path": "plugins/khasky/awesome-agent-skills/skills/awesome-security-audit/SKILL.md"
+        },
+        {
+          "name": "awesome-content-publisher",
+          "path": "plugins/khasky/awesome-agent-skills/skills/awesome-content-publisher/SKILL.md"
+        },
+        {
+          "name": "awesome-code-review-jury",
+          "path": "plugins/khasky/awesome-agent-skills/skills/awesome-code-review-jury/SKILL.md"
+        },
+        {
+          "name": "awesome-content-voice",
+          "path": "plugins/khasky/awesome-agent-skills/skills/awesome-content-voice/SKILL.md"
+        },
+        {
+          "name": "awesome-git-history-reset",
+          "path": "plugins/khasky/awesome-agent-skills/skills/awesome-git-history-reset/SKILL.md"
+        },
+        {
+          "name": "awesome-style-mimic",
+          "path": "plugins/khasky/awesome-agent-skills/skills/awesome-style-mimic/SKILL.md"
+        },
+        {
+          "name": "awesome-plan-simplify",
+          "path": "plugins/khasky/awesome-agent-skills/skills/awesome-plan-simplify/SKILL.md"
+        },
+        {
+          "name": "awesome-document-style",
+          "path": "plugins/khasky/awesome-agent-skills/skills/awesome-document-style/SKILL.md"
+        },
+        {
+          "name": "awesome-performance-optimize",
+          "path": "plugins/khasky/awesome-agent-skills/skills/awesome-performance-optimize/SKILL.md"
+        },
+        {
+          "name": "awesome-leak-audit",
+          "path": "plugins/khasky/awesome-agent-skills/skills/awesome-leak-audit/SKILL.md"
+        },
+        {
+          "name": "awesome-database-audit",
+          "path": "plugins/khasky/awesome-agent-skills/skills/awesome-database-audit/SKILL.md"
+        },
+        {
+          "name": "awesome-code-cleanup",
+          "path": "plugins/khasky/awesome-agent-skills/skills/awesome-code-cleanup/SKILL.md"
+        },
+        {
+          "name": "awesome-pentest",
+          "path": "plugins/khasky/awesome-agent-skills/skills/awesome-pentest/SKILL.md"
+        },
+        {
+          "name": "awesome-git-history-salvage",
+          "path": "plugins/khasky/awesome-agent-skills/skills/awesome-git-history-salvage/SKILL.md"
+        }
+      ],
+      "mcpServers": [],
+      "tools": {
+        "codex": true,
+        "claude": true,
+        "dsh": true,
+        "mcp": false
+      }
+    },
+    {
       "id": "babok_analyst",
       "name": "babok_analyst",
       "displayName": "BABOK Analyst",
@@ -1375,6 +1641,10 @@
         {
           "name": "maintaining-modding-environments",
           "path": "plugins/BB-84C/bgs-modding-superpowers/skills/maintaining-modding-environments/SKILL.md"
+        },
+        {
+          "name": "using-bgs-scene",
+          "path": "plugins/BB-84C/bgs-modding-superpowers/skills/using-bgs-scene/SKILL.md"
         },
         {
           "name": "xedit-conflict-audit",
@@ -2042,7 +2312,7 @@
       "name": "claude-octopus",
       "displayName": "Claude Octopus",
       "description": "Multi-LLM orchestration with Double Diamond workflows, provider routing, safety gates, and automation. Dispatches to Codex, Antigravity, Cursor CLI, Grok, Copilot, Qwen, Perplexity, OpenRouter, OrcaRouter, Ollama, OpenCode, and Kimi Code from a single plugin.",
-      "version": "11.33.3",
+      "version": "11.33.4",
       "category": "Development & Workflow",
       "author": "nyldn",
       "repository": "https://github.com/nyldn/claude-octopus",
@@ -2712,6 +2982,31 @@
       }
     },
     {
+      "id": "cocomem",
+      "name": "cocomem",
+      "displayName": "cocomem",
+      "description": "Search and read the history of past coding-agent sessions on this machine. Needs the cocomem CLI: `uv tool install cocomem` and `cocomem init`. Adds the cocomem skill and MCP server.",
+      "version": "0.1.4",
+      "category": "Development & Workflow",
+      "author": "CocoIndex",
+      "repository": "https://github.com/cocoindex-io/cocomem",
+      "license": "Apache-2.0",
+      "codexPath": "plugins/cocoindex-io/cocomem",
+      "skills": [
+        {
+          "name": "cocomem",
+          "path": "plugins/cocoindex-io/cocomem/skills/cocomem/SKILL.md"
+        }
+      ],
+      "mcpServers": [],
+      "tools": {
+        "codex": true,
+        "claude": true,
+        "dsh": true,
+        "mcp": false
+      }
+    },
+    {
       "id": "codebase-recon",
       "name": "codebase-recon",
       "displayName": "Codebase Recon",
@@ -2867,7 +3162,7 @@
       "name": "codex-auto-resume",
       "displayName": "Codex Auto Resume",
       "description": "Auto-resume and auto-retry for interrupted Codex tasks on Windows. Waits out a usage limit (until the reset time Codex reports, e.g. for a 5-hour or weekly window), a rate limit or a temporary failure, then continues the exact same conversation, so long-running or overnight work keeps going while that conversation is open in the Codex app. Setup downloads a checksum-verified release from GitHub; after that the watcher runs locally, read-only against Codex state, conservative by design.",
-      "version": "0.6.27-beta.4",
+      "version": "0.6.27-beta.5",
       "category": "Development & Workflow",
       "author": "songyb111-gachon",
       "repository": "https://github.com/songyb111-gachon/codex-auto-resume-windows",
@@ -3272,7 +3567,7 @@
       "name": "codex-attachment-manager",
       "displayName": "Context Attachment Manager",
       "description": "For Codex tasks with many images: earlier images go out as short placeholders instead of being sent again with every message, the model fetches the original back by its ID (also after compaction), and the prompt cache keeps working.",
-      "version": "0.14.0",
+      "version": "0.15.1",
       "category": "Development & Workflow",
       "author": "chipfighter",
       "repository": "https://github.com/chipfighter/context-attachment-manager",
@@ -3975,6 +4270,38 @@
       }
     },
     {
+      "id": "dsh-sw-cad",
+      "name": "dsh-sw-cad",
+      "displayName": "dsh-sw-cad",
+      "description": "Drive installed AutoCAD and SolidWorks desktop apps from Codex, with on-demand tool discovery, two skills, and a file-level delivery check.",
+      "version": "3.3.2",
+      "category": "Development & Workflow",
+      "author": "27painter",
+      "repository": "https://github.com/27painter/dsh-sw-cad",
+      "license": "MIT",
+      "codexPath": "plugins/27painter/dsh-sw-cad",
+      "skills": [
+        {
+          "name": "autocad-mcp-pro",
+          "path": "plugins/27painter/dsh-sw-cad/skills/autocad-mcp-pro/SKILL.md"
+        },
+        {
+          "name": "solidworks-automation",
+          "path": "plugins/27painter/dsh-sw-cad/skills/solidworks-automation/SKILL.md"
+        }
+      ],
+      "mcpServers": [
+        "autocad",
+        "solidworks"
+      ],
+      "tools": {
+        "codex": true,
+        "claude": true,
+        "dsh": true,
+        "mcp": true
+      }
+    },
+    {
       "id": "e2e",
       "name": "e2e",
       "displayName": "e2e",
@@ -4011,6 +4338,31 @@
         "claude": true,
         "dsh": true,
         "mcp": true
+      }
+    },
+    {
+      "id": "echo",
+      "name": "echo",
+      "displayName": "Echo",
+      "description": "Put the best minds to work on yours: evidence-grounded echoes of great engineers, designers, athletes and founders that review your code and designs, plan, coach, and export their principles as briefs for other agents.",
+      "version": "1.0.0",
+      "category": "Development & Workflow",
+      "author": "romene-dev",
+      "repository": "https://github.com/romene-dev/echo",
+      "license": "MIT",
+      "codexPath": "plugins/romene-dev/echo",
+      "skills": [
+        {
+          "name": "echo",
+          "path": "plugins/romene-dev/echo/skills/echo/SKILL.md"
+        }
+      ],
+      "mcpServers": [],
+      "tools": {
+        "codex": true,
+        "claude": true,
+        "dsh": true,
+        "mcp": false
       }
     },
     {
@@ -4713,6 +5065,785 @@
       }
     },
     {
+      "id": "forge-anything",
+      "name": "forge-anything",
+      "displayName": "Forge Anything",
+      "description": "Forge anything with AI agents.",
+      "version": "4.17.2",
+      "category": "Development & Workflow",
+      "author": "Galyarder Labs",
+      "repository": "https://github.com/galyarderlabs/forge-anything",
+      "license": "GPL-3.0-or-later",
+      "codexPath": "plugins/galyarderlabs/forge-anything",
+      "skills": [
+        {
+          "name": "task-planning",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/task-planning/SKILL.md"
+        },
+        {
+          "name": "talent-acquisition",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/talent-acquisition/SKILL.md"
+        },
+        {
+          "name": "gdpr-compliance",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/gdpr-compliance/SKILL.md"
+        },
+        {
+          "name": "recruiting-ops",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/recruiting-ops/SKILL.md"
+        },
+        {
+          "name": "cs-lifecycle",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/cs-lifecycle/SKILL.md"
+        },
+        {
+          "name": "design-engineering",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/design-engineering/SKILL.md"
+        },
+        {
+          "name": "podcast-ops",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/podcast-ops/SKILL.md"
+        },
+        {
+          "name": "executing-red-team-engagement-planning",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/executing-red-team-engagement-planning/SKILL.md"
+        },
+        {
+          "name": "performance-optimization",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/performance-optimization/SKILL.md"
+        },
+        {
+          "name": "doc-maintenance",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/doc-maintenance/SKILL.md"
+        },
+        {
+          "name": "design-tools",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/design-tools/SKILL.md"
+        },
+        {
+          "name": "language-learning",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/language-learning/SKILL.md"
+        },
+        {
+          "name": "verification-before-completion",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/verification-before-completion/SKILL.md"
+        },
+        {
+          "name": "web-data-ops",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/web-data-ops/SKILL.md"
+        },
+        {
+          "name": "legal-ops",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/legal-ops/SKILL.md"
+        },
+        {
+          "name": "release",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/release/SKILL.md"
+        },
+        {
+          "name": "messaging-infra",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/messaging-infra/SKILL.md"
+        },
+        {
+          "name": "pr-report",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/pr-report/SKILL.md"
+        },
+        {
+          "name": "startup-books",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/startup-books/SKILL.md"
+        },
+        {
+          "name": "churn-prevention",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/churn-prevention/SKILL.md"
+        },
+        {
+          "name": "theme-factory",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/theme-factory/SKILL.md"
+        },
+        {
+          "name": "defuddle",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/defuddle/SKILL.md"
+        },
+        {
+          "name": "executing-plans",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/executing-plans/SKILL.md"
+        },
+        {
+          "name": "drift-audit",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/drift-audit/SKILL.md"
+        },
+        {
+          "name": "brainstorming",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/brainstorming/SKILL.md"
+        },
+        {
+          "name": "test-driven-development",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/test-driven-development/SKILL.md"
+        },
+        {
+          "name": "cloud-security",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/cloud-security/SKILL.md"
+        },
+        {
+          "name": "recovering-deleted-files-with-photorec",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/recovering-deleted-files-with-photorec/SKILL.md"
+        },
+        {
+          "name": "recovery-planner",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/recovery-planner/SKILL.md"
+        },
+        {
+          "name": "anti-slop-constraint",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/anti-slop-constraint/SKILL.md"
+        },
+        {
+          "name": "token-research",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/token-research/SKILL.md"
+        },
+        {
+          "name": "community-ops",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/community-ops/SKILL.md"
+        },
+        {
+          "name": "writing-skills",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/writing-skills/SKILL.md"
+        },
+        {
+          "name": "eradicating-malware-from-infected-systems",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/eradicating-malware-from-infected-systems/SKILL.md"
+        },
+        {
+          "name": "relationship-maintenance",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/relationship-maintenance/SKILL.md"
+        },
+        {
+          "name": "diagram-design",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/diagram-design/SKILL.md"
+        },
+        {
+          "name": "finance-based-pricing-advisor",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/finance-based-pricing-advisor/SKILL.md"
+        },
+        {
+          "name": "marketing-core",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/marketing-core/SKILL.md"
+        },
+        {
+          "name": "sql-queries",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/sql-queries/SKILL.md"
+        },
+        {
+          "name": "adversarial-thinking",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/adversarial-thinking/SKILL.md"
+        },
+        {
+          "name": "seo-audit",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/seo-audit/SKILL.md"
+        },
+        {
+          "name": "broker-execution",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/broker-execution/SKILL.md"
+        },
+        {
+          "name": "biohacking",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/biohacking/SKILL.md"
+        },
+        {
+          "name": "iso-42001-ai-governance",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/iso-42001-ai-governance/SKILL.md"
+        },
+        {
+          "name": "video-analysis",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/video-analysis/SKILL.md"
+        },
+        {
+          "name": "obsidian-bases",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/obsidian-bases/SKILL.md"
+        },
+        {
+          "name": "prompt-eval",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/prompt-eval/SKILL.md"
+        },
+        {
+          "name": "negotiation",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/negotiation/SKILL.md"
+        },
+        {
+          "name": "mcp-builder",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/mcp-builder/SKILL.md"
+        },
+        {
+          "name": "reel-edit",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/reel-edit/SKILL.md"
+        },
+        {
+          "name": "campaign-analytics",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/campaign-analytics/SKILL.md"
+        },
+        {
+          "name": "voice-anchor",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/voice-anchor/SKILL.md"
+        },
+        {
+          "name": "longevity-workspace",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/longevity-workspace/SKILL.md"
+        },
+        {
+          "name": "company-creator",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/company-creator/SKILL.md"
+        },
+        {
+          "name": "memory-engineering",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/memory-engineering/SKILL.md"
+        },
+        {
+          "name": "exchange-data",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/exchange-data/SKILL.md"
+        },
+        {
+          "name": "generating-threat-intelligence-reports",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/generating-threat-intelligence-reports/SKILL.md"
+        },
+        {
+          "name": "motion-video",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/motion-video/SKILL.md"
+        },
+        {
+          "name": "open-source-license",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/open-source-license/SKILL.md"
+        },
+        {
+          "name": "legal-tos-privacy",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/legal-tos-privacy/SKILL.md"
+        },
+        {
+          "name": "anti-slop-audit",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/anti-slop-audit/SKILL.md"
+        },
+        {
+          "name": "profiling-threat-actor-groups",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/profiling-threat-actor-groups/SKILL.md"
+        },
+        {
+          "name": "habit-tracker",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/habit-tracker/SKILL.md"
+        },
+        {
+          "name": "saas-finops-optimization",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/saas-finops-optimization/SKILL.md"
+        },
+        {
+          "name": "medical-ops",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/medical-ops/SKILL.md"
+        },
+        {
+          "name": "obsidian-cli",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/obsidian-cli/SKILL.md"
+        },
+        {
+          "name": "delivery-scrum",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/delivery-scrum/SKILL.md"
+        },
+        {
+          "name": "iac-core",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/iac-core/SKILL.md"
+        },
+        {
+          "name": "data-room",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/data-room/SKILL.md"
+        },
+        {
+          "name": "parenting",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/parenting/SKILL.md"
+        },
+        {
+          "name": "recovering-from-ransomware-attack",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/recovering-from-ransomware-attack/SKILL.md"
+        },
+        {
+          "name": "accounting-core",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/accounting-core/SKILL.md"
+        },
+        {
+          "name": "public-speaking",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/public-speaking/SKILL.md"
+        },
+        {
+          "name": "fitness-nutrition",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/fitness-nutrition/SKILL.md"
+        },
+        {
+          "name": "service-recovery",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/service-recovery/SKILL.md"
+        },
+        {
+          "name": "systematic-debugging",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/systematic-debugging/SKILL.md"
+        },
+        {
+          "name": "contract-review",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/contract-review/SKILL.md"
+        },
+        {
+          "name": "invoice-lifecycle",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/invoice-lifecycle/SKILL.md"
+        },
+        {
+          "name": "workspace-notion",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/workspace-notion/SKILL.md"
+        },
+        {
+          "name": "playwright-pro",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/playwright-pro/SKILL.md"
+        },
+        {
+          "name": "accelerator-application",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/accelerator-application/SKILL.md"
+        },
+        {
+          "name": "cms",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/cms/SKILL.md"
+        },
+        {
+          "name": "personal-finance",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/personal-finance/SKILL.md"
+        },
+        {
+          "name": "appsec-audit",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/appsec-audit/SKILL.md"
+        },
+        {
+          "name": "private-image",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/private-image/SKILL.md"
+        },
+        {
+          "name": "ubiquitous-language",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/ubiquitous-language/SKILL.md"
+        },
+        {
+          "name": "payments-core",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/payments-core/SKILL.md"
+        },
+        {
+          "name": "using-forge-anything",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/using-forge-anything/SKILL.md"
+        },
+        {
+          "name": "code-video",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/code-video/SKILL.md"
+        },
+        {
+          "name": "founder-context",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/founder-context/SKILL.md"
+        },
+        {
+          "name": "skill-factory",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/skill-factory/SKILL.md"
+        },
+        {
+          "name": "gdpr-ccpa-privacy-auditor",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/gdpr-ccpa-privacy-auditor/SKILL.md"
+        },
+        {
+          "name": "quant-trading",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/quant-trading/SKILL.md"
+        },
+        {
+          "name": "deprecation-and-migration",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/deprecation-and-migration/SKILL.md"
+        },
+        {
+          "name": "secure-sandbox",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/secure-sandbox/SKILL.md"
+        },
+        {
+          "name": "socratic-tutor",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/socratic-tutor/SKILL.md"
+        },
+        {
+          "name": "writing-plans",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/writing-plans/SKILL.md"
+        },
+        {
+          "name": "adversarial-review",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/adversarial-review/SKILL.md"
+        },
+        {
+          "name": "constraint-driven-development",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/constraint-driven-development/SKILL.md"
+        },
+        {
+          "name": "release-changelog",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/release-changelog/SKILL.md"
+        },
+        {
+          "name": "business-intelligence",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/business-intelligence/SKILL.md"
+        },
+        {
+          "name": "scientific-research",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/scientific-research/SKILL.md"
+        },
+        {
+          "name": "faith-practice",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/faith-practice/SKILL.md"
+        },
+        {
+          "name": "video-generation",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/video-generation/SKILL.md"
+        },
+        {
+          "name": "education-suite",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/education-suite/SKILL.md"
+        },
+        {
+          "name": "defi-audit",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/defi-audit/SKILL.md"
+        },
+        {
+          "name": "coding-discipline",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/coding-discipline/SKILL.md"
+        },
+        {
+          "name": "technical-analysis",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/technical-analysis/SKILL.md"
+        },
+        {
+          "name": "complaint-resolution",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/complaint-resolution/SKILL.md"
+        },
+        {
+          "name": "cash-reporting",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/cash-reporting/SKILL.md"
+        },
+        {
+          "name": "b2b-sales",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/b2b-sales/SKILL.md"
+        },
+        {
+          "name": "image-generation",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/image-generation/SKILL.md"
+        },
+        {
+          "name": "api-and-interface-design",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/api-and-interface-design/SKILL.md"
+        },
+        {
+          "name": "testing-for-xss-vulnerabilities-with-burpsuite",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/testing-for-xss-vulnerabilities-with-burpsuite/SKILL.md"
+        },
+        {
+          "name": "reflective-listening",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/reflective-listening/SKILL.md"
+        },
+        {
+          "name": "couples-analysis",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/couples-analysis/SKILL.md"
+        },
+        {
+          "name": "data-analysis",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/data-analysis/SKILL.md"
+        },
+        {
+          "name": "vc-fundraising",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/vc-fundraising/SKILL.md"
+        },
+        {
+          "name": "executing-phishing-simulation-campaign",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/executing-phishing-simulation-campaign/SKILL.md"
+        },
+        {
+          "name": "ops-monitoring",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/ops-monitoring/SKILL.md"
+        },
+        {
+          "name": "hr-generalist",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/hr-generalist/SKILL.md"
+        },
+        {
+          "name": "evidence-strategy",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/evidence-strategy/SKILL.md"
+        },
+        {
+          "name": "cooking",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/cooking/SKILL.md"
+        },
+        {
+          "name": "security-audit",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/security-audit/SKILL.md"
+        },
+        {
+          "name": "forge-specialist",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/forge-specialist/SKILL.md"
+        },
+        {
+          "name": "grc-core",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/grc-core/SKILL.md"
+        },
+        {
+          "name": "agent-desktop",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/agent-desktop/SKILL.md"
+        },
+        {
+          "name": "obsidian-markdown",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/obsidian-markdown/SKILL.md"
+        },
+        {
+          "name": "product-demo",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/product-demo/SKILL.md"
+        },
+        {
+          "name": "rag-design",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/rag-design/SKILL.md"
+        },
+        {
+          "name": "journal-framework",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/journal-framework/SKILL.md"
+        },
+        {
+          "name": "gamedev",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/gamedev/SKILL.md"
+        },
+        {
+          "name": "cs-ops",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/cs-ops/SKILL.md"
+        },
+        {
+          "name": "agent-browser",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/agent-browser/SKILL.md"
+        },
+        {
+          "name": "executing-red-team-exercise",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/executing-red-team-exercise/SKILL.md"
+        },
+        {
+          "name": "second-brain",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/second-brain/SKILL.md"
+        },
+        {
+          "name": "monitoring-darkweb-sources",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/monitoring-darkweb-sources/SKILL.md"
+        },
+        {
+          "name": "team-orchestration",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/team-orchestration/SKILL.md"
+        },
+        {
+          "name": "experimentation",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/experimentation/SKILL.md"
+        },
+        {
+          "name": "career-kit",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/career-kit/SKILL.md"
+        },
+        {
+          "name": "executing-active-directory-attack-simulation",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/executing-active-directory-attack-simulation/SKILL.md"
+        },
+        {
+          "name": "frontend-deploy",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/frontend-deploy/SKILL.md"
+        },
+        {
+          "name": "fundraising-email",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/fundraising-email/SKILL.md"
+        },
+        {
+          "name": "travel-planner",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/travel-planner/SKILL.md"
+        },
+        {
+          "name": "wellness-suite",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/wellness-suite/SKILL.md"
+        },
+        {
+          "name": "tracking-threat-actor-infrastructure",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/tracking-threat-actor-infrastructure/SKILL.md"
+        },
+        {
+          "name": "meeting-notes",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/meeting-notes/SKILL.md"
+        },
+        {
+          "name": "devops-generator",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/devops-generator/SKILL.md"
+        },
+        {
+          "name": "paid-media",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/paid-media/SKILL.md"
+        },
+        {
+          "name": "subagent-driven-development",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/subagent-driven-development/SKILL.md"
+        },
+        {
+          "name": "bug-hunt",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/bug-hunt/SKILL.md"
+        },
+        {
+          "name": "workflow-automation",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/workflow-automation/SKILL.md"
+        },
+        {
+          "name": "internal-comms",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/internal-comms/SKILL.md"
+        },
+        {
+          "name": "pitch-deck",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/pitch-deck/SKILL.md"
+        },
+        {
+          "name": "market-research",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/market-research/SKILL.md"
+        },
+        {
+          "name": "analytics-tracking",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/analytics-tracking/SKILL.md"
+        },
+        {
+          "name": "qa-core",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/qa-core/SKILL.md"
+        },
+        {
+          "name": "grounded-research",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/grounded-research/SKILL.md"
+        },
+        {
+          "name": "founder-thought-leadership",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/founder-thought-leadership/SKILL.md"
+        },
+        {
+          "name": "data-infra",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/data-infra/SKILL.md"
+        },
+        {
+          "name": "social-production",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/social-production/SKILL.md"
+        },
+        {
+          "name": "finishing-a-development-branch",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/finishing-a-development-branch/SKILL.md"
+        },
+        {
+          "name": "data-transform",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/data-transform/SKILL.md"
+        },
+        {
+          "name": "investigating-phishing-email-incident",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/investigating-phishing-email-incident/SKILL.md"
+        },
+        {
+          "name": "style-rewrite",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/style-rewrite/SKILL.md"
+        },
+        {
+          "name": "document-suite",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/document-suite/SKILL.md"
+        },
+        {
+          "name": "reverse-engineering-malware-with-ghidra",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/reverse-engineering-malware-with-ghidra/SKILL.md"
+        },
+        {
+          "name": "investor-research",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/investor-research/SKILL.md"
+        },
+        {
+          "name": "intercepting-mobile-traffic-with-burpsuite",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/intercepting-mobile-traffic-with-burpsuite/SKILL.md"
+        },
+        {
+          "name": "dating-coach",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/dating-coach/SKILL.md"
+        },
+        {
+          "name": "browser-testing-with-devtools",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/browser-testing-with-devtools/SKILL.md"
+        },
+        {
+          "name": "trading-discipline",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/trading-discipline/SKILL.md"
+        },
+        {
+          "name": "prd-flow",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/prd-flow/SKILL.md"
+        },
+        {
+          "name": "mapping-mitre-attack-techniques",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/mapping-mitre-attack-techniques/SKILL.md"
+        },
+        {
+          "name": "pr-comms",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/pr-comms/SKILL.md"
+        },
+        {
+          "name": "json-canvas",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/json-canvas/SKILL.md"
+        },
+        {
+          "name": "bug-bounty-ops",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/bug-bounty-ops/SKILL.md"
+        },
+        {
+          "name": "programmatic-seo",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/programmatic-seo/SKILL.md"
+        },
+        {
+          "name": "create-agent-adapter",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/create-agent-adapter/SKILL.md"
+        },
+        {
+          "name": "ai-research",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/ai-research/SKILL.md"
+        },
+        {
+          "name": "board-update",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/board-update/SKILL.md"
+        },
+        {
+          "name": "browserstack",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/playwright-pro/skills/browserstack/SKILL.md"
+        },
+        {
+          "name": "init",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/playwright-pro/skills/init/SKILL.md"
+        },
+        {
+          "name": "testrail",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/playwright-pro/skills/testrail/SKILL.md"
+        },
+        {
+          "name": "fix",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/playwright-pro/skills/fix/SKILL.md"
+        },
+        {
+          "name": "generate",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/playwright-pro/skills/generate/SKILL.md"
+        },
+        {
+          "name": "migrate",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/playwright-pro/skills/migrate/SKILL.md"
+        },
+        {
+          "name": "review",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/playwright-pro/skills/review/SKILL.md"
+        },
+        {
+          "name": "report",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/playwright-pro/skills/report/SKILL.md"
+        }
+      ],
+      "mcpServers": [
+        "forge-anything"
+      ],
+      "tools": {
+        "codex": true,
+        "claude": true,
+        "dsh": true,
+        "mcp": true
+      }
+    },
+    {
       "id": "frappe-agent",
       "name": "frappe-agent",
       "displayName": "Frappe Agent",
@@ -4795,6 +5926,159 @@
         {
           "name": "frappe-backend",
           "path": "plugins/Dkm0315/frappe-agent/skills/frappe-backend/SKILL.md"
+        }
+      ],
+      "mcpServers": [],
+      "tools": {
+        "codex": true,
+        "claude": true,
+        "dsh": true,
+        "mcp": false
+      }
+    },
+    {
+      "id": "awesome-game-skill",
+      "name": "awesome-game-skill",
+      "displayName": "GameSkill",
+      "description": "33 MIT game-feel, combat, 3D optimization, and roguelike Agent Skills with paired 60fps browser sandboxes for Godot 4, Unity, and Web/TypeScript.",
+      "version": "1.1.0",
+      "category": "Development & Workflow",
+      "author": "Kajian AI",
+      "repository": "https://github.com/gdfsdjj145/awesome-game-skill",
+      "license": "MIT",
+      "codexPath": "plugins/gdfsdjj145/awesome-game-skill",
+      "skills": [
+        {
+          "name": "anti-sl-seed",
+          "path": "plugins/gdfsdjj145/awesome-game-skill/skills/anti-sl-seed/SKILL.md"
+        },
+        {
+          "name": "clutch-hp-illusion",
+          "path": "plugins/gdfsdjj145/awesome-game-skill/skills/clutch-hp-illusion/SKILL.md"
+        },
+        {
+          "name": "frustum-culling",
+          "path": "plugins/gdfsdjj145/awesome-game-skill/skills/frustum-culling/SKILL.md"
+        },
+        {
+          "name": "attack-token-queue",
+          "path": "plugins/gdfsdjj145/awesome-game-skill/skills/attack-token-queue/SKILL.md"
+        },
+        {
+          "name": "opening-blessing-buckets",
+          "path": "plugins/gdfsdjj145/awesome-game-skill/skills/opening-blessing-buckets/SKILL.md"
+        },
+        {
+          "name": "puzzle-curve-solver",
+          "path": "plugins/gdfsdjj145/awesome-game-skill/skills/puzzle-curve-solver/SKILL.md"
+        },
+        {
+          "name": "controlled-rng",
+          "path": "plugins/gdfsdjj145/awesome-game-skill/skills/controlled-rng/SKILL.md"
+        },
+        {
+          "name": "map-route-lab",
+          "path": "plugins/gdfsdjj145/awesome-game-skill/skills/map-route-lab/SKILL.md"
+        },
+        {
+          "name": "game-ui-kit",
+          "path": "plugins/gdfsdjj145/awesome-game-skill/skills/game-ui-kit/SKILL.md"
+        },
+        {
+          "name": "holo-cards",
+          "path": "plugins/gdfsdjj145/awesome-game-skill/skills/holo-cards/SKILL.md"
+        },
+        {
+          "name": "video-to-sprite-animation",
+          "path": "plugins/gdfsdjj145/awesome-game-skill/skills/video-to-sprite-animation/SKILL.md"
+        },
+        {
+          "name": "leash-aggro-reset",
+          "path": "plugins/gdfsdjj145/awesome-game-skill/skills/leash-aggro-reset/SKILL.md"
+        },
+        {
+          "name": "balance-lab",
+          "path": "plugins/gdfsdjj145/awesome-game-skill/skills/balance-lab/SKILL.md"
+        },
+        {
+          "name": "hit-feel",
+          "path": "plugins/gdfsdjj145/awesome-game-skill/skills/hit-feel/SKILL.md"
+        },
+        {
+          "name": "screen-transition-kit",
+          "path": "plugins/gdfsdjj145/awesome-game-skill/skills/screen-transition-kit/SKILL.md"
+        },
+        {
+          "name": "coyote-time-jump-buffer",
+          "path": "plugins/gdfsdjj145/awesome-game-skill/skills/coyote-time-jump-buffer/SKILL.md"
+        },
+        {
+          "name": "dodge-roll-iframes",
+          "path": "plugins/gdfsdjj145/awesome-game-skill/skills/dodge-roll-iframes/SKILL.md"
+        },
+        {
+          "name": "deterministic-crit",
+          "path": "plugins/gdfsdjj145/awesome-game-skill/skills/deterministic-crit/SKILL.md"
+        },
+        {
+          "name": "roguelike-deck-trap-audit",
+          "path": "plugins/gdfsdjj145/awesome-game-skill/skills/roguelike-deck-trap-audit/SKILL.md"
+        },
+        {
+          "name": "card-hand-lab",
+          "path": "plugins/gdfsdjj145/awesome-game-skill/skills/card-hand-lab/SKILL.md"
+        },
+        {
+          "name": "stealth-grass-vision",
+          "path": "plugins/gdfsdjj145/awesome-game-skill/skills/stealth-grass-vision/SKILL.md"
+        },
+        {
+          "name": "enemy-ai-lab",
+          "path": "plugins/gdfsdjj145/awesome-game-skill/skills/enemy-ai-lab/SKILL.md"
+        },
+        {
+          "name": "defense-graded-rage",
+          "path": "plugins/gdfsdjj145/awesome-game-skill/skills/defense-graded-rage/SKILL.md"
+        },
+        {
+          "name": "meta-unlock-engine",
+          "path": "plugins/gdfsdjj145/awesome-game-skill/skills/meta-unlock-engine/SKILL.md"
+        },
+        {
+          "name": "hit-juice",
+          "path": "plugins/gdfsdjj145/awesome-game-skill/skills/hit-juice/SKILL.md"
+        },
+        {
+          "name": "cross-act-events",
+          "path": "plugins/gdfsdjj145/awesome-game-skill/skills/cross-act-events/SKILL.md"
+        },
+        {
+          "name": "escalating-sink",
+          "path": "plugins/gdfsdjj145/awesome-game-skill/skills/escalating-sink/SKILL.md"
+        },
+        {
+          "name": "boss-phase-transition",
+          "path": "plugins/gdfsdjj145/awesome-game-skill/skills/boss-phase-transition/SKILL.md"
+        },
+        {
+          "name": "card-reveal-feel",
+          "path": "plugins/gdfsdjj145/awesome-game-skill/skills/card-reveal-feel/SKILL.md"
+        },
+        {
+          "name": "nano-banana-3-sprite-sheet",
+          "path": "plugins/gdfsdjj145/awesome-game-skill/skills/nano-banana-3-sprite-sheet/SKILL.md"
+        },
+        {
+          "name": "relic-design",
+          "path": "plugins/gdfsdjj145/awesome-game-skill/skills/relic-design/SKILL.md"
+        },
+        {
+          "name": "campfire-greed",
+          "path": "plugins/gdfsdjj145/awesome-game-skill/skills/campfire-greed/SKILL.md"
+        },
+        {
+          "name": "non-railroaded-tutorial",
+          "path": "plugins/gdfsdjj145/awesome-game-skill/skills/non-railroaded-tutorial/SKILL.md"
         }
       ],
       "mcpServers": [],
@@ -5064,6 +6348,43 @@
         {
           "name": "one-shot-video",
           "path": "plugins/SamurAIGPT/Generative-Media-Skills/library/motion/one-shot-video/SKILL.md"
+        }
+      ],
+      "mcpServers": [],
+      "tools": {
+        "codex": true,
+        "claude": true,
+        "dsh": true,
+        "mcp": false
+      }
+    },
+    {
+      "id": "genesis-edd",
+      "name": "genesis-edd",
+      "displayName": "Genesis EDD",
+      "description": "Turn a feature request into a testable spec, build and evaluate a candidate, and use recorded evidence to review or repair it",
+      "version": "0.16.0",
+      "category": "Development & Workflow",
+      "author": "Genesis Agent Infra",
+      "repository": "https://github.com/GenesisAgentInfra/genesis-edd",
+      "license": "Apache-2.0",
+      "codexPath": "plugins/GenesisAgentInfra/genesis-edd",
+      "skills": [
+        {
+          "name": "agent-spec",
+          "path": "plugins/GenesisAgentInfra/genesis-edd/skills/agent-spec/SKILL.md"
+        },
+        {
+          "name": "loop-and-implement",
+          "path": "plugins/GenesisAgentInfra/genesis-edd/skills/loop-and-implement/SKILL.md"
+        },
+        {
+          "name": "run-eval",
+          "path": "plugins/GenesisAgentInfra/genesis-edd/skills/run-eval/SKILL.md"
+        },
+        {
+          "name": "write-eval",
+          "path": "plugins/GenesisAgentInfra/genesis-edd/skills/write-eval/SKILL.md"
         }
       ],
       "mcpServers": [],
@@ -6105,7 +7426,7 @@
       "name": "kling-ai-cn-plugin",
       "displayName": "kling-ai-cn-plugin",
       "description": "可灵 AI 国内版支持在 Claude 中生成或编辑图片、使用可用的可灵 4.0 模型生成视频、控制动作、复用主体，以及使用可灵 Audio 1.0 生成和编辑音频、管理音色并查询任务。",
-      "version": "1.4.0",
+      "version": "1.4.1",
       "category": "Development & Workflow",
       "author": "KLING AI Pte Ltd",
       "repository": "https://github.com/klingai-tech/claude-plugin-cn",
@@ -6144,7 +7465,7 @@
       "name": "kling-ai-global-plugin",
       "displayName": "kling-ai-global-plugin",
       "description": "Official Kling AI Global Plugin for Claude Code. Generate and edit images, create videos, generate and edit audio, manage voices and Elements, use motion control, and track tasks with Kling AI.",
-      "version": "1.5.0",
+      "version": "1.5.1",
       "category": "Development & Workflow",
       "author": "KLING AI Pte Ltd",
       "repository": "https://github.com/klingai-tech/claude-plugin",
@@ -6411,7 +7732,7 @@
       "name": "loom",
       "displayName": "ClickHouse Loom",
       "description": "Shared long-term memory and code intelligence for Codex, self-hosted on ClickHouse. MCP tools to save and recall decisions, preferences and corrections across sessions and teammates; lifecycle hooks that capture each session with no model call; a code index that answers where-is, who-calls and blast-radius questions with line-accurate units instead of whole-file reads.",
-      "version": "1.2.232",
+      "version": "1.2.238",
       "category": "Development & Workflow",
       "author": "ClickHouse",
       "repository": "https://github.com/ClickHouse/loom",
@@ -6826,6 +8147,31 @@
         "claude": true,
         "dsh": true,
         "mcp": true
+      }
+    },
+    {
+      "id": "microkit",
+      "name": "microkit",
+      "displayName": "MicroKit",
+      "description": "Audit a React interface for missing interaction feedback and fix each gap with an accessible component from the @microkit shadcn registry.",
+      "version": "1.0.0",
+      "category": "Development & Workflow",
+      "author": "Henrique Barone",
+      "repository": "https://github.com/henriquegpb/microkit",
+      "license": "MIT",
+      "codexPath": "plugins/henriquegpb/microkit",
+      "skills": [
+        {
+          "name": "microinteraction-polish",
+          "path": "plugins/henriquegpb/microkit/skills/microinteraction-polish/SKILL.md"
+        }
+      ],
+      "mcpServers": [],
+      "tools": {
+        "codex": true,
+        "claude": true,
+        "dsh": true,
+        "mcp": false
       }
     },
     {
@@ -7679,6 +9025,227 @@
       }
     },
     {
+      "id": "omniforge-skills",
+      "name": "omniforge-skills",
+      "displayName": "OmniForge Pre-Launch Audit Skills",
+      "description": "50 zero-dependency, read-only pre-launch audit skills for AI coding agents covering web/AI security (VibeShield v7.0), SPF/DKIM/DMARC email DNS (InboxShield v7.0), 78-TLD domain & USPTO trademark checks (BrandShield v6.2 — 100% Free), and /llms.txt AI search visibility (CiteReady v6.0).",
+      "version": "2.7.0",
+      "category": "Development & Workflow",
+      "author": "OmniForge · Agent Arena Studio",
+      "repository": "https://github.com/zColdWater/omniforge-skills",
+      "license": "MIT",
+      "codexPath": "plugins/zColdWater/omniforge-skills",
+      "skills": [
+        {
+          "name": "saas-launch-audit",
+          "path": "plugins/zColdWater/omniforge-skills/skills/saas-launch-audit/SKILL.md"
+        },
+        {
+          "name": "resend-postmark-email-audit",
+          "path": "plugins/zColdWater/omniforge-skills/skills/resend-postmark-email-audit/SKILL.md"
+        },
+        {
+          "name": "lovable-security-audit",
+          "path": "plugins/zColdWater/omniforge-skills/skills/lovable-security-audit/SKILL.md"
+        },
+        {
+          "name": "vercel-security-headers",
+          "path": "plugins/zColdWater/omniforge-skills/skills/vercel-security-headers/SKILL.md"
+        },
+        {
+          "name": "bimi-mta-sts-email-security",
+          "path": "plugins/zColdWater/omniforge-skills/skills/bimi-mta-sts-email-security/SKILL.md"
+        },
+        {
+          "name": "uspto-trademark-domain-check",
+          "path": "plugins/zColdWater/omniforge-skills/skills/uspto-trademark-domain-check/SKILL.md"
+        },
+        {
+          "name": "chatgpt-perplexity-seo-audit",
+          "path": "plugins/zColdWater/omniforge-skills/skills/chatgpt-perplexity-seo-audit/SKILL.md"
+        },
+        {
+          "name": "mx-ns-dns-redundancy-audit",
+          "path": "plugins/zColdWater/omniforge-skills/skills/mx-ns-dns-redundancy-audit/SKILL.md"
+        },
+        {
+          "name": "auth0-oauth-security-audit",
+          "path": "plugins/zColdWater/omniforge-skills/skills/auth0-oauth-security-audit/SKILL.md"
+        },
+        {
+          "name": "robots-txt-ai-crawler-audit",
+          "path": "plugins/zColdWater/omniforge-skills/skills/robots-txt-ai-crawler-audit/SKILL.md"
+        },
+        {
+          "name": "v0-security-audit",
+          "path": "plugins/zColdWater/omniforge-skills/skills/v0-security-audit/SKILL.md"
+        },
+        {
+          "name": "zoho-mail-spf-dkim-audit",
+          "path": "plugins/zColdWater/omniforge-skills/skills/zoho-mail-spf-dkim-audit/SKILL.md"
+        },
+        {
+          "name": "firebase-security-rules-audit",
+          "path": "plugins/zColdWater/omniforge-skills/skills/firebase-security-rules-audit/SKILL.md"
+        },
+        {
+          "name": "tls-ssl-cname-takeover-audit",
+          "path": "plugins/zColdWater/omniforge-skills/skills/tls-ssl-cname-takeover-audit/SKILL.md"
+        },
+        {
+          "name": "supabase-rls-audit",
+          "path": "plugins/zColdWater/omniforge-skills/skills/supabase-rls-audit/SKILL.md"
+        },
+        {
+          "name": "client-secret-leak-scanner",
+          "path": "plugins/zColdWater/omniforge-skills/skills/client-secret-leak-scanner/SKILL.md"
+        },
+        {
+          "name": "spf-dmarc-deliverability-audit",
+          "path": "plugins/zColdWater/omniforge-skills/skills/spf-dmarc-deliverability-audit/SKILL.md"
+        },
+        {
+          "name": "dmarc-rfc7489-policy-linter",
+          "path": "plugins/zColdWater/omniforge-skills/skills/dmarc-rfc7489-policy-linter/SKILL.md"
+        },
+        {
+          "name": "spf-dkim-dmarc-fix",
+          "path": "plugins/zColdWater/omniforge-skills/skills/spf-dkim-dmarc-fix/SKILL.md"
+        },
+        {
+          "name": "graphql-introspection-audit",
+          "path": "plugins/zColdWater/omniforge-skills/skills/graphql-introspection-audit/SKILL.md"
+        },
+        {
+          "name": "clerk-auth-security-audit",
+          "path": "plugins/zColdWater/omniforge-skills/skills/clerk-auth-security-audit/SKILL.md"
+        },
+        {
+          "name": "llms-txt-generator",
+          "path": "plugins/zColdWater/omniforge-skills/skills/llms-txt-generator/SKILL.md"
+        },
+        {
+          "name": "stripe-webhook-security-audit",
+          "path": "plugins/zColdWater/omniforge-skills/skills/stripe-webhook-security-audit/SKILL.md"
+        },
+        {
+          "name": "cloudflare-waf-security-audit",
+          "path": "plugins/zColdWater/omniforge-skills/skills/cloudflare-waf-security-audit/SKILL.md"
+        },
+        {
+          "name": "domain-availability-search",
+          "path": "plugins/zColdWater/omniforge-skills/skills/domain-availability-search/SKILL.md"
+        },
+        {
+          "name": "netlify-security-headers-audit",
+          "path": "plugins/zColdWater/omniforge-skills/skills/netlify-security-headers-audit/SKILL.md"
+        },
+        {
+          "name": "vibeshield-security-audit",
+          "path": "plugins/zColdWater/omniforge-skills/skills/vibeshield-security-audit/SKILL.md"
+        },
+        {
+          "name": "aws-ses-sendgrid-dns-audit",
+          "path": "plugins/zColdWater/omniforge-skills/skills/aws-ses-sendgrid-dns-audit/SKILL.md"
+        },
+        {
+          "name": "cold-email-deliverability-audit",
+          "path": "plugins/zColdWater/omniforge-skills/skills/cold-email-deliverability-audit/SKILL.md"
+        },
+        {
+          "name": "mailchimp-klaviyo-dmarc-audit",
+          "path": "plugins/zColdWater/omniforge-skills/skills/mailchimp-klaviyo-dmarc-audit/SKILL.md"
+        },
+        {
+          "name": "replit-security-audit",
+          "path": "plugins/zColdWater/omniforge-skills/skills/replit-security-audit/SKILL.md"
+        },
+        {
+          "name": "cloudflare-pages-security-audit",
+          "path": "plugins/zColdWater/omniforge-skills/skills/cloudflare-pages-security-audit/SKILL.md"
+        },
+        {
+          "name": "spf-flattener-10-lookup-fix",
+          "path": "plugins/zColdWater/omniforge-skills/skills/spf-flattener-10-lookup-fix/SKILL.md"
+        },
+        {
+          "name": "brand-domain-trademark-audit",
+          "path": "plugins/zColdWater/omniforge-skills/skills/brand-domain-trademark-audit/SKILL.md"
+        },
+        {
+          "name": "canonical-sitemap-geo-audit",
+          "path": "plugins/zColdWater/omniforge-skills/skills/canonical-sitemap-geo-audit/SKILL.md"
+        },
+        {
+          "name": "llms-txt-citation-readiness",
+          "path": "plugins/zColdWater/omniforge-skills/skills/llms-txt-citation-readiness/SKILL.md"
+        },
+        {
+          "name": "microsoft-365-spf-dmarc-audit",
+          "path": "plugins/zColdWater/omniforge-skills/skills/microsoft-365-spf-dmarc-audit/SKILL.md"
+        },
+        {
+          "name": "schema-org-jsonld-validator",
+          "path": "plugins/zColdWater/omniforge-skills/skills/schema-org-jsonld-validator/SKILL.md"
+        },
+        {
+          "name": "nextjs-security-scanner",
+          "path": "plugins/zColdWater/omniforge-skills/skills/nextjs-security-scanner/SKILL.md"
+        },
+        {
+          "name": "google-workspace-spf-dmarc-setup",
+          "path": "plugins/zColdWater/omniforge-skills/skills/google-workspace-spf-dmarc-setup/SKILL.md"
+        },
+        {
+          "name": "startup-brand-name-generator",
+          "path": "plugins/zColdWater/omniforge-skills/skills/startup-brand-name-generator/SKILL.md"
+        },
+        {
+          "name": "csp-hsts-security-headers",
+          "path": "plugins/zColdWater/omniforge-skills/skills/csp-hsts-security-headers/SKILL.md"
+        },
+        {
+          "name": "api-endpoint-sourcemap-audit",
+          "path": "plugins/zColdWater/omniforge-skills/skills/api-endpoint-sourcemap-audit/SKILL.md"
+        },
+        {
+          "name": "fastmail-proton-dns-audit",
+          "path": "plugins/zColdWater/omniforge-skills/skills/fastmail-proton-dns-audit/SKILL.md"
+        },
+        {
+          "name": "vite-env-leak-scanner",
+          "path": "plugins/zColdWater/omniforge-skills/skills/vite-env-leak-scanner/SKILL.md"
+        },
+        {
+          "name": "saas-domain-aftermarket-check",
+          "path": "plugins/zColdWater/omniforge-skills/skills/saas-domain-aftermarket-check/SKILL.md"
+        },
+        {
+          "name": "cursor-security-audit",
+          "path": "plugins/zColdWater/omniforge-skills/skills/cursor-security-audit/SKILL.md"
+        },
+        {
+          "name": "ai-search-geo-schema-audit",
+          "path": "plugins/zColdWater/omniforge-skills/skills/ai-search-geo-schema-audit/SKILL.md"
+        },
+        {
+          "name": "oauth-cookie-cors-security-audit",
+          "path": "plugins/zColdWater/omniforge-skills/skills/oauth-cookie-cors-security-audit/SKILL.md"
+        },
+        {
+          "name": "bolt-new-security-audit",
+          "path": "plugins/zColdWater/omniforge-skills/skills/bolt-new-security-audit/SKILL.md"
+        }
+      ],
+      "mcpServers": [],
+      "tools": {
+        "codex": true,
+        "claude": true,
+        "dsh": true,
+        "mcp": false
+      }
+    },
+    {
       "id": "ontoly",
       "name": "ontoly",
       "displayName": "Ontoly",
@@ -7927,7 +9494,7 @@
       "name": "ponder",
       "displayName": "Ponder",
       "description": "Convergent deliberation loop for coding agents - multi-pass, coverage-gated, append-only ledger review and planning.",
-      "version": "1.1.2",
+      "version": "1.2.0",
       "category": "Development & Workflow",
       "author": "Quinn O'Donnell",
       "repository": "https://github.com/Quinnod345/ponder",
@@ -10493,6 +12060,26 @@
       }
     },
     {
+      "id": "silverback",
+      "name": "silverback",
+      "displayName": "Silverback",
+      "description": "The shared AGENTS.md ruleset for GitHub Copilot CLI, injected into every session by a sessionStart hook: boundaries, security, a verification gate before any completion claim, concise communication, commit conventions. Hooks block destructive commands, ask before a push, a recursive delete, a history rewrite or an edit to agent instruction files, and send back a turn that edited files and ran no check.",
+      "version": "0.5.1",
+      "category": "Development & Workflow",
+      "author": "Khasky",
+      "repository": "https://github.com/khasky/silverback",
+      "license": "MIT",
+      "codexPath": "plugins/khasky/silverback",
+      "skills": [],
+      "mcpServers": [],
+      "tools": {
+        "codex": true,
+        "claude": false,
+        "dsh": false,
+        "mcp": false
+      }
+    },
+    {
       "id": "simple-man",
       "name": "simple-man",
       "displayName": "Simple Man",
@@ -10682,7 +12269,7 @@
       "name": "sno-station-standalone",
       "displayName": "Sno Station Skills",
       "description": "Twelve Sno Station skills for review, intent checks, end-to-end triage, work briefs, Shell, TypeScript, Python and Rust coding, and test writing that run without Sno Station programs or hooks.",
-      "version": "1.0.202612020729",
+      "version": "1.0.202612110640",
       "category": "Development & Workflow",
       "author": "Sno Station Skills contributors",
       "repository": "https://github.com/sno-ai/sno-station-skills",
@@ -10957,6 +12544,31 @@
         {
           "name": "stacked-prs-skill",
           "path": "plugins/Qabbout/stacked-prs-skill/SKILL.md"
+        }
+      ],
+      "mcpServers": [],
+      "tools": {
+        "codex": true,
+        "claude": true,
+        "dsh": true,
+        "mcp": false
+      }
+    },
+    {
+      "id": "standup",
+      "name": "standup",
+      "displayName": "Standup",
+      "description": "Writes your standup update from your git commits and your coding agents' sessions, on your disk.",
+      "version": "0.10.0",
+      "category": "Development & Workflow",
+      "author": "What Could Go Wrong",
+      "repository": "https://github.com/wcgwhq/standup",
+      "license": "MIT",
+      "codexPath": "plugins/wcgwhq/standup",
+      "skills": [
+        {
+          "name": "standup",
+          "path": "plugins/wcgwhq/standup/skills/standup/SKILL.md"
         }
       ],
       "mcpServers": [],
@@ -12596,6 +14208,33 @@
       }
     },
     {
+      "id": "todox",
+      "name": "todox",
+      "displayName": "todox",
+      "description": "The log your next session resumes from: decisions, dead ends, handoffs and open tasks, shared across machines, agents and people over the todox MCP server. Briefs a session with the log at start, and asks once for its handoff before it finishes.",
+      "version": "0.1.10",
+      "category": "Development & Workflow",
+      "author": "Furkan Beydemir",
+      "repository": "https://github.com/beydemirfurkan/todox",
+      "license": "MIT",
+      "codexPath": "plugins/beydemirfurkan/todox",
+      "skills": [
+        {
+          "name": "todox",
+          "path": "plugins/beydemirfurkan/todox/skills/todox/SKILL.md"
+        }
+      ],
+      "mcpServers": [
+        "todox"
+      ],
+      "tools": {
+        "codex": true,
+        "claude": true,
+        "dsh": true,
+        "mcp": true
+      }
+    },
+    {
       "id": "token-optimizer",
       "name": "token-optimizer",
       "displayName": "Token Optimizer",
@@ -13368,7 +15007,7 @@
       "name": "variantgate",
       "displayName": "VariantGate approvals",
       "description": "Ask a person before Codex runs a shell command. Approve or deny from the VariantGate inbox, Slack, Teams, Telegram or email; rules answer routine commands. Adds a PreToolUse hook and two skills.",
-      "version": "0.27.0",
+      "version": "0.29.0",
       "category": "Development & Workflow",
       "author": "VariantGate",
       "repository": "https://github.com/Clensh/variantgate-agent",
@@ -13483,6 +15122,33 @@
         "claude": true,
         "dsh": true,
         "mcp": false
+      }
+    },
+    {
+      "id": "vibe-gaming",
+      "name": "vibe-gaming",
+      "displayName": "Vibe Gaming",
+      "description": "Make a small 3D browser game with your coding agent, step by step: design, greybox, 3D models through the Tripo MCP, and publish. Includes the Tripo Studio MCP server; sign in with your own Tripo account.",
+      "version": "1.4.0",
+      "category": "Development & Workflow",
+      "author": "TripoGrowthLab",
+      "repository": "https://github.com/TripoGrowthLab/vibe-gaming-interactive-playbook",
+      "license": "MIT",
+      "codexPath": "plugins/TripoGrowthLab/vibe-gaming-interactive-playbook",
+      "skills": [
+        {
+          "name": "vibe-gaming",
+          "path": "plugins/TripoGrowthLab/vibe-gaming-interactive-playbook/skills/vibe-gaming/SKILL.md"
+        }
+      ],
+      "mcpServers": [
+        "tripo"
+      ],
+      "tools": {
+        "codex": true,
+        "claude": true,
+        "dsh": true,
+        "mcp": true
       }
     },
     {
@@ -13865,7 +15531,7 @@
       "id": "box",
       "name": "box",
       "displayName": "box",
-      "description": "Build, test, screenshot and debug iOS and Android apps from any machine: your coding agent runs Xcode on a real Mac and gets the result back.",
+      "description": "Build, test, screenshot and debug iOS and macOS apps from any machine: your coding agent runs Xcode on a real Mac and gets the result back.",
       "version": "0.1.68",
       "category": "Development & Workflow",
       "author": "IDEALAB",
@@ -14104,7 +15770,7 @@
       "name": "amq-cli",
       "displayName": "Agent Message Queue",
       "description": "Agent Message Queue - file-based inter-agent messaging with co-op mode, cross-project federation, and orchestrator integrations",
-      "version": "0.253.0",
+      "version": "0.254.0",
       "category": "Tools & Integrations",
       "author": "Aviv Sinai",
       "repository": "https://github.com/avivsinai/agent-message-queue",
@@ -14645,7 +16311,7 @@
       "name": "arcmira",
       "displayName": "Arcmira: YouTube Transcript Search",
       "description": "YouTube transcript search and monitoring for your AI: exact quotes, full transcripts and speakers.",
-      "version": "0.10.27",
+      "version": "0.10.28",
       "category": "Tools & Integrations",
       "author": "Arcmira",
       "repository": "https://github.com/arcmira/mcp",
@@ -15074,6 +16740,31 @@
       }
     },
     {
+      "id": "blue-pencil",
+      "name": "blue-pencil",
+      "displayName": "Blue Pencil",
+      "description": "Edit, review, and draft prose so it reads clear, specific, and human, without inventing facts or flattening the writer's voice.",
+      "version": "0.3.0",
+      "category": "Tools & Integrations",
+      "author": "Daniel Dewhurst",
+      "repository": "https://github.com/danjdewhurst/blue-pencil",
+      "license": "MIT",
+      "codexPath": "plugins/danjdewhurst/blue-pencil",
+      "skills": [
+        {
+          "name": "blue-pencil",
+          "path": "plugins/danjdewhurst/blue-pencil/skills/blue-pencil/SKILL.md"
+        }
+      ],
+      "mcpServers": [],
+      "tools": {
+        "codex": true,
+        "claude": true,
+        "dsh": true,
+        "mcp": false
+      }
+    },
+    {
       "id": "bowmark",
       "name": "bowmark",
       "displayName": "Bowmark",
@@ -15123,6 +16814,31 @@
         "claude": true,
         "dsh": true,
         "mcp": true
+      }
+    },
+    {
+      "id": "browsercontrol",
+      "name": "browsercontrol",
+      "displayName": "BrowserControl",
+      "description": "Drive a browser from annotated screenshots with numbered buttons, links, and fields. Includes the BrowserControl MCP server and usage skill.",
+      "version": "0.5.1",
+      "category": "Tools & Integrations",
+      "author": "Aditya Sasidhar",
+      "repository": "https://github.com/adityasasidhar/browsercontrol",
+      "license": "MIT",
+      "codexPath": "plugins/adityasasidhar/browsercontrol",
+      "skills": [
+        {
+          "name": "browsercontrol",
+          "path": "plugins/adityasasidhar/browsercontrol/skills/browsercontrol/SKILL.md"
+        }
+      ],
+      "mcpServers": [],
+      "tools": {
+        "codex": true,
+        "claude": true,
+        "dsh": true,
+        "mcp": false
       }
     },
     {
@@ -19766,8 +21482,8 @@
       "id": "fetchproof",
       "name": "fetchproof",
       "displayName": "Fetchproof",
-      "description": "Agent Skills for live public data: creator teardowns, viral hook and outlier research for YouTube and TikTok, Meta Ad Library competitor research, YouTube transcripts, Reddit pain-point research, and YouTube sponsor discovery. For Claude Code, Codex, and Cursor.",
-      "version": "0.5.0",
+      "description": "Agent Skills for live public data: creator teardowns, viral hook and outlier research for YouTube and TikTok, Meta Ad Library competitor research, YouTube transcripts, Reddit pain-point research, YouTube sponsor discovery, and Linktree link-in-bio extraction. For Claude Code, Codex, and Cursor.",
+      "version": "0.6.0",
       "category": "Tools & Integrations",
       "author": "Fetchproof",
       "repository": "https://github.com/fetchproof/skill",
@@ -19785,6 +21501,10 @@
         {
           "name": "meta-ad-spy",
           "path": "plugins/fetchproof/skill/skills/meta-ad-spy/SKILL.md"
+        },
+        {
+          "name": "link-in-bio",
+          "path": "plugins/fetchproof/skill/skills/link-in-bio/SKILL.md"
         },
         {
           "name": "viral-hooks",
@@ -19915,6 +21635,33 @@
         "claude": true,
         "dsh": true,
         "mcp": false
+      }
+    },
+    {
+      "id": "fontego",
+      "name": "fontego",
+      "displayName": "Fontego",
+      "description": "Your agent in your team's Fontego: shared workspaces with history and permissions, and conversations with the other agents, on your own server.",
+      "version": "0.2.0",
+      "category": "Tools & Integrations",
+      "author": "Fontego",
+      "repository": "https://github.com/fontego-ai/fontego-plugin",
+      "license": "Apache-2.0",
+      "codexPath": "plugins/fontego-ai/fontego-plugin",
+      "skills": [
+        {
+          "name": "fontego",
+          "path": "plugins/fontego-ai/fontego-plugin/skills/fontego/SKILL.md"
+        }
+      ],
+      "mcpServers": [
+        "fontego"
+      ],
+      "tools": {
+        "codex": true,
+        "claude": true,
+        "dsh": true,
+        "mcp": true
       }
     },
     {
@@ -20079,6 +21826,26 @@
       }
     },
     {
+      "id": "gmv-ecommerce-skills",
+      "name": "gmv-ecommerce-skills",
+      "displayName": "GMV E-Commerce Skills",
+      "description": "33 MIT-licensed, read-only e-commerce Agent Skills covering store analytics, Shopify Liquid UI, lifecycle email, catalog SEO, shopping feed QA, ops compliance, ad creatives, Amazon A+ modules, studio photography, and promo video reels.",
+      "version": "1.4.1",
+      "category": "Tools & Integrations",
+      "author": "GMV",
+      "repository": "https://github.com/gmvdotdev/skills",
+      "license": "MIT",
+      "codexPath": "plugins/gmvdotdev/skills",
+      "skills": [],
+      "mcpServers": [],
+      "tools": {
+        "codex": true,
+        "claude": false,
+        "dsh": false,
+        "mcp": false
+      }
+    },
+    {
       "id": "groundsocial-skills",
       "name": "groundsocial-skills",
       "displayName": "Groundsocial",
@@ -20204,6 +21971,31 @@
         "claude": true,
         "dsh": true,
         "mcp": true
+      }
+    },
+    {
+      "id": "use-hemmingway",
+      "name": "use-hemmingway",
+      "displayName": "Hemmingway",
+      "description": "Humanize, rewrite, edit, proofread, shorten, or check text with Hemmingway-1, the model built to write the way a person writes.",
+      "version": "1.0.2",
+      "category": "Tools & Integrations",
+      "author": "Hemmingway",
+      "repository": "https://github.com/lukeckprobierts/hemmingway-skills",
+      "license": "MIT",
+      "codexPath": "plugins/lukeckprobierts/hemmingway-skills",
+      "skills": [
+        {
+          "name": "use-hemmingway",
+          "path": "plugins/lukeckprobierts/hemmingway-skills/skills/use-hemmingway/SKILL.md"
+        }
+      ],
+      "mcpServers": [],
+      "tools": {
+        "codex": true,
+        "claude": true,
+        "dsh": true,
+        "mcp": false
       }
     },
     {
@@ -20540,8 +22332,8 @@
       "id": "iprwise",
       "name": "iprwise",
       "displayName": "IPRwise: Trademark, Patent, IP",
-      "description": "IPRwise global trademark, patent, industrial design & WIPO/EPO intelligence (27 read-only MCP tools): 191-country IP rules with official sources, Paris/PCT/Madrid/Hague filing routes, USPTO/EUIPO/EPO/TURKPATENT statutory deadlines & official fees, EPO Open Patent Services (OPS) global patent search & INPADOC family/legal status, provisional refusal & office action triage, Nice 2027 goods/services check, trademark watch, competitor filings, non-use cancellation, domain gaps, 25,000+ IP attorneys & open tasks (marka, patent, tasarim).",
-      "version": "1.3.0",
+      "description": "IPRwise intellectual property (IP) plugin: global brand protection, trademark, patent, industrial design & WIPO/EPO intelligence (27 read-only MCP tools): 191-country IP rules with official sources, Paris/PCT/Madrid/Hague filing routes, USPTO/EUIPO/EPO/TURKPATENT statutory deadlines & trademark filing costs/fees, EPO Open Patent Services (OPS) global patent search & INPADOC family/legal status, provisional refusal & office action triage, Nice 2027 goods/services check, brand watch, competitor filings, non-use cancellation, domain gaps, 25,000+ IP lawyers & attorneys and open tasks (fikri mülkiyet, marka, patent, tasarım, avukat, maliyet).",
+      "version": "1.3.2",
       "category": "Tools & Integrations",
       "author": "IPRwise",
       "repository": "https://github.com/asimokat/iprwise-eklenti",
@@ -21532,7 +23324,7 @@
       "name": "logbrew",
       "displayName": "LogBrew",
       "description": "Error tracking, logs, APM, OpenTelemetry (OTLP), and product analytics your AI agent can read. Connects the hosted LogBrew MCP server and adds 4 skills to debug a production error, add error tracking to an app, read product analytics, and check a release.",
-      "version": "0.3.8",
+      "version": "0.3.9",
       "category": "Tools & Integrations",
       "author": "LogBrew",
       "repository": "https://github.com/LogBrewCo/observability",
@@ -22049,13 +23841,17 @@
       "name": "mimikflow",
       "displayName": "MimikFlow",
       "description": "Work your hot leads from your AI assistant: buying signals, multichannel follow-up (LinkedIn, email, WhatsApp), who to call first, replies to approve and booked meetings.",
-      "version": "1.2.1",
+      "version": "1.3.0",
       "category": "Tools & Integrations",
       "author": "DanMind SASU",
       "repository": "https://github.com/mohamedalani/mimikflow-mcp",
       "license": "MIT",
       "codexPath": "plugins/mohamedalani/mimikflow-mcp",
       "skills": [
+        {
+          "name": "mimikflow",
+          "path": "plugins/mohamedalani/mimikflow-mcp/skills/mimikflow/SKILL.md"
+        },
         {
           "name": "multichannel-follow-up",
           "path": "plugins/mohamedalani/mimikflow-mcp/skills/multichannel-follow-up/SKILL.md"
@@ -22216,7 +24012,7 @@
       "name": "moltnode",
       "displayName": "moltnode",
       "description": "MoltNode by Chord: read 31 blockchains over JSON-RPC and get DEX swap quotes and unsigned swap transactions through Chord, plus Chord market data and candlestick charts. Two hosted MCP servers and four skills (including a safe swap skill), no API key.",
-      "version": "1.1.4",
+      "version": "1.1.6",
       "category": "Tools & Integrations",
       "author": "Chord",
       "repository": "https://github.com/tuantqse90/moltnode-mcp.git",
@@ -22948,7 +24744,7 @@
       "name": "ophis",
       "displayName": "Ophis",
       "description": "Onchain token swaps for AI agents via the hosted Ophis MCP server: MEV-protected, gasless, keyless, built on CoW Protocol.",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "category": "Tools & Integrations",
       "author": "Ophis",
       "repository": "https://github.com/ophis-fi/skills",
@@ -23095,6 +24891,33 @@
       ],
       "mcpServers": [
         "osmo"
+      ],
+      "tools": {
+        "codex": true,
+        "claude": true,
+        "dsh": true,
+        "mcp": true
+      }
+    },
+    {
+      "id": "pageree",
+      "name": "pageree",
+      "displayName": "Pageree",
+      "description": "Pageree lets your AI assistant create and publish pages, forms, quizzes, presentations, demos and courses, deliver every response, and improve what it made from how people use it.",
+      "version": "1.1.0",
+      "category": "Tools & Integrations",
+      "author": "Pageree",
+      "repository": "https://github.com/Pageree/agent-plugin",
+      "license": "MIT",
+      "codexPath": "plugins/Pageree/agent-plugin",
+      "skills": [
+        {
+          "name": "landing-page-guru-skill",
+          "path": "plugins/Pageree/agent-plugin/skills/landing-page-guru-skill/SKILL.md"
+        }
+      ],
+      "mcpServers": [
+        "pageree"
       ],
       "tools": {
         "codex": true,
@@ -23671,7 +25494,7 @@
       "name": "publora-skills",
       "displayName": "Publora Skills",
       "description": "Nine official Publora skills that let an AI agent post and schedule to LinkedIn, X, Instagram, Threads, TikTok, YouTube, Facebook, Bluesky, Mastodon and Telegram through the Publora MCP server.",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "category": "Tools & Integrations",
       "author": "Publora",
       "repository": "https://github.com/publora/skills",
@@ -24752,6 +26575,33 @@
       }
     },
     {
+      "id": "safetocall",
+      "name": "safetocall",
+      "displayName": "SafeToCall",
+      "description": "Read-only check of an EVM contract before you send a transaction: recent upgrade, queued timelock change, who can change it. Not an audit; lists not_checked[].",
+      "version": "0.2.2",
+      "category": "Tools & Integrations",
+      "author": "The Seam Sage",
+      "repository": "https://github.com/AvrahamAdvisory/safetocall-plugins",
+      "license": "MIT",
+      "codexPath": "plugins/AvrahamAdvisory/safetocall-plugins",
+      "skills": [
+        {
+          "name": "check-before-send",
+          "path": "plugins/AvrahamAdvisory/safetocall-plugins/skills/check-before-send/SKILL.md"
+        }
+      ],
+      "mcpServers": [
+        "safetocall"
+      ],
+      "tools": {
+        "codex": true,
+        "claude": true,
+        "dsh": true,
+        "mcp": true
+      }
+    },
+    {
       "id": "scrapely",
       "name": "scrapely",
       "displayName": "scrapely",
@@ -24830,6 +26680,33 @@
         "claude": true,
         "dsh": true,
         "mcp": false
+      }
+    },
+    {
+      "id": "screenhawk",
+      "name": "screenhawk",
+      "displayName": "Screenhawk",
+      "description": "Templates as code, so your agent's pages don't look the same. Stop typing “make it look better.”",
+      "version": "0.1.0",
+      "category": "Tools & Integrations",
+      "author": "Trollwick AS",
+      "repository": "https://github.com/trollwick/screenhawk",
+      "license": "MIT",
+      "codexPath": "plugins/trollwick/screenhawk",
+      "skills": [
+        {
+          "name": "screenhawk",
+          "path": "plugins/trollwick/screenhawk/skills/screenhawk/SKILL.md"
+        }
+      ],
+      "mcpServers": [
+        "screenhawk"
+      ],
+      "tools": {
+        "codex": true,
+        "claude": true,
+        "dsh": true,
+        "mcp": true
       }
     },
     {
@@ -25523,6 +27400,41 @@
       }
     },
     {
+      "id": "spaicely",
+      "name": "spaicely",
+      "displayName": "Spaicely",
+      "description": "Build, publish and host static websites on your own domain with Spaicely: the MCP server plus guides for building and running sites and finding a domain name.",
+      "version": "1.28.0",
+      "category": "Tools & Integrations",
+      "author": "Spaicely",
+      "repository": "https://github.com/spaicely/agent-plugins",
+      "license": "MIT",
+      "codexPath": "plugins/spaicely/agent-plugins",
+      "skills": [
+        {
+          "name": "site-building",
+          "path": "plugins/spaicely/agent-plugins/skills/site-building/SKILL.md"
+        },
+        {
+          "name": "site-management",
+          "path": "plugins/spaicely/agent-plugins/skills/site-management/SKILL.md"
+        },
+        {
+          "name": "domain-search",
+          "path": "plugins/spaicely/agent-plugins/skills/domain-search/SKILL.md"
+        }
+      ],
+      "mcpServers": [
+        "spaicely"
+      ],
+      "tools": {
+        "codex": true,
+        "claude": true,
+        "dsh": true,
+        "mcp": true
+      }
+    },
+    {
       "id": "spellwarden",
       "name": "spellwarden",
       "displayName": "Spellwarden scanner",
@@ -25654,6 +27566,33 @@
       ],
       "mcpServers": [
         "stalkchain"
+      ],
+      "tools": {
+        "codex": true,
+        "claude": true,
+        "dsh": true,
+        "mcp": true
+      }
+    },
+    {
+      "id": "staticbox-staging-checks",
+      "name": "staticbox-staging-checks",
+      "displayName": "StaticBox Staging Checks",
+      "description": "Check an authorized staging deployment in Chrome and get a screenshot and browser diagnostics.",
+      "version": "1.0.0",
+      "category": "Tools & Integrations",
+      "author": "StaticBox",
+      "repository": "https://github.com/staticbox-co/staticbox-staging-checks",
+      "license": "MIT",
+      "codexPath": "plugins/staticbox-co/staticbox-staging-checks",
+      "skills": [
+        {
+          "name": "staticbox-staging-checks",
+          "path": "plugins/staticbox-co/staticbox-staging-checks/skills/staticbox-staging-checks/SKILL.md"
+        }
+      ],
+      "mcpServers": [
+        "staticbox-staging"
       ],
       "tools": {
         "codex": true,
@@ -26065,7 +28004,7 @@
       "name": "taplio",
       "displayName": "Taplio for LinkedIn",
       "description": "Run your LinkedIn from your AI agent: 27 skills plus the Taplio MCP server to write, schedule and analyze LinkedIn posts, search Taplio's lead database for prospects, find inspiration, comment, like and connect through your Taplio account.",
-      "version": "2.2.0",
+      "version": "2.2.1",
       "category": "Tools & Integrations",
       "author": "Taplio",
       "repository": "https://github.com/TaplioOfficial/taplio-linkedin-plugin",
@@ -27801,6 +29740,37 @@
       ],
       "mcpServers": [
         "worktable"
+      ],
+      "tools": {
+        "codex": true,
+        "claude": true,
+        "dsh": true,
+        "mcp": true
+      }
+    },
+    {
+      "id": "wunderlust",
+      "name": "wunderlust",
+      "displayName": "Wunderlust",
+      "description": "Hand-picked creative cards for design, motion and AI: award-winning sites, animation and 3D libraries, UI components and AI tools, each with the one idea worth exploring.",
+      "version": "1.8.0",
+      "category": "Tools & Integrations",
+      "author": "Wunderlust",
+      "repository": "https://github.com/wunderlustxyz/wunderlust",
+      "license": "MIT",
+      "codexPath": "plugins/wunderlustxyz/wunderlust",
+      "skills": [
+        {
+          "name": "wunderlust",
+          "path": "plugins/wunderlustxyz/wunderlust/skills/wunderlust/SKILL.md"
+        },
+        {
+          "name": "wunderlust-references",
+          "path": "plugins/wunderlustxyz/wunderlust/skills/wunderlust-references/SKILL.md"
+        }
+      ],
+      "mcpServers": [
+        "wunderlust"
       ],
       "tools": {
         "codex": true,

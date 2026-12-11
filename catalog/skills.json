@@ -580,6 +580,36 @@
     "path": "plugins/AgiFlow/ai-plugin/skills/project-plan/SKILL.md"
   },
   {
+    "plugin": "agy",
+    "skill": "agy-media",
+    "path": "plugins/CLYEH/agy-harnessless/codex-skills/agy-media/SKILL.md"
+  },
+  {
+    "plugin": "agy",
+    "skill": "agy-review",
+    "path": "plugins/CLYEH/agy-harnessless/codex-skills/agy-review/SKILL.md"
+  },
+  {
+    "plugin": "agy",
+    "skill": "agy-import",
+    "path": "plugins/CLYEH/agy-harnessless/codex-skills/agy-import/SKILL.md"
+  },
+  {
+    "plugin": "agy",
+    "skill": "agy-critique",
+    "path": "plugins/CLYEH/agy-harnessless/codex-skills/agy-critique/SKILL.md"
+  },
+  {
+    "plugin": "agy",
+    "skill": "agy",
+    "path": "plugins/CLYEH/agy-harnessless/codex-skills/agy/SKILL.md"
+  },
+  {
+    "plugin": "agy",
+    "skill": "agy-delegate",
+    "path": "plugins/CLYEH/agy-harnessless/codex-skills/agy-delegate/SKILL.md"
+  },
+  {
     "plugin": "harness-daily",
     "skill": "harness-daily",
     "path": "plugins/TardisBooo/ai-coding-daily-report/skills/harness-daily/SKILL.md"
@@ -715,6 +745,256 @@
     "path": "plugins/cloudguo123/atomlane/skills/accelerate-local-work/SKILL.md"
   },
   {
+    "plugin": "awesome-agent-skills",
+    "skill": "awesome-privacy-audit",
+    "path": "plugins/khasky/awesome-agent-skills/skills/awesome-privacy-audit/SKILL.md"
+  },
+  {
+    "plugin": "awesome-agent-skills",
+    "skill": "awesome-dependency-upgrade",
+    "path": "plugins/khasky/awesome-agent-skills/skills/awesome-dependency-upgrade/SKILL.md"
+  },
+  {
+    "plugin": "awesome-agent-skills",
+    "skill": "awesome-test-writing",
+    "path": "plugins/khasky/awesome-agent-skills/skills/awesome-test-writing/SKILL.md"
+  },
+  {
+    "plugin": "awesome-agent-skills",
+    "skill": "awesome-landing-audit",
+    "path": "plugins/khasky/awesome-agent-skills/skills/awesome-landing-audit/SKILL.md"
+  },
+  {
+    "plugin": "awesome-agent-skills",
+    "skill": "awesome-regression-sweep",
+    "path": "plugins/khasky/awesome-agent-skills/skills/awesome-regression-sweep/SKILL.md"
+  },
+  {
+    "plugin": "awesome-agent-skills",
+    "skill": "awesome-accessibility-audit",
+    "path": "plugins/khasky/awesome-agent-skills/skills/awesome-accessibility-audit/SKILL.md"
+  },
+  {
+    "plugin": "awesome-agent-skills",
+    "skill": "awesome-test-gap-audit",
+    "path": "plugins/khasky/awesome-agent-skills/skills/awesome-test-gap-audit/SKILL.md"
+  },
+  {
+    "plugin": "awesome-agent-skills",
+    "skill": "awesome-dependency-audit",
+    "path": "plugins/khasky/awesome-agent-skills/skills/awesome-dependency-audit/SKILL.md"
+  },
+  {
+    "plugin": "awesome-agent-skills",
+    "skill": "awesome-claims-audit",
+    "path": "plugins/khasky/awesome-agent-skills/skills/awesome-claims-audit/SKILL.md"
+  },
+  {
+    "plugin": "awesome-agent-skills",
+    "skill": "awesome-content-image-adapter",
+    "path": "plugins/khasky/awesome-agent-skills/skills/awesome-content-image-adapter/SKILL.md"
+  },
+  {
+    "plugin": "awesome-agent-skills",
+    "skill": "awesome-seo-audit",
+    "path": "plugins/khasky/awesome-agent-skills/skills/awesome-seo-audit/SKILL.md"
+  },
+  {
+    "plugin": "awesome-agent-skills",
+    "skill": "awesome-agents-md-generator",
+    "path": "plugins/khasky/awesome-agent-skills/skills/awesome-agents-md-generator/SKILL.md"
+  },
+  {
+    "plugin": "awesome-agent-skills",
+    "skill": "awesome-git-author-rewrite",
+    "path": "plugins/khasky/awesome-agent-skills/skills/awesome-git-author-rewrite/SKILL.md"
+  },
+  {
+    "plugin": "awesome-agent-skills",
+    "skill": "awesome-copywriting",
+    "path": "plugins/khasky/awesome-agent-skills/skills/awesome-copywriting/SKILL.md"
+  },
+  {
+    "plugin": "awesome-agent-skills",
+    "skill": "awesome-performance-audit",
+    "path": "plugins/khasky/awesome-agent-skills/skills/awesome-performance-audit/SKILL.md"
+  },
+  {
+    "plugin": "awesome-agent-skills",
+    "skill": "awesome-content-campaign",
+    "path": "plugins/khasky/awesome-agent-skills/skills/awesome-content-campaign/SKILL.md"
+  },
+  {
+    "plugin": "awesome-agent-skills",
+    "skill": "awesome-logging-standards",
+    "path": "plugins/khasky/awesome-agent-skills/skills/awesome-logging-standards/SKILL.md"
+  },
+  {
+    "plugin": "awesome-agent-skills",
+    "skill": "awesome-code-standards",
+    "path": "plugins/khasky/awesome-agent-skills/skills/awesome-code-standards/SKILL.md"
+  },
+  {
+    "plugin": "awesome-agent-skills",
+    "skill": "awesome-bug-fix",
+    "path": "plugins/khasky/awesome-agent-skills/skills/awesome-bug-fix/SKILL.md"
+  },
+  {
+    "plugin": "awesome-agent-skills",
+    "skill": "awesome-skills-purge",
+    "path": "plugins/khasky/awesome-agent-skills/skills/awesome-skills-purge/SKILL.md"
+  },
+  {
+    "plugin": "awesome-agent-skills",
+    "skill": "awesome-git-history-rebuild",
+    "path": "plugins/khasky/awesome-agent-skills/skills/awesome-git-history-rebuild/SKILL.md"
+  },
+  {
+    "plugin": "awesome-agent-skills",
+    "skill": "awesome-api-design",
+    "path": "plugins/khasky/awesome-agent-skills/skills/awesome-api-design/SKILL.md"
+  },
+  {
+    "plugin": "awesome-agent-skills",
+    "skill": "awesome-error-standards",
+    "path": "plugins/khasky/awesome-agent-skills/skills/awesome-error-standards/SKILL.md"
+  },
+  {
+    "plugin": "awesome-agent-skills",
+    "skill": "awesome-design-doc",
+    "path": "plugins/khasky/awesome-agent-skills/skills/awesome-design-doc/SKILL.md"
+  },
+  {
+    "plugin": "awesome-agent-skills",
+    "skill": "awesome-code-docs",
+    "path": "plugins/khasky/awesome-agent-skills/skills/awesome-code-docs/SKILL.md"
+  },
+  {
+    "plugin": "awesome-agent-skills",
+    "skill": "awesome-git-commit-plan",
+    "path": "plugins/khasky/awesome-agent-skills/skills/awesome-git-commit-plan/SKILL.md"
+  },
+  {
+    "plugin": "awesome-agent-skills",
+    "skill": "awesome-code-explainer",
+    "path": "plugins/khasky/awesome-agent-skills/skills/awesome-code-explainer/SKILL.md"
+  },
+  {
+    "plugin": "awesome-agent-skills",
+    "skill": "awesome-slop-audit",
+    "path": "plugins/khasky/awesome-agent-skills/skills/awesome-slop-audit/SKILL.md"
+  },
+  {
+    "plugin": "awesome-agent-skills",
+    "skill": "awesome-root-cause",
+    "path": "plugins/khasky/awesome-agent-skills/skills/awesome-root-cause/SKILL.md"
+  },
+  {
+    "plugin": "awesome-agent-skills",
+    "skill": "awesome-code-review",
+    "path": "plugins/khasky/awesome-agent-skills/skills/awesome-code-review/SKILL.md"
+  },
+  {
+    "plugin": "awesome-agent-skills",
+    "skill": "awesome-code-review-feedback",
+    "path": "plugins/khasky/awesome-agent-skills/skills/awesome-code-review-feedback/SKILL.md"
+  },
+  {
+    "plugin": "awesome-agent-skills",
+    "skill": "awesome-grammar-check",
+    "path": "plugins/khasky/awesome-agent-skills/skills/awesome-grammar-check/SKILL.md"
+  },
+  {
+    "plugin": "awesome-agent-skills",
+    "skill": "awesome-content-repurpose",
+    "path": "plugins/khasky/awesome-agent-skills/skills/awesome-content-repurpose/SKILL.md"
+  },
+  {
+    "plugin": "awesome-agent-skills",
+    "skill": "awesome-humanize-en",
+    "path": "plugins/khasky/awesome-agent-skills/skills/awesome-humanize-en/SKILL.md"
+  },
+  {
+    "plugin": "awesome-agent-skills",
+    "skill": "awesome-architecture-audit",
+    "path": "plugins/khasky/awesome-agent-skills/skills/awesome-architecture-audit/SKILL.md"
+  },
+  {
+    "plugin": "awesome-agent-skills",
+    "skill": "awesome-translate-ru-en",
+    "path": "plugins/khasky/awesome-agent-skills/skills/awesome-translate-ru-en/SKILL.md"
+  },
+  {
+    "plugin": "awesome-agent-skills",
+    "skill": "awesome-security-audit",
+    "path": "plugins/khasky/awesome-agent-skills/skills/awesome-security-audit/SKILL.md"
+  },
+  {
+    "plugin": "awesome-agent-skills",
+    "skill": "awesome-content-publisher",
+    "path": "plugins/khasky/awesome-agent-skills/skills/awesome-content-publisher/SKILL.md"
+  },
+  {
+    "plugin": "awesome-agent-skills",
+    "skill": "awesome-code-review-jury",
+    "path": "plugins/khasky/awesome-agent-skills/skills/awesome-code-review-jury/SKILL.md"
+  },
+  {
+    "plugin": "awesome-agent-skills",
+    "skill": "awesome-content-voice",
+    "path": "plugins/khasky/awesome-agent-skills/skills/awesome-content-voice/SKILL.md"
+  },
+  {
+    "plugin": "awesome-agent-skills",
+    "skill": "awesome-git-history-reset",
+    "path": "plugins/khasky/awesome-agent-skills/skills/awesome-git-history-reset/SKILL.md"
+  },
+  {
+    "plugin": "awesome-agent-skills",
+    "skill": "awesome-style-mimic",
+    "path": "plugins/khasky/awesome-agent-skills/skills/awesome-style-mimic/SKILL.md"
+  },
+  {
+    "plugin": "awesome-agent-skills",
+    "skill": "awesome-plan-simplify",
+    "path": "plugins/khasky/awesome-agent-skills/skills/awesome-plan-simplify/SKILL.md"
+  },
+  {
+    "plugin": "awesome-agent-skills",
+    "skill": "awesome-document-style",
+    "path": "plugins/khasky/awesome-agent-skills/skills/awesome-document-style/SKILL.md"
+  },
+  {
+    "plugin": "awesome-agent-skills",
+    "skill": "awesome-performance-optimize",
+    "path": "plugins/khasky/awesome-agent-skills/skills/awesome-performance-optimize/SKILL.md"
+  },
+  {
+    "plugin": "awesome-agent-skills",
+    "skill": "awesome-leak-audit",
+    "path": "plugins/khasky/awesome-agent-skills/skills/awesome-leak-audit/SKILL.md"
+  },
+  {
+    "plugin": "awesome-agent-skills",
+    "skill": "awesome-database-audit",
+    "path": "plugins/khasky/awesome-agent-skills/skills/awesome-database-audit/SKILL.md"
+  },
+  {
+    "plugin": "awesome-agent-skills",
+    "skill": "awesome-code-cleanup",
+    "path": "plugins/khasky/awesome-agent-skills/skills/awesome-code-cleanup/SKILL.md"
+  },
+  {
+    "plugin": "awesome-agent-skills",
+    "skill": "awesome-pentest",
+    "path": "plugins/khasky/awesome-agent-skills/skills/awesome-pentest/SKILL.md"
+  },
+  {
+    "plugin": "awesome-agent-skills",
+    "skill": "awesome-git-history-salvage",
+    "path": "plugins/khasky/awesome-agent-skills/skills/awesome-git-history-salvage/SKILL.md"
+  },
+  {
     "plugin": "babok_analyst",
     "skill": "babok-analyst",
     "path": "plugins/GSkuza/BABOK_ANALYST/skills/babok-analyst/SKILL.md"
@@ -798,6 +1078,11 @@
     "plugin": "bgs-modding-superpowers",
     "skill": "maintaining-modding-environments",
     "path": "plugins/BB-84C/bgs-modding-superpowers/skills/maintaining-modding-environments/SKILL.md"
+  },
+  {
+    "plugin": "bgs-modding-superpowers",
+    "skill": "using-bgs-scene",
+    "path": "plugins/BB-84C/bgs-modding-superpowers/skills/using-bgs-scene/SKILL.md"
   },
   {
     "plugin": "bgs-modding-superpowers",
@@ -1890,6 +2175,11 @@
     "path": "plugins/ADanMan/clueless/skills/clueless-help/SKILL.md"
   },
   {
+    "plugin": "cocomem",
+    "skill": "cocomem",
+    "path": "plugins/cocoindex-io/cocomem/skills/cocomem/SKILL.md"
+  },
+  {
     "plugin": "codebase-recon",
     "skill": "codebase-recon",
     "path": "plugins/yujiachen-y/codebase-recon-skill/skills/codebase-recon/SKILL.md"
@@ -2515,6 +2805,16 @@
     "path": "plugins/prekuter/dryforge/skills/go/SKILL.md"
   },
   {
+    "plugin": "dsh-sw-cad",
+    "skill": "autocad-mcp-pro",
+    "path": "plugins/27painter/dsh-sw-cad/skills/autocad-mcp-pro/SKILL.md"
+  },
+  {
+    "plugin": "dsh-sw-cad",
+    "skill": "solidworks-automation",
+    "path": "plugins/27painter/dsh-sw-cad/skills/solidworks-automation/SKILL.md"
+  },
+  {
     "plugin": "e2e",
     "skill": "create-verification-skill",
     "path": "plugins/tester-army/e2e/skills/create-verification-skill/SKILL.md"
@@ -2533,6 +2833,11 @@
     "plugin": "e2e",
     "skill": "e2e",
     "path": "plugins/tester-army/e2e/skills/e2e/SKILL.md"
+  },
+  {
+    "plugin": "echo",
+    "skill": "echo",
+    "path": "plugins/romene-dev/echo/skills/echo/SKILL.md"
   },
   {
     "plugin": "emulo",
@@ -3145,6 +3450,951 @@
     "path": "plugins/TardisBooo/figureatlas/skills/visual-storyboard-designer/SKILL.md"
   },
   {
+    "plugin": "forge-anything",
+    "skill": "task-planning",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/task-planning/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "talent-acquisition",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/talent-acquisition/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "gdpr-compliance",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/gdpr-compliance/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "recruiting-ops",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/recruiting-ops/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "cs-lifecycle",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/cs-lifecycle/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "design-engineering",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/design-engineering/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "podcast-ops",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/podcast-ops/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "executing-red-team-engagement-planning",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/executing-red-team-engagement-planning/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "performance-optimization",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/performance-optimization/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "doc-maintenance",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/doc-maintenance/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "design-tools",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/design-tools/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "language-learning",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/language-learning/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "verification-before-completion",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/verification-before-completion/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "web-data-ops",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/web-data-ops/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "legal-ops",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/legal-ops/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "release",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/release/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "messaging-infra",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/messaging-infra/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "pr-report",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/pr-report/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "startup-books",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/startup-books/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "churn-prevention",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/churn-prevention/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "theme-factory",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/theme-factory/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "defuddle",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/defuddle/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "executing-plans",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/executing-plans/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "drift-audit",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/drift-audit/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "brainstorming",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/brainstorming/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "test-driven-development",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/test-driven-development/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "cloud-security",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/cloud-security/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "recovering-deleted-files-with-photorec",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/recovering-deleted-files-with-photorec/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "recovery-planner",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/recovery-planner/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "anti-slop-constraint",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/anti-slop-constraint/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "token-research",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/token-research/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "community-ops",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/community-ops/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "writing-skills",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/writing-skills/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "eradicating-malware-from-infected-systems",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/eradicating-malware-from-infected-systems/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "relationship-maintenance",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/relationship-maintenance/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "diagram-design",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/diagram-design/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "finance-based-pricing-advisor",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/finance-based-pricing-advisor/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "marketing-core",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/marketing-core/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "sql-queries",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/sql-queries/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "adversarial-thinking",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/adversarial-thinking/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "seo-audit",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/seo-audit/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "broker-execution",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/broker-execution/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "biohacking",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/biohacking/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "iso-42001-ai-governance",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/iso-42001-ai-governance/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "video-analysis",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/video-analysis/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "obsidian-bases",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/obsidian-bases/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "prompt-eval",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/prompt-eval/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "negotiation",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/negotiation/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "mcp-builder",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/mcp-builder/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "reel-edit",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/reel-edit/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "campaign-analytics",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/campaign-analytics/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "voice-anchor",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/voice-anchor/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "longevity-workspace",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/longevity-workspace/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "company-creator",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/company-creator/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "memory-engineering",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/memory-engineering/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "exchange-data",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/exchange-data/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "generating-threat-intelligence-reports",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/generating-threat-intelligence-reports/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "motion-video",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/motion-video/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "open-source-license",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/open-source-license/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "legal-tos-privacy",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/legal-tos-privacy/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "anti-slop-audit",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/anti-slop-audit/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "profiling-threat-actor-groups",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/profiling-threat-actor-groups/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "habit-tracker",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/habit-tracker/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "saas-finops-optimization",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/saas-finops-optimization/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "medical-ops",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/medical-ops/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "obsidian-cli",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/obsidian-cli/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "delivery-scrum",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/delivery-scrum/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "iac-core",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/iac-core/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "data-room",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/data-room/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "parenting",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/parenting/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "recovering-from-ransomware-attack",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/recovering-from-ransomware-attack/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "accounting-core",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/accounting-core/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "public-speaking",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/public-speaking/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "fitness-nutrition",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/fitness-nutrition/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "service-recovery",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/service-recovery/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "systematic-debugging",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/systematic-debugging/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "contract-review",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/contract-review/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "invoice-lifecycle",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/invoice-lifecycle/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "workspace-notion",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/workspace-notion/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "playwright-pro",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/playwright-pro/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "accelerator-application",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/accelerator-application/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "cms",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/cms/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "personal-finance",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/personal-finance/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "appsec-audit",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/appsec-audit/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "private-image",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/private-image/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "ubiquitous-language",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/ubiquitous-language/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "payments-core",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/payments-core/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "using-forge-anything",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/using-forge-anything/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "code-video",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/code-video/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "founder-context",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/founder-context/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "skill-factory",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/skill-factory/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "gdpr-ccpa-privacy-auditor",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/gdpr-ccpa-privacy-auditor/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "quant-trading",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/quant-trading/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "deprecation-and-migration",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/deprecation-and-migration/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "secure-sandbox",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/secure-sandbox/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "socratic-tutor",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/socratic-tutor/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "writing-plans",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/writing-plans/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "adversarial-review",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/adversarial-review/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "constraint-driven-development",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/constraint-driven-development/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "release-changelog",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/release-changelog/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "business-intelligence",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/business-intelligence/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "scientific-research",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/scientific-research/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "faith-practice",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/faith-practice/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "video-generation",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/video-generation/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "education-suite",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/education-suite/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "defi-audit",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/defi-audit/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "coding-discipline",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/coding-discipline/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "technical-analysis",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/technical-analysis/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "complaint-resolution",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/complaint-resolution/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "cash-reporting",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/cash-reporting/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "b2b-sales",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/b2b-sales/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "image-generation",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/image-generation/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "api-and-interface-design",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/api-and-interface-design/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "testing-for-xss-vulnerabilities-with-burpsuite",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/testing-for-xss-vulnerabilities-with-burpsuite/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "reflective-listening",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/reflective-listening/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "couples-analysis",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/couples-analysis/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "data-analysis",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/data-analysis/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "vc-fundraising",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/vc-fundraising/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "executing-phishing-simulation-campaign",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/executing-phishing-simulation-campaign/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "ops-monitoring",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/ops-monitoring/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "hr-generalist",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/hr-generalist/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "evidence-strategy",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/evidence-strategy/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "cooking",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/cooking/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "security-audit",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/security-audit/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "forge-specialist",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/forge-specialist/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "grc-core",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/grc-core/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "agent-desktop",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/agent-desktop/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "obsidian-markdown",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/obsidian-markdown/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "product-demo",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/product-demo/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "rag-design",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/rag-design/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "journal-framework",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/journal-framework/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "gamedev",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/gamedev/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "cs-ops",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/cs-ops/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "agent-browser",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/agent-browser/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "executing-red-team-exercise",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/executing-red-team-exercise/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "second-brain",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/second-brain/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "monitoring-darkweb-sources",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/monitoring-darkweb-sources/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "team-orchestration",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/team-orchestration/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "experimentation",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/experimentation/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "career-kit",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/career-kit/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "executing-active-directory-attack-simulation",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/executing-active-directory-attack-simulation/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "frontend-deploy",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/frontend-deploy/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "fundraising-email",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/fundraising-email/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "travel-planner",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/travel-planner/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "wellness-suite",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/wellness-suite/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "tracking-threat-actor-infrastructure",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/tracking-threat-actor-infrastructure/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "meeting-notes",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/meeting-notes/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "devops-generator",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/devops-generator/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "paid-media",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/paid-media/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "subagent-driven-development",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/subagent-driven-development/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "bug-hunt",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/bug-hunt/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "workflow-automation",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/workflow-automation/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "internal-comms",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/internal-comms/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "pitch-deck",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/pitch-deck/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "market-research",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/market-research/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "analytics-tracking",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/analytics-tracking/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "qa-core",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/qa-core/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "grounded-research",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/grounded-research/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "founder-thought-leadership",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/founder-thought-leadership/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "data-infra",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/data-infra/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "social-production",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/social-production/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "finishing-a-development-branch",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/finishing-a-development-branch/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "data-transform",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/data-transform/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "investigating-phishing-email-incident",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/investigating-phishing-email-incident/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "style-rewrite",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/style-rewrite/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "document-suite",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/document-suite/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "reverse-engineering-malware-with-ghidra",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/reverse-engineering-malware-with-ghidra/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "investor-research",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/investor-research/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "intercepting-mobile-traffic-with-burpsuite",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/intercepting-mobile-traffic-with-burpsuite/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "dating-coach",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/dating-coach/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "browser-testing-with-devtools",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/browser-testing-with-devtools/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "trading-discipline",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/trading-discipline/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "prd-flow",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/prd-flow/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "mapping-mitre-attack-techniques",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/mapping-mitre-attack-techniques/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "pr-comms",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/pr-comms/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "json-canvas",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/json-canvas/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "bug-bounty-ops",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/bug-bounty-ops/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "programmatic-seo",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/programmatic-seo/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "create-agent-adapter",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/create-agent-adapter/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "ai-research",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/ai-research/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "board-update",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/board-update/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "browserstack",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/playwright-pro/skills/browserstack/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "init",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/playwright-pro/skills/init/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "testrail",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/playwright-pro/skills/testrail/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "fix",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/playwright-pro/skills/fix/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "generate",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/playwright-pro/skills/generate/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "migrate",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/playwright-pro/skills/migrate/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "review",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/playwright-pro/skills/review/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "report",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/playwright-pro/skills/report/SKILL.md"
+  },
+  {
     "plugin": "frappe-agent",
     "skill": "frappe-builder",
     "path": "plugins/Dkm0315/frappe-agent/skills/frappe-builder/SKILL.md"
@@ -3233,6 +4483,171 @@
     "plugin": "frappe-agent",
     "skill": "frappe-backend",
     "path": "plugins/Dkm0315/frappe-agent/skills/frappe-backend/SKILL.md"
+  },
+  {
+    "plugin": "awesome-game-skill",
+    "skill": "anti-sl-seed",
+    "path": "plugins/gdfsdjj145/awesome-game-skill/skills/anti-sl-seed/SKILL.md"
+  },
+  {
+    "plugin": "awesome-game-skill",
+    "skill": "clutch-hp-illusion",
+    "path": "plugins/gdfsdjj145/awesome-game-skill/skills/clutch-hp-illusion/SKILL.md"
+  },
+  {
+    "plugin": "awesome-game-skill",
+    "skill": "frustum-culling",
+    "path": "plugins/gdfsdjj145/awesome-game-skill/skills/frustum-culling/SKILL.md"
+  },
+  {
+    "plugin": "awesome-game-skill",
+    "skill": "attack-token-queue",
+    "path": "plugins/gdfsdjj145/awesome-game-skill/skills/attack-token-queue/SKILL.md"
+  },
+  {
+    "plugin": "awesome-game-skill",
+    "skill": "opening-blessing-buckets",
+    "path": "plugins/gdfsdjj145/awesome-game-skill/skills/opening-blessing-buckets/SKILL.md"
+  },
+  {
+    "plugin": "awesome-game-skill",
+    "skill": "puzzle-curve-solver",
+    "path": "plugins/gdfsdjj145/awesome-game-skill/skills/puzzle-curve-solver/SKILL.md"
+  },
+  {
+    "plugin": "awesome-game-skill",
+    "skill": "controlled-rng",
+    "path": "plugins/gdfsdjj145/awesome-game-skill/skills/controlled-rng/SKILL.md"
+  },
+  {
+    "plugin": "awesome-game-skill",
+    "skill": "map-route-lab",
+    "path": "plugins/gdfsdjj145/awesome-game-skill/skills/map-route-lab/SKILL.md"
+  },
+  {
+    "plugin": "awesome-game-skill",
+    "skill": "game-ui-kit",
+    "path": "plugins/gdfsdjj145/awesome-game-skill/skills/game-ui-kit/SKILL.md"
+  },
+  {
+    "plugin": "awesome-game-skill",
+    "skill": "holo-cards",
+    "path": "plugins/gdfsdjj145/awesome-game-skill/skills/holo-cards/SKILL.md"
+  },
+  {
+    "plugin": "awesome-game-skill",
+    "skill": "video-to-sprite-animation",
+    "path": "plugins/gdfsdjj145/awesome-game-skill/skills/video-to-sprite-animation/SKILL.md"
+  },
+  {
+    "plugin": "awesome-game-skill",
+    "skill": "leash-aggro-reset",
+    "path": "plugins/gdfsdjj145/awesome-game-skill/skills/leash-aggro-reset/SKILL.md"
+  },
+  {
+    "plugin": "awesome-game-skill",
+    "skill": "balance-lab",
+    "path": "plugins/gdfsdjj145/awesome-game-skill/skills/balance-lab/SKILL.md"
+  },
+  {
+    "plugin": "awesome-game-skill",
+    "skill": "hit-feel",
+    "path": "plugins/gdfsdjj145/awesome-game-skill/skills/hit-feel/SKILL.md"
+  },
+  {
+    "plugin": "awesome-game-skill",
+    "skill": "screen-transition-kit",
+    "path": "plugins/gdfsdjj145/awesome-game-skill/skills/screen-transition-kit/SKILL.md"
+  },
+  {
+    "plugin": "awesome-game-skill",
+    "skill": "coyote-time-jump-buffer",
+    "path": "plugins/gdfsdjj145/awesome-game-skill/skills/coyote-time-jump-buffer/SKILL.md"
+  },
+  {
+    "plugin": "awesome-game-skill",
+    "skill": "dodge-roll-iframes",
+    "path": "plugins/gdfsdjj145/awesome-game-skill/skills/dodge-roll-iframes/SKILL.md"
+  },
+  {
+    "plugin": "awesome-game-skill",
+    "skill": "deterministic-crit",
+    "path": "plugins/gdfsdjj145/awesome-game-skill/skills/deterministic-crit/SKILL.md"
+  },
+  {
+    "plugin": "awesome-game-skill",
+    "skill": "roguelike-deck-trap-audit",
+    "path": "plugins/gdfsdjj145/awesome-game-skill/skills/roguelike-deck-trap-audit/SKILL.md"
+  },
+  {
+    "plugin": "awesome-game-skill",
+    "skill": "card-hand-lab",
+    "path": "plugins/gdfsdjj145/awesome-game-skill/skills/card-hand-lab/SKILL.md"
+  },
+  {
+    "plugin": "awesome-game-skill",
+    "skill": "stealth-grass-vision",
+    "path": "plugins/gdfsdjj145/awesome-game-skill/skills/stealth-grass-vision/SKILL.md"
+  },
+  {
+    "plugin": "awesome-game-skill",
+    "skill": "enemy-ai-lab",
+    "path": "plugins/gdfsdjj145/awesome-game-skill/skills/enemy-ai-lab/SKILL.md"
+  },
+  {
+    "plugin": "awesome-game-skill",
+    "skill": "defense-graded-rage",
+    "path": "plugins/gdfsdjj145/awesome-game-skill/skills/defense-graded-rage/SKILL.md"
+  },
+  {
+    "plugin": "awesome-game-skill",
+    "skill": "meta-unlock-engine",
+    "path": "plugins/gdfsdjj145/awesome-game-skill/skills/meta-unlock-engine/SKILL.md"
+  },
+  {
+    "plugin": "awesome-game-skill",
+    "skill": "hit-juice",
+    "path": "plugins/gdfsdjj145/awesome-game-skill/skills/hit-juice/SKILL.md"
+  },
+  {
+    "plugin": "awesome-game-skill",
+    "skill": "cross-act-events",
+    "path": "plugins/gdfsdjj145/awesome-game-skill/skills/cross-act-events/SKILL.md"
+  },
+  {
+    "plugin": "awesome-game-skill",
+    "skill": "escalating-sink",
+    "path": "plugins/gdfsdjj145/awesome-game-skill/skills/escalating-sink/SKILL.md"
+  },
+  {
+    "plugin": "awesome-game-skill",
+    "skill": "boss-phase-transition",
+    "path": "plugins/gdfsdjj145/awesome-game-skill/skills/boss-phase-transition/SKILL.md"
+  },
+  {
+    "plugin": "awesome-game-skill",
+    "skill": "card-reveal-feel",
+    "path": "plugins/gdfsdjj145/awesome-game-skill/skills/card-reveal-feel/SKILL.md"
+  },
+  {
+    "plugin": "awesome-game-skill",
+    "skill": "nano-banana-3-sprite-sheet",
+    "path": "plugins/gdfsdjj145/awesome-game-skill/skills/nano-banana-3-sprite-sheet/SKILL.md"
+  },
+  {
+    "plugin": "awesome-game-skill",
+    "skill": "relic-design",
+    "path": "plugins/gdfsdjj145/awesome-game-skill/skills/relic-design/SKILL.md"
+  },
+  {
+    "plugin": "awesome-game-skill",
+    "skill": "campfire-greed",
+    "path": "plugins/gdfsdjj145/awesome-game-skill/skills/campfire-greed/SKILL.md"
+  },
+  {
+    "plugin": "awesome-game-skill",
+    "skill": "non-railroaded-tutorial",
+    "path": "plugins/gdfsdjj145/awesome-game-skill/skills/non-railroaded-tutorial/SKILL.md"
   },
   {
     "plugin": "generative-media-skills",
@@ -3518,6 +4933,26 @@
     "plugin": "generative-media-skills",
     "skill": "one-shot-video",
     "path": "plugins/SamurAIGPT/Generative-Media-Skills/library/motion/one-shot-video/SKILL.md"
+  },
+  {
+    "plugin": "genesis-edd",
+    "skill": "agent-spec",
+    "path": "plugins/GenesisAgentInfra/genesis-edd/skills/agent-spec/SKILL.md"
+  },
+  {
+    "plugin": "genesis-edd",
+    "skill": "loop-and-implement",
+    "path": "plugins/GenesisAgentInfra/genesis-edd/skills/loop-and-implement/SKILL.md"
+  },
+  {
+    "plugin": "genesis-edd",
+    "skill": "run-eval",
+    "path": "plugins/GenesisAgentInfra/genesis-edd/skills/run-eval/SKILL.md"
+  },
+  {
+    "plugin": "genesis-edd",
+    "skill": "write-eval",
+    "path": "plugins/GenesisAgentInfra/genesis-edd/skills/write-eval/SKILL.md"
   },
   {
     "plugin": "gitranks-contribute",
@@ -4705,6 +6140,11 @@
     "path": "plugins/memtomem/memtomem/skills/memtomem-recall/SKILL.md"
   },
   {
+    "plugin": "microkit",
+    "skill": "microinteraction-polish",
+    "path": "plugins/henriquegpb/microkit/skills/microinteraction-polish/SKILL.md"
+  },
+  {
     "plugin": "minicut",
     "skill": "minicut-film-studio",
     "path": "plugins/lliu56/minicut-skills/skills/minicut-film-studio/SKILL.md"
@@ -5358,6 +6798,256 @@
     "plugin": "oh-my-openspec",
     "skill": "openspec-apply-change",
     "path": "plugins/alexeyco/oh-my-openspec/skills/openspec-apply-change/SKILL.md"
+  },
+  {
+    "plugin": "omniforge-skills",
+    "skill": "saas-launch-audit",
+    "path": "plugins/zColdWater/omniforge-skills/skills/saas-launch-audit/SKILL.md"
+  },
+  {
+    "plugin": "omniforge-skills",
+    "skill": "resend-postmark-email-audit",
+    "path": "plugins/zColdWater/omniforge-skills/skills/resend-postmark-email-audit/SKILL.md"
+  },
+  {
+    "plugin": "omniforge-skills",
+    "skill": "lovable-security-audit",
+    "path": "plugins/zColdWater/omniforge-skills/skills/lovable-security-audit/SKILL.md"
+  },
+  {
+    "plugin": "omniforge-skills",
+    "skill": "vercel-security-headers",
+    "path": "plugins/zColdWater/omniforge-skills/skills/vercel-security-headers/SKILL.md"
+  },
+  {
+    "plugin": "omniforge-skills",
+    "skill": "bimi-mta-sts-email-security",
+    "path": "plugins/zColdWater/omniforge-skills/skills/bimi-mta-sts-email-security/SKILL.md"
+  },
+  {
+    "plugin": "omniforge-skills",
+    "skill": "uspto-trademark-domain-check",
+    "path": "plugins/zColdWater/omniforge-skills/skills/uspto-trademark-domain-check/SKILL.md"
+  },
+  {
+    "plugin": "omniforge-skills",
+    "skill": "chatgpt-perplexity-seo-audit",
+    "path": "plugins/zColdWater/omniforge-skills/skills/chatgpt-perplexity-seo-audit/SKILL.md"
+  },
+  {
+    "plugin": "omniforge-skills",
+    "skill": "mx-ns-dns-redundancy-audit",
+    "path": "plugins/zColdWater/omniforge-skills/skills/mx-ns-dns-redundancy-audit/SKILL.md"
+  },
+  {
+    "plugin": "omniforge-skills",
+    "skill": "auth0-oauth-security-audit",
+    "path": "plugins/zColdWater/omniforge-skills/skills/auth0-oauth-security-audit/SKILL.md"
+  },
+  {
+    "plugin": "omniforge-skills",
+    "skill": "robots-txt-ai-crawler-audit",
+    "path": "plugins/zColdWater/omniforge-skills/skills/robots-txt-ai-crawler-audit/SKILL.md"
+  },
+  {
+    "plugin": "omniforge-skills",
+    "skill": "v0-security-audit",
+    "path": "plugins/zColdWater/omniforge-skills/skills/v0-security-audit/SKILL.md"
+  },
+  {
+    "plugin": "omniforge-skills",
+    "skill": "zoho-mail-spf-dkim-audit",
+    "path": "plugins/zColdWater/omniforge-skills/skills/zoho-mail-spf-dkim-audit/SKILL.md"
+  },
+  {
+    "plugin": "omniforge-skills",
+    "skill": "firebase-security-rules-audit",
+    "path": "plugins/zColdWater/omniforge-skills/skills/firebase-security-rules-audit/SKILL.md"
+  },
+  {
+    "plugin": "omniforge-skills",
+    "skill": "tls-ssl-cname-takeover-audit",
+    "path": "plugins/zColdWater/omniforge-skills/skills/tls-ssl-cname-takeover-audit/SKILL.md"
+  },
+  {
+    "plugin": "omniforge-skills",
+    "skill": "supabase-rls-audit",
+    "path": "plugins/zColdWater/omniforge-skills/skills/supabase-rls-audit/SKILL.md"
+  },
+  {
+    "plugin": "omniforge-skills",
+    "skill": "client-secret-leak-scanner",
+    "path": "plugins/zColdWater/omniforge-skills/skills/client-secret-leak-scanner/SKILL.md"
+  },
+  {
+    "plugin": "omniforge-skills",
+    "skill": "spf-dmarc-deliverability-audit",
+    "path": "plugins/zColdWater/omniforge-skills/skills/spf-dmarc-deliverability-audit/SKILL.md"
+  },
+  {
+    "plugin": "omniforge-skills",
+    "skill": "dmarc-rfc7489-policy-linter",
+    "path": "plugins/zColdWater/omniforge-skills/skills/dmarc-rfc7489-policy-linter/SKILL.md"
+  },
+  {
+    "plugin": "omniforge-skills",
+    "skill": "spf-dkim-dmarc-fix",
+    "path": "plugins/zColdWater/omniforge-skills/skills/spf-dkim-dmarc-fix/SKILL.md"
+  },
+  {
+    "plugin": "omniforge-skills",
+    "skill": "graphql-introspection-audit",
+    "path": "plugins/zColdWater/omniforge-skills/skills/graphql-introspection-audit/SKILL.md"
+  },
+  {
+    "plugin": "omniforge-skills",
+    "skill": "clerk-auth-security-audit",
+    "path": "plugins/zColdWater/omniforge-skills/skills/clerk-auth-security-audit/SKILL.md"
+  },
+  {
+    "plugin": "omniforge-skills",
+    "skill": "llms-txt-generator",
+    "path": "plugins/zColdWater/omniforge-skills/skills/llms-txt-generator/SKILL.md"
+  },
+  {
+    "plugin": "omniforge-skills",
+    "skill": "stripe-webhook-security-audit",
+    "path": "plugins/zColdWater/omniforge-skills/skills/stripe-webhook-security-audit/SKILL.md"
+  },
+  {
+    "plugin": "omniforge-skills",
+    "skill": "cloudflare-waf-security-audit",
+    "path": "plugins/zColdWater/omniforge-skills/skills/cloudflare-waf-security-audit/SKILL.md"
+  },
+  {
+    "plugin": "omniforge-skills",
+    "skill": "domain-availability-search",
+    "path": "plugins/zColdWater/omniforge-skills/skills/domain-availability-search/SKILL.md"
+  },
+  {
+    "plugin": "omniforge-skills",
+    "skill": "netlify-security-headers-audit",
+    "path": "plugins/zColdWater/omniforge-skills/skills/netlify-security-headers-audit/SKILL.md"
+  },
+  {
+    "plugin": "omniforge-skills",
+    "skill": "vibeshield-security-audit",
+    "path": "plugins/zColdWater/omniforge-skills/skills/vibeshield-security-audit/SKILL.md"
+  },
+  {
+    "plugin": "omniforge-skills",
+    "skill": "aws-ses-sendgrid-dns-audit",
+    "path": "plugins/zColdWater/omniforge-skills/skills/aws-ses-sendgrid-dns-audit/SKILL.md"
+  },
+  {
+    "plugin": "omniforge-skills",
+    "skill": "cold-email-deliverability-audit",
+    "path": "plugins/zColdWater/omniforge-skills/skills/cold-email-deliverability-audit/SKILL.md"
+  },
+  {
+    "plugin": "omniforge-skills",
+    "skill": "mailchimp-klaviyo-dmarc-audit",
+    "path": "plugins/zColdWater/omniforge-skills/skills/mailchimp-klaviyo-dmarc-audit/SKILL.md"
+  },
+  {
+    "plugin": "omniforge-skills",
+    "skill": "replit-security-audit",
+    "path": "plugins/zColdWater/omniforge-skills/skills/replit-security-audit/SKILL.md"
+  },
+  {
+    "plugin": "omniforge-skills",
+    "skill": "cloudflare-pages-security-audit",
+    "path": "plugins/zColdWater/omniforge-skills/skills/cloudflare-pages-security-audit/SKILL.md"
+  },
+  {
+    "plugin": "omniforge-skills",
+    "skill": "spf-flattener-10-lookup-fix",
+    "path": "plugins/zColdWater/omniforge-skills/skills/spf-flattener-10-lookup-fix/SKILL.md"
+  },
+  {
+    "plugin": "omniforge-skills",
+    "skill": "brand-domain-trademark-audit",
+    "path": "plugins/zColdWater/omniforge-skills/skills/brand-domain-trademark-audit/SKILL.md"
+  },
+  {
+    "plugin": "omniforge-skills",
+    "skill": "canonical-sitemap-geo-audit",
+    "path": "plugins/zColdWater/omniforge-skills/skills/canonical-sitemap-geo-audit/SKILL.md"
+  },
+  {
+    "plugin": "omniforge-skills",
+    "skill": "llms-txt-citation-readiness",
+    "path": "plugins/zColdWater/omniforge-skills/skills/llms-txt-citation-readiness/SKILL.md"
+  },
+  {
+    "plugin": "omniforge-skills",
+    "skill": "microsoft-365-spf-dmarc-audit",
+    "path": "plugins/zColdWater/omniforge-skills/skills/microsoft-365-spf-dmarc-audit/SKILL.md"
+  },
+  {
+    "plugin": "omniforge-skills",
+    "skill": "schema-org-jsonld-validator",
+    "path": "plugins/zColdWater/omniforge-skills/skills/schema-org-jsonld-validator/SKILL.md"
+  },
+  {
+    "plugin": "omniforge-skills",
+    "skill": "nextjs-security-scanner",
+    "path": "plugins/zColdWater/omniforge-skills/skills/nextjs-security-scanner/SKILL.md"
+  },
+  {
+    "plugin": "omniforge-skills",
+    "skill": "google-workspace-spf-dmarc-setup",
+    "path": "plugins/zColdWater/omniforge-skills/skills/google-workspace-spf-dmarc-setup/SKILL.md"
+  },
+  {
+    "plugin": "omniforge-skills",
+    "skill": "startup-brand-name-generator",
+    "path": "plugins/zColdWater/omniforge-skills/skills/startup-brand-name-generator/SKILL.md"
+  },
+  {
+    "plugin": "omniforge-skills",
+    "skill": "csp-hsts-security-headers",
+    "path": "plugins/zColdWater/omniforge-skills/skills/csp-hsts-security-headers/SKILL.md"
+  },
+  {
+    "plugin": "omniforge-skills",
+    "skill": "api-endpoint-sourcemap-audit",
+    "path": "plugins/zColdWater/omniforge-skills/skills/api-endpoint-sourcemap-audit/SKILL.md"
+  },
+  {
+    "plugin": "omniforge-skills",
+    "skill": "fastmail-proton-dns-audit",
+    "path": "plugins/zColdWater/omniforge-skills/skills/fastmail-proton-dns-audit/SKILL.md"
+  },
+  {
+    "plugin": "omniforge-skills",
+    "skill": "vite-env-leak-scanner",
+    "path": "plugins/zColdWater/omniforge-skills/skills/vite-env-leak-scanner/SKILL.md"
+  },
+  {
+    "plugin": "omniforge-skills",
+    "skill": "saas-domain-aftermarket-check",
+    "path": "plugins/zColdWater/omniforge-skills/skills/saas-domain-aftermarket-check/SKILL.md"
+  },
+  {
+    "plugin": "omniforge-skills",
+    "skill": "cursor-security-audit",
+    "path": "plugins/zColdWater/omniforge-skills/skills/cursor-security-audit/SKILL.md"
+  },
+  {
+    "plugin": "omniforge-skills",
+    "skill": "ai-search-geo-schema-audit",
+    "path": "plugins/zColdWater/omniforge-skills/skills/ai-search-geo-schema-audit/SKILL.md"
+  },
+  {
+    "plugin": "omniforge-skills",
+    "skill": "oauth-cookie-cors-security-audit",
+    "path": "plugins/zColdWater/omniforge-skills/skills/oauth-cookie-cors-security-audit/SKILL.md"
+  },
+  {
+    "plugin": "omniforge-skills",
+    "skill": "bolt-new-security-audit",
+    "path": "plugins/zColdWater/omniforge-skills/skills/bolt-new-security-audit/SKILL.md"
   },
   {
     "plugin": "ontoly",
@@ -8185,6 +9875,11 @@
     "path": "plugins/Qabbout/stacked-prs-skill/SKILL.md"
   },
   {
+    "plugin": "standup",
+    "skill": "standup",
+    "path": "plugins/wcgwhq/standup/skills/standup/SKILL.md"
+  },
+  {
     "plugin": "stark",
     "skill": "stark",
     "path": "plugins/f0d010c/stark/SKILL.md"
@@ -9765,6 +11460,11 @@
     "path": "plugins/reshuibuduo/tmcra-plugin-codex/skills/manage-tmcra-memory/SKILL.md"
   },
   {
+    "plugin": "todox",
+    "skill": "todox",
+    "path": "plugins/beydemirfurkan/todox/skills/todox/SKILL.md"
+  },
+  {
     "plugin": "token-optimizer",
     "skill": "token-optimization",
     "path": "plugins/ooples/token-optimizer-mcp/skills/token-optimization/SKILL.md"
@@ -10610,6 +12310,11 @@
     "path": "plugins/epicsagas/Velith/skills/loom/SKILL.md"
   },
   {
+    "plugin": "vibe-gaming",
+    "skill": "vibe-gaming",
+    "path": "plugins/TripoGrowthLab/vibe-gaming-interactive-playbook/skills/vibe-gaming/SKILL.md"
+  },
+  {
     "plugin": "vpai",
     "skill": "vibe-prospecting-hubspot",
     "path": "plugins/explorium-ai/vibeprospecting-plugin/skills/vibe-prospecting-hubspot/SKILL.md"
@@ -11250,6 +12955,11 @@
     "path": "plugins/avivsinai/bitbucket-cli/skills/bkt/SKILL.md"
   },
   {
+    "plugin": "blue-pencil",
+    "skill": "blue-pencil",
+    "path": "plugins/danjdewhurst/blue-pencil/skills/blue-pencil/SKILL.md"
+  },
+  {
     "plugin": "bowmark",
     "skill": "bowmark",
     "path": "plugins/bowmark-ai/plugin/skills/bowmark/SKILL.md"
@@ -11258,6 +12968,11 @@
     "plugin": "brewpage",
     "skill": "brewpage-publish",
     "path": "plugins/kochetkov-ma/brewpage-codex-plugin/skills/brewpage-publish/SKILL.md"
+  },
+  {
+    "plugin": "browsercontrol",
+    "skill": "browsercontrol",
+    "path": "plugins/adityasasidhar/browsercontrol/skills/browsercontrol/SKILL.md"
   },
   {
     "plugin": "bulk-bg-remove",
@@ -15226,6 +16941,11 @@
   },
   {
     "plugin": "fetchproof",
+    "skill": "link-in-bio",
+    "path": "plugins/fetchproof/skill/skills/link-in-bio/SKILL.md"
+  },
+  {
+    "plugin": "fetchproof",
     "skill": "viral-hooks",
     "path": "plugins/fetchproof/skill/skills/viral-hooks/SKILL.md"
   },
@@ -15323,6 +17043,11 @@
     "plugin": "flowstudio-power-automate",
     "skill": "power-apps-canvas-ship",
     "path": "plugins/ninihen1/power-automate-mcp-skills/skills/power-apps-canvas-ship/SKILL.md"
+  },
+  {
+    "plugin": "fontego",
+    "skill": "fontego",
+    "path": "plugins/fontego-ai/fontego-plugin/skills/fontego/SKILL.md"
   },
   {
     "plugin": "foundry",
@@ -15468,6 +17193,11 @@
     "plugin": "growthrouter",
     "skill": "growthrouter",
     "path": "plugins/thoufeekx/growthrouter-codex/skills/growthrouter/SKILL.md"
+  },
+  {
+    "plugin": "use-hemmingway",
+    "skill": "use-hemmingway",
+    "path": "plugins/lukeckprobierts/hemmingway-skills/skills/use-hemmingway/SKILL.md"
   },
   {
     "plugin": "hermes-tweet",
@@ -16646,6 +18376,11 @@
   },
   {
     "plugin": "mimikflow",
+    "skill": "mimikflow",
+    "path": "plugins/mohamedalani/mimikflow-mcp/skills/mimikflow/SKILL.md"
+  },
+  {
+    "plugin": "mimikflow",
     "skill": "multichannel-follow-up",
     "path": "plugins/mohamedalani/mimikflow-mcp/skills/multichannel-follow-up/SKILL.md"
   },
@@ -17388,6 +19123,11 @@
     "plugin": "osmo",
     "skill": "osmo-ai-receptionist",
     "path": "plugins/Mountainheads-Private-limited/osmo-ai-plugins/skills/osmo-ai-receptionist/SKILL.md"
+  },
+  {
+    "plugin": "pageree",
+    "skill": "landing-page-guru-skill",
+    "path": "plugins/Pageree/agent-plugin/skills/landing-page-guru-skill/SKILL.md"
   },
   {
     "plugin": "panews",
@@ -18395,6 +20135,11 @@
     "path": "plugins/JiaqiLi1024/s2f-agent/skills/alphagenome-api/SKILL.md"
   },
   {
+    "plugin": "safetocall",
+    "skill": "check-before-send",
+    "path": "plugins/AvrahamAdvisory/safetocall-plugins/skills/check-before-send/SKILL.md"
+  },
+  {
     "plugin": "scrapely",
     "skill": "scrapely-scrape",
     "path": "plugins/scrapely-app/scrapely-mcp/skills/scrapely-scrape/SKILL.md"
@@ -18413,6 +20158,11 @@
     "plugin": "scrapingbee-cli",
     "skill": "scrapingbee-cli",
     "path": "plugins/ScrapingBee/scrapingbee-cli/skills/scrapingbee-cli/SKILL.md"
+  },
+  {
+    "plugin": "screenhawk",
+    "skill": "screenhawk",
+    "path": "plugins/trollwick/screenhawk/skills/screenhawk/SKILL.md"
   },
   {
     "plugin": "sectionsight",
@@ -18720,6 +20470,21 @@
     "path": "plugins/angelon000/sonnaru-mcp/skills/korean-text-qa/SKILL.md"
   },
   {
+    "plugin": "spaicely",
+    "skill": "site-building",
+    "path": "plugins/spaicely/agent-plugins/skills/site-building/SKILL.md"
+  },
+  {
+    "plugin": "spaicely",
+    "skill": "site-management",
+    "path": "plugins/spaicely/agent-plugins/skills/site-management/SKILL.md"
+  },
+  {
+    "plugin": "spaicely",
+    "skill": "domain-search",
+    "path": "plugins/spaicely/agent-plugins/skills/domain-search/SKILL.md"
+  },
+  {
     "plugin": "spellwarden",
     "skill": "triage-findings",
     "path": "plugins/spellwarden-ai/agent-plugin/skills/triage-findings/SKILL.md"
@@ -18838,6 +20603,11 @@
     "plugin": "stalkchain",
     "skill": "stonkfun-research",
     "path": "plugins/StalkC/stalkchain-plugin/skills/stonkfun-research/SKILL.md"
+  },
+  {
+    "plugin": "staticbox-staging-checks",
+    "skill": "staticbox-staging-checks",
+    "path": "plugins/staticbox-co/staticbox-staging-checks/skills/staticbox-staging-checks/SKILL.md"
   },
   {
     "plugin": "story-skills",
@@ -20338,6 +22108,16 @@
     "plugin": "worktable",
     "skill": "worktable-review-with-annotations",
     "path": "plugins/worktable/worktable-plugin/skills/worktable-review-with-annotations/SKILL.md"
+  },
+  {
+    "plugin": "wunderlust",
+    "skill": "wunderlust",
+    "path": "plugins/wunderlustxyz/wunderlust/skills/wunderlust/SKILL.md"
+  },
+  {
+    "plugin": "wunderlust",
+    "skill": "wunderlust-references",
+    "path": "plugins/wunderlustxyz/wunderlust/skills/wunderlust-references/SKILL.md"
   },
   {
     "plugin": "x-skills",
