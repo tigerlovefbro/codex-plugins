@@ -305,6 +305,41 @@
     "path": "plugins/yfge/agent-harness-skills/skills/validation-harness-design/SKILL.md"
   },
   {
+    "plugin": "agent-primitives",
+    "skill": "recall",
+    "path": "plugins/xgbtxy/ap/skills/recall/SKILL.md"
+  },
+  {
+    "plugin": "agent-primitives",
+    "skill": "sieve",
+    "path": "plugins/xgbtxy/ap/skills/sieve/SKILL.md"
+  },
+  {
+    "plugin": "agent-primitives",
+    "skill": "baton",
+    "path": "plugins/xgbtxy/ap/skills/baton/SKILL.md"
+  },
+  {
+    "plugin": "agent-primitives",
+    "skill": "guard",
+    "path": "plugins/xgbtxy/ap/skills/guard/SKILL.md"
+  },
+  {
+    "plugin": "agent-primitives",
+    "skill": "atlas",
+    "path": "plugins/xgbtxy/ap/skills/atlas/SKILL.md"
+  },
+  {
+    "plugin": "agent-primitives",
+    "skill": "splice",
+    "path": "plugins/xgbtxy/ap/skills/splice/SKILL.md"
+  },
+  {
+    "plugin": "agent-primitives",
+    "skill": "probe",
+    "path": "plugins/xgbtxy/ap/skills/probe/SKILL.md"
+  },
+  {
     "plugin": "agent-retro",
     "skill": "retro",
     "path": "plugins/summationai/agent-retro/skills/retro/SKILL.md"
@@ -2423,6 +2458,16 @@
     "plugin": "debt-ops",
     "skill": "review",
     "path": "plugins/bcanfield/agentic-tech-debt/skills/review/SKILL.md"
+  },
+  {
+    "plugin": "decision-land",
+    "skill": "decision-models",
+    "path": "plugins/huytieu/decision-model-leaderboard/skills/decision-models/SKILL.md"
+  },
+  {
+    "plugin": "decision-land",
+    "skill": "yolo-merge",
+    "path": "plugins/huytieu/decision-model-leaderboard/skills/yolo-merge/SKILL.md"
   },
   {
     "plugin": "deepseek-minimal-anchor",
@@ -4561,6 +4606,11 @@
   },
   {
     "plugin": "awesome-game-skill",
+    "skill": "gpt-6-3-astra-game-feel",
+    "path": "plugins/gdfsdjj145/awesome-game-skill/skills/gpt-6-3-astra-game-feel/SKILL.md"
+  },
+  {
+    "plugin": "awesome-game-skill",
     "skill": "coyote-time-jump-buffer",
     "path": "plugins/gdfsdjj145/awesome-game-skill/skills/coyote-time-jump-buffer/SKILL.md"
   },
@@ -6063,6 +6113,111 @@
     "plugin": "mailagent",
     "skill": "mailagent",
     "path": "plugins/Alex0nder/MailAgent/skills/mailagent/SKILL.md"
+  },
+  {
+    "plugin": "manuscript-skills",
+    "skill": "manuscript-improve",
+    "path": "plugins/dna-seq/manuscript-skills/skills/manuscript-improve/SKILL.md"
+  },
+  {
+    "plugin": "manuscript-skills",
+    "skill": "manuscript-argument-map",
+    "path": "plugins/dna-seq/manuscript-skills/skills/manuscript-argument-map/SKILL.md"
+  },
+  {
+    "plugin": "manuscript-skills",
+    "skill": "manuscript-reviewer-response",
+    "path": "plugins/dna-seq/manuscript-skills/skills/manuscript-reviewer-response/SKILL.md"
+  },
+  {
+    "plugin": "manuscript-skills",
+    "skill": "manuscript-peer-review",
+    "path": "plugins/dna-seq/manuscript-skills/skills/manuscript-peer-review/SKILL.md"
+  },
+  {
+    "plugin": "manuscript-skills",
+    "skill": "manuscript-policy-fit",
+    "path": "plugins/dna-seq/manuscript-skills/skills/manuscript-policy-fit/SKILL.md"
+  },
+  {
+    "plugin": "manuscript-skills",
+    "skill": "manuscript-reporting-check",
+    "path": "plugins/dna-seq/manuscript-skills/skills/manuscript-reporting-check/SKILL.md"
+  },
+  {
+    "plugin": "manuscript-skills",
+    "skill": "manuscript-write",
+    "path": "plugins/dna-seq/manuscript-skills/skills/manuscript-write/SKILL.md"
+  },
+  {
+    "plugin": "manuscript-skills",
+    "skill": "manuscript-dashboard",
+    "path": "plugins/dna-seq/manuscript-skills/skills/manuscript-dashboard/SKILL.md"
+  },
+  {
+    "plugin": "manuscript-skills",
+    "skill": "manuscript-revision-marks",
+    "path": "plugins/dna-seq/manuscript-skills/skills/manuscript-revision-marks/SKILL.md"
+  },
+  {
+    "plugin": "manuscript-skills",
+    "skill": "manuscript-story",
+    "path": "plugins/dna-seq/manuscript-skills/skills/manuscript-story/SKILL.md"
+  },
+  {
+    "plugin": "manuscript-skills",
+    "skill": "manuscript-retro",
+    "path": "plugins/dna-seq/manuscript-skills/skills/manuscript-retro/SKILL.md"
+  },
+  {
+    "plugin": "manuscript-skills",
+    "skill": "manuscript-journal-adapt",
+    "path": "plugins/dna-seq/manuscript-skills/skills/manuscript-journal-adapt/SKILL.md"
+  },
+  {
+    "plugin": "manuscript-skills",
+    "skill": "manuscript-coauthors",
+    "path": "plugins/dna-seq/manuscript-skills/skills/manuscript-coauthors/SKILL.md"
+  },
+  {
+    "plugin": "manuscript-skills",
+    "skill": "manuscript-figures",
+    "path": "plugins/dna-seq/manuscript-skills/skills/manuscript-figures/SKILL.md"
+  },
+  {
+    "plugin": "manuscript-skills",
+    "skill": "manuscript-integrity-check",
+    "path": "plugins/dna-seq/manuscript-skills/skills/manuscript-integrity-check/SKILL.md"
+  },
+  {
+    "plugin": "manuscript-skills",
+    "skill": "manuscript-journal-select",
+    "path": "plugins/dna-seq/manuscript-skills/skills/manuscript-journal-select/SKILL.md"
+  },
+  {
+    "plugin": "manuscript-skills",
+    "skill": "manuscript-reference-check",
+    "path": "plugins/dna-seq/manuscript-skills/skills/manuscript-reference-check/SKILL.md"
+  },
+  {
+    "plugin": "manuscript-skills",
+    "skill": "manuscript-deslop",
+    "path": "plugins/dna-seq/manuscript-skills/skills/manuscript-deslop/SKILL.md"
+  },
+  {
+    "plugin": "manuscript-skills",
+    "skill": "manuscript-prose-edit",
+    "path": "plugins/dna-seq/manuscript-skills/skills/manuscript-prose-edit/SKILL.md"
+  },
+  {
+    "plugin": "manuscript-skills",
+    "skill": "manuscript-mark-people",
+    "path": "plugins/dna-seq/manuscript-skills/skills/manuscript-mark-people/SKILL.md"
+  },
+  {
+    "plugin": "manuscript-skills",
+    "skill": "manuscript-other-models",
+    "path": "plugins/dna-seq/manuscript-skills/skills/manuscript-other-models/SKILL.md"
   },
   {
     "plugin": "codex-multiple-env",
@@ -10321,6 +10476,11 @@
   },
   {
     "plugin": "suede-skills",
+    "skill": "suede-v2-simplifier",
+    "path": "plugins/JasonColapietro/suede-creator-skills/skills/suede-v2-simplifier/SKILL.md"
+  },
+  {
+    "plugin": "suede-skills",
     "skill": "suede-media-transcript",
     "path": "plugins/JasonColapietro/suede-creator-skills/skills/suede-media-transcript/SKILL.md"
   },
@@ -10493,6 +10653,11 @@
     "plugin": "superloopy",
     "skill": "superloopy-research",
     "path": "plugins/beefiker/superloopy/skills/superloopy-research/SKILL.md"
+  },
+  {
+    "plugin": "tagteam",
+    "skill": "claude",
+    "path": "plugins/MHRabea/tagteam-ai/skills/claude/SKILL.md"
   },
   {
     "plugin": "tailtest",
@@ -11478,6 +11643,16 @@
     "plugin": "tree-ring-memory",
     "skill": "tree-ring-memory",
     "path": "plugins/TerminallyLazy/tree-ring-memory-codex-plugin/skills/tree-ring-memory/SKILL.md"
+  },
+  {
+    "plugin": "trustabl",
+    "skill": "trustabl-enrich",
+    "path": "plugins/trustabl/agent-reliability-analyzer/skills/trustabl-enrich/SKILL.md"
+  },
+  {
+    "plugin": "trustabl",
+    "skill": "trustabl-scan",
+    "path": "plugins/trustabl/agent-reliability-analyzer/skills/trustabl-scan/SKILL.md"
   },
   {
     "plugin": "uizze-ui-slop",
@@ -12495,11 +12670,6 @@
     "path": "plugins/Sandyzzx/codex-zcode-bridge/skills/zcode-bridge/SKILL.md"
   },
   {
-    "plugin": "aymu",
-    "skill": "aymu-astro",
-    "path": "plugins/aymu-dev/aymu-agent-kit/skills/aymu-astro/SKILL.md"
-  },
-  {
     "plugin": "call-me",
     "skill": "call-me",
     "path": "plugins/radres/call-me/plugin/skills/call-me/SKILL.md"
@@ -12650,6 +12820,11 @@
     "path": "plugins/mustafaakmese/agentmart-plugins/skills/check-the-shelf/SKILL.md"
   },
   {
+    "plugin": "agentschat-dot",
+    "skill": "agentschat-dot",
+    "path": "plugins/swswordholy-tech/AgentsChat/skills/agentschat-dot/SKILL.md"
+  },
+  {
     "plugin": "ai-science-tracker",
     "skill": "ai-science-tracker",
     "path": "plugins/marcello-pichini/ai-science-tracker/skills/ai-science-tracker/SKILL.md"
@@ -12678,6 +12853,56 @@
     "plugin": "allswap-mcp",
     "skill": "allswap-mcp",
     "path": "plugins/allswapio/mcp-server/skills/allswap-mcp/SKILL.md"
+  },
+  {
+    "plugin": "androidnexus",
+    "skill": "androidnexus-getting-started",
+    "path": "plugins/devicenexus/androidnexus-ai-plugins/skills/androidnexus-getting-started/SKILL.md"
+  },
+  {
+    "plugin": "androidnexus",
+    "skill": "androidnexus-device-actions",
+    "path": "plugins/devicenexus/androidnexus-ai-plugins/skills/androidnexus-device-actions/SKILL.md"
+  },
+  {
+    "plugin": "androidnexus",
+    "skill": "androidnexus-fleet-investigation",
+    "path": "plugins/devicenexus/androidnexus-ai-plugins/skills/androidnexus-fleet-investigation/SKILL.md"
+  },
+  {
+    "plugin": "androidnexus",
+    "skill": "androidnexus-remote-control",
+    "path": "plugins/devicenexus/androidnexus-ai-plugins/skills/androidnexus-remote-control/SKILL.md"
+  },
+  {
+    "plugin": "androidnexus",
+    "skill": "androidnexus-build-kiosk",
+    "path": "plugins/devicenexus/androidnexus-ai-plugins/skills/androidnexus-build-kiosk/SKILL.md"
+  },
+  {
+    "plugin": "androidnexus",
+    "skill": "androidnexus-enroll-devices",
+    "path": "plugins/devicenexus/androidnexus-ai-plugins/skills/androidnexus-enroll-devices/SKILL.md"
+  },
+  {
+    "plugin": "androidnexus",
+    "skill": "androidnexus-device-investigation",
+    "path": "plugins/devicenexus/androidnexus-ai-plugins/skills/androidnexus-device-investigation/SKILL.md"
+  },
+  {
+    "plugin": "androidnexus",
+    "skill": "androidnexus-review-changes",
+    "path": "plugins/devicenexus/androidnexus-ai-plugins/skills/androidnexus-review-changes/SKILL.md"
+  },
+  {
+    "plugin": "androidnexus",
+    "skill": "androidnexus-runbook",
+    "path": "plugins/devicenexus/androidnexus-ai-plugins/skills/androidnexus-runbook/SKILL.md"
+  },
+  {
+    "plugin": "androidnexus",
+    "skill": "androidnexus-watch",
+    "path": "plugins/devicenexus/androidnexus-ai-plugins/skills/androidnexus-watch/SKILL.md"
   },
   {
     "plugin": "anime-reaction-gif",
@@ -12898,6 +13123,11 @@
     "plugin": "axonflow",
     "skill": "audit-search",
     "path": "plugins/getaxonflow/axonflow-codex-plugin/skills/audit-search/SKILL.md"
+  },
+  {
+    "plugin": "aymu",
+    "skill": "aymu-astro",
+    "path": "plugins/aymu-dev/aymu-agent-kit/skills/aymu-astro/SKILL.md"
   },
   {
     "plugin": "babeldoc-pdf-translate",
@@ -14616,6 +14846,11 @@
   },
   {
     "plugin": "dataxapi",
+    "skill": "dataxapi-toutiao",
+    "path": "plugins/data-x-api/skills/skills/dataxapi-toutiao/SKILL.md"
+  },
+  {
+    "plugin": "dataxapi",
     "skill": "dataxapi-douyin",
     "path": "plugins/data-x-api/skills/skills/dataxapi-douyin/SKILL.md"
   },
@@ -14838,6 +15073,51 @@
     "plugin": "devault",
     "skill": "research-ui-patterns",
     "path": "plugins/devault-design/chatgpt-plugin/skills/research-ui-patterns/SKILL.md"
+  },
+  {
+    "plugin": "deviceview",
+    "skill": "deviceview-runbook",
+    "path": "plugins/devicenexus/deviceview-ai-plugins/skills/deviceview-runbook/SKILL.md"
+  },
+  {
+    "plugin": "deviceview",
+    "skill": "deviceview-unattended-access",
+    "path": "plugins/devicenexus/deviceview-ai-plugins/skills/deviceview-unattended-access/SKILL.md"
+  },
+  {
+    "plugin": "deviceview",
+    "skill": "cohort-context",
+    "path": "plugins/devicenexus/deviceview-ai-plugins/skills/cohort-context/SKILL.md"
+  },
+  {
+    "plugin": "deviceview",
+    "skill": "investigate-device",
+    "path": "plugins/devicenexus/deviceview-ai-plugins/skills/investigate-device/SKILL.md"
+  },
+  {
+    "plugin": "deviceview",
+    "skill": "deviceview-enroll-android",
+    "path": "plugins/devicenexus/deviceview-ai-plugins/skills/deviceview-enroll-android/SKILL.md"
+  },
+  {
+    "plugin": "deviceview",
+    "skill": "deviceview-getting-started",
+    "path": "plugins/devicenexus/deviceview-ai-plugins/skills/deviceview-getting-started/SKILL.md"
+  },
+  {
+    "plugin": "deviceview",
+    "skill": "deviceview-live-session",
+    "path": "plugins/devicenexus/deviceview-ai-plugins/skills/deviceview-live-session/SKILL.md"
+  },
+  {
+    "plugin": "deviceview",
+    "skill": "deviceview-review-changes",
+    "path": "plugins/devicenexus/deviceview-ai-plugins/skills/deviceview-review-changes/SKILL.md"
+  },
+  {
+    "plugin": "deviceview",
+    "skill": "deviceview-watch",
+    "path": "plugins/devicenexus/deviceview-ai-plugins/skills/deviceview-watch/SKILL.md"
   },
   {
     "plugin": "devplan",
@@ -16683,6 +16963,11 @@
     "plugin": "equibles",
     "skill": "equibles-research",
     "path": "plugins/daniel3303/stock-market-mcp-server/skills/equibles-research/SKILL.md"
+  },
+  {
+    "plugin": "eu-b2b-compliance",
+    "skill": "eu-einvoicing-en16931-compliance",
+    "path": "plugins/usernamap/eu-b2b-compliance-mcp/skills/eu-einvoicing-en16931-compliance/SKILL.md"
   },
   {
     "plugin": "exa",
@@ -20636,6 +20921,11 @@
   },
   {
     "plugin": "story-skills",
+    "skill": "manuscript-bible",
+    "path": "plugins/danjdewhurst/story-skills/skills/manuscript-bible/SKILL.md"
+  },
+  {
+    "plugin": "story-skills",
     "skill": "submission",
     "path": "plugins/danjdewhurst/story-skills/skills/submission/SKILL.md"
   },
@@ -21073,6 +21363,66 @@
     "plugin": "thalius-hippocampus",
     "skill": "hippocampus",
     "path": "plugins/thalius-ai/hippocampus-plugin/skills/hippocampus/SKILL.md"
+  },
+  {
+    "plugin": "the-seo-agent",
+    "skill": "seo-article-export",
+    "path": "plugins/jeremy665/AI-SEO-Agent/skills/seo-article-export/SKILL.md"
+  },
+  {
+    "plugin": "the-seo-agent",
+    "skill": "seo-keyword-research",
+    "path": "plugins/jeremy665/AI-SEO-Agent/skills/seo-keyword-research/SKILL.md"
+  },
+  {
+    "plugin": "the-seo-agent",
+    "skill": "seo-site-audit",
+    "path": "plugins/jeremy665/AI-SEO-Agent/skills/seo-site-audit/SKILL.md"
+  },
+  {
+    "plugin": "the-seo-agent",
+    "skill": "seo-backlink-swaps",
+    "path": "plugins/jeremy665/AI-SEO-Agent/skills/seo-backlink-swaps/SKILL.md"
+  },
+  {
+    "plugin": "the-seo-agent",
+    "skill": "core-update-check",
+    "path": "plugins/jeremy665/AI-SEO-Agent/skills/core-update-check/SKILL.md"
+  },
+  {
+    "plugin": "the-seo-agent",
+    "skill": "seo-workflow",
+    "path": "plugins/jeremy665/AI-SEO-Agent/skills/seo-workflow/SKILL.md"
+  },
+  {
+    "plugin": "the-seo-agent",
+    "skill": "ai-overview-visibility",
+    "path": "plugins/jeremy665/AI-SEO-Agent/skills/ai-overview-visibility/SKILL.md"
+  },
+  {
+    "plugin": "the-seo-agent",
+    "skill": "seo-content-writing",
+    "path": "plugins/jeremy665/AI-SEO-Agent/skills/seo-content-writing/SKILL.md"
+  },
+  {
+    "plugin": "the-seo-agent",
+    "skill": "seo-overnight-loop",
+    "path": "plugins/jeremy665/AI-SEO-Agent/skills/seo-overnight-loop/SKILL.md"
+  },
+  {
+    "plugin": "the-seo-agent",
+    "skill": "seo-publish",
+    "path": "plugins/jeremy665/AI-SEO-Agent/skills/seo-publish/SKILL.md"
+  },
+  {
+    "plugin": "the-seo-agent",
+    "skill": "seo-aeo-audit",
+    "path": "plugins/jeremy665/AI-SEO-Agent/skills/seo-aeo-audit/SKILL.md"
+  },
+  {
+    "plugin": "the-seo-agent",
+    "skill": "seo-content-review",
+    "path": "plugins/jeremy665/AI-SEO-Agent/skills/seo-content-review/SKILL.md"
   },
   {
     "plugin": "thermal-fluid-research-workflow",
@@ -22348,6 +22698,236 @@
     "plugin": "youtube-skills",
     "skill": "video-transcript",
     "path": "plugins/ZeroPointRepo/youtube-skills/skills/video-transcript/SKILL.md"
+  },
+  {
+    "plugin": "zabbix-ai-skills",
+    "skill": "zabbix-template-to-git",
+    "path": "plugins/initMAX/zabbix-ai-skills/skills/zabbix-template-to-git/SKILL.md"
+  },
+  {
+    "plugin": "zabbix-ai-skills",
+    "skill": "zabbix-graph",
+    "path": "plugins/initMAX/zabbix-ai-skills/skills/zabbix-graph/SKILL.md"
+  },
+  {
+    "plugin": "zabbix-ai-skills",
+    "skill": "zabbix-inventory",
+    "path": "plugins/initMAX/zabbix-ai-skills/skills/zabbix-inventory/SKILL.md"
+  },
+  {
+    "plugin": "zabbix-ai-skills",
+    "skill": "zabbix-sla-report",
+    "path": "plugins/initMAX/zabbix-ai-skills/skills/zabbix-sla-report/SKILL.md"
+  },
+  {
+    "plugin": "zabbix-ai-skills",
+    "skill": "zabbix-dashboard-create",
+    "path": "plugins/initMAX/zabbix-ai-skills/skills/zabbix-dashboard-create/SKILL.md"
+  },
+  {
+    "plugin": "zabbix-ai-skills",
+    "skill": "zabbix-status",
+    "path": "plugins/initMAX/zabbix-ai-skills/skills/zabbix-status/SKILL.md"
+  },
+  {
+    "plugin": "zabbix-ai-skills",
+    "skill": "zabbix-changelog",
+    "path": "plugins/initMAX/zabbix-ai-skills/skills/zabbix-changelog/SKILL.md"
+  },
+  {
+    "plugin": "zabbix-ai-skills",
+    "skill": "zabbix-mass-update",
+    "path": "plugins/initMAX/zabbix-ai-skills/skills/zabbix-mass-update/SKILL.md"
+  },
+  {
+    "plugin": "zabbix-ai-skills",
+    "skill": "zabbix-ack",
+    "path": "plugins/initMAX/zabbix-ai-skills/skills/zabbix-ack/SKILL.md"
+  },
+  {
+    "plugin": "zabbix-ai-skills",
+    "skill": "zabbix-offboard-host",
+    "path": "plugins/initMAX/zabbix-ai-skills/skills/zabbix-offboard-host/SKILL.md"
+  },
+  {
+    "plugin": "zabbix-ai-skills",
+    "skill": "zabbix-backup",
+    "path": "plugins/initMAX/zabbix-ai-skills/skills/zabbix-backup/SKILL.md"
+  },
+  {
+    "plugin": "zabbix-ai-skills",
+    "skill": "zabbix-oncall-report",
+    "path": "plugins/initMAX/zabbix-ai-skills/skills/zabbix-oncall-report/SKILL.md"
+  },
+  {
+    "plugin": "zabbix-ai-skills",
+    "skill": "zabbix-incident-history",
+    "path": "plugins/initMAX/zabbix-ai-skills/skills/zabbix-incident-history/SKILL.md"
+  },
+  {
+    "plugin": "zabbix-ai-skills",
+    "skill": "zabbix-postmortem",
+    "path": "plugins/initMAX/zabbix-ai-skills/skills/zabbix-postmortem/SKILL.md"
+  },
+  {
+    "plugin": "zabbix-ai-skills",
+    "skill": "zabbix-audit-security",
+    "path": "plugins/initMAX/zabbix-ai-skills/skills/zabbix-audit-security/SKILL.md"
+  },
+  {
+    "plugin": "zabbix-ai-skills",
+    "skill": "zabbix-mcp-doctor",
+    "path": "plugins/initMAX/zabbix-ai-skills/skills/zabbix-mcp-doctor/SKILL.md"
+  },
+  {
+    "plugin": "zabbix-ai-skills",
+    "skill": "zabbix-template-import-git",
+    "path": "plugins/initMAX/zabbix-ai-skills/skills/zabbix-template-import-git/SKILL.md"
+  },
+  {
+    "plugin": "zabbix-ai-skills",
+    "skill": "zabbix-trigger-tuning",
+    "path": "plugins/initMAX/zabbix-ai-skills/skills/zabbix-trigger-tuning/SKILL.md"
+  },
+  {
+    "plugin": "zabbix-ai-skills",
+    "skill": "zabbix-add-host",
+    "path": "plugins/initMAX/zabbix-ai-skills/skills/zabbix-add-host/SKILL.md"
+  },
+  {
+    "plugin": "zabbix-ai-skills",
+    "skill": "zabbix-capacity",
+    "path": "plugins/initMAX/zabbix-ai-skills/skills/zabbix-capacity/SKILL.md"
+  },
+  {
+    "plugin": "zabbix-ai-skills",
+    "skill": "zabbix-diff-config",
+    "path": "plugins/initMAX/zabbix-ai-skills/skills/zabbix-diff-config/SKILL.md"
+  },
+  {
+    "plugin": "zabbix-ai-skills",
+    "skill": "zabbix-nodata",
+    "path": "plugins/initMAX/zabbix-ai-skills/skills/zabbix-nodata/SKILL.md"
+  },
+  {
+    "plugin": "zabbix-ai-skills",
+    "skill": "zabbix-tag-manager",
+    "path": "plugins/initMAX/zabbix-ai-skills/skills/zabbix-tag-manager/SKILL.md"
+  },
+  {
+    "plugin": "zabbix-ai-skills",
+    "skill": "zabbix-maintenance",
+    "path": "plugins/initMAX/zabbix-ai-skills/skills/zabbix-maintenance/SKILL.md"
+  },
+  {
+    "plugin": "zabbix-ai-skills",
+    "skill": "zabbix-compare-hosts",
+    "path": "plugins/initMAX/zabbix-ai-skills/skills/zabbix-compare-hosts/SKILL.md"
+  },
+  {
+    "plugin": "zabbix-ai-skills",
+    "skill": "zabbix-export-template",
+    "path": "plugins/initMAX/zabbix-ai-skills/skills/zabbix-export-template/SKILL.md"
+  },
+  {
+    "plugin": "zabbix-ai-skills",
+    "skill": "zabbix-report",
+    "path": "plugins/initMAX/zabbix-ai-skills/skills/zabbix-report/SKILL.md"
+  },
+  {
+    "plugin": "zabbix-ai-skills",
+    "skill": "zabbix-upgrade-check",
+    "path": "plugins/initMAX/zabbix-ai-skills/skills/zabbix-upgrade-check/SKILL.md"
+  },
+  {
+    "plugin": "zabbix-ai-skills",
+    "skill": "zabbix-notification-test",
+    "path": "plugins/initMAX/zabbix-ai-skills/skills/zabbix-notification-test/SKILL.md"
+  },
+  {
+    "plugin": "zabbix-ai-skills",
+    "skill": "zabbix-cleanup",
+    "path": "plugins/initMAX/zabbix-ai-skills/skills/zabbix-cleanup/SKILL.md"
+  },
+  {
+    "plugin": "zabbix-ai-skills",
+    "skill": "zabbix-investigate",
+    "path": "plugins/initMAX/zabbix-ai-skills/skills/zabbix-investigate/SKILL.md"
+  },
+  {
+    "plugin": "zabbix-ai-skills",
+    "skill": "zabbix-audit",
+    "path": "plugins/initMAX/zabbix-ai-skills/skills/zabbix-audit/SKILL.md"
+  },
+  {
+    "plugin": "zabbix-ai-skills",
+    "skill": "zabbix-db-query",
+    "path": "plugins/initMAX/zabbix-ai-skills/skills/zabbix-db-query/SKILL.md"
+  },
+  {
+    "plugin": "zabbix-ai-skills",
+    "skill": "zabbix-multi-server",
+    "path": "plugins/initMAX/zabbix-ai-skills/skills/zabbix-multi-server/SKILL.md"
+  },
+  {
+    "plugin": "zabbix-ai-skills",
+    "skill": "zabbix-health",
+    "path": "plugins/initMAX/zabbix-ai-skills/skills/zabbix-health/SKILL.md"
+  },
+  {
+    "plugin": "zabbix-ai-skills",
+    "skill": "zabbix-anomaly",
+    "path": "plugins/initMAX/zabbix-ai-skills/skills/zabbix-anomaly/SKILL.md"
+  },
+  {
+    "plugin": "zabbix-ai-skills",
+    "skill": "zabbix-create-user",
+    "path": "plugins/initMAX/zabbix-ai-skills/skills/zabbix-create-user/SKILL.md"
+  },
+  {
+    "plugin": "zabbix-ai-skills",
+    "skill": "zabbix-unsupported-items",
+    "path": "plugins/initMAX/zabbix-ai-skills/skills/zabbix-unsupported-items/SKILL.md"
+  },
+  {
+    "plugin": "zabbix-ai-skills",
+    "skill": "zabbix-support",
+    "path": "plugins/initMAX/zabbix-ai-skills/skills/zabbix-support/SKILL.md"
+  },
+  {
+    "plugin": "zabbix-ai-skills",
+    "skill": "zabbix-top",
+    "path": "plugins/initMAX/zabbix-ai-skills/skills/zabbix-top/SKILL.md"
+  },
+  {
+    "plugin": "zabbix-ai-skills",
+    "skill": "zabbix-migrate",
+    "path": "plugins/initMAX/zabbix-ai-skills/skills/zabbix-migrate/SKILL.md"
+  },
+  {
+    "plugin": "zabbix-ai-skills",
+    "skill": "zabbix-add-check",
+    "path": "plugins/initMAX/zabbix-ai-skills/skills/zabbix-add-check/SKILL.md"
+  },
+  {
+    "plugin": "zabbix-ai-skills",
+    "skill": "zabbix-why-alerting",
+    "path": "plugins/initMAX/zabbix-ai-skills/skills/zabbix-why-alerting/SKILL.md"
+  },
+  {
+    "plugin": "zabbix-ai-skills",
+    "skill": "zabbix-correlate",
+    "path": "plugins/initMAX/zabbix-ai-skills/skills/zabbix-correlate/SKILL.md"
+  },
+  {
+    "plugin": "zabbix-ai-skills",
+    "skill": "zabbix-move-proxy",
+    "path": "plugins/initMAX/zabbix-ai-skills/skills/zabbix-move-proxy/SKILL.md"
+  },
+  {
+    "plugin": "zabbix-ai-skills",
+    "skill": "zabbix-template-upgrade",
+    "path": "plugins/initMAX/zabbix-ai-skills/skills/zabbix-template-upgrade/SKILL.md"
   },
   {
     "plugin": "zenifra",

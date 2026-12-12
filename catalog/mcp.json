@@ -151,6 +151,13 @@
     "path": "plugins/chipfighter/context-attachment-manager/.mcp.json"
   },
   {
+    "plugin": "decision-land",
+    "servers": [
+      "decision-models"
+    ],
+    "path": "plugins/huytieu/decision-model-leaderboard/.mcp.json"
+  },
+  {
     "plugin": "delx-recovery",
     "servers": [
       "delx"
@@ -488,6 +495,13 @@
     "path": "plugins/ooples/token-optimizer-mcp/.mcp.json"
   },
   {
+    "plugin": "trustabl",
+    "servers": [
+      "trustabl"
+    ],
+    "path": "plugins/trustabl/agent-reliability-analyzer/.mcp.json"
+  },
+  {
     "plugin": "unforgit",
     "servers": [
       "unforgit"
@@ -535,13 +549,6 @@
       "zcode_bridge"
     ],
     "path": "plugins/Sandyzzx/codex-zcode-bridge/.mcp.json"
-  },
-  {
-    "plugin": "aymu",
-    "servers": [
-      "aymu"
-    ],
-    "path": "plugins/aymu-dev/aymu-agent-kit/.mcp.json"
   },
   {
     "plugin": "a1-gallery",
@@ -614,6 +621,13 @@
     "path": "plugins/allswapio/mcp-server/.mcp.json"
   },
   {
+    "plugin": "androidnexus",
+    "servers": [
+      "androidnexus"
+    ],
+    "path": "plugins/devicenexus/androidnexus-ai-plugins/.mcp.json"
+  },
+  {
     "plugin": "antigravity-2",
     "servers": [
       "antigravity-devtools",
@@ -662,6 +676,13 @@
       "axonflow"
     ],
     "path": "plugins/getaxonflow/axonflow-codex-plugin/.mcp.json"
+  },
+  {
+    "plugin": "aymu",
+    "servers": [
+      "aymu"
+    ],
+    "path": "plugins/aymu-dev/aymu-agent-kit/.mcp.json"
   },
   {
     "plugin": "bankbridge",
@@ -876,6 +897,13 @@
     "path": "plugins/devault-design/chatgpt-plugin/.mcp.json"
   },
   {
+    "plugin": "deviceview",
+    "servers": [
+      "deviceview"
+    ],
+    "path": "plugins/devicenexus/deviceview-ai-plugins/.mcp.json"
+  },
+  {
     "plugin": "devplan",
     "servers": [
       "devplan"
@@ -909,6 +937,13 @@
       "equibles"
     ],
     "path": "plugins/daniel3303/stock-market-mcp-server/.mcp.json"
+  },
+  {
+    "plugin": "eu-b2b-compliance",
+    "servers": [
+      "eu-b2b-compliance"
+    ],
+    "path": "plugins/usernamap/eu-b2b-compliance-mcp/.mcp.json"
   },
   {
     "plugin": "exa",
@@ -1566,6 +1601,13 @@
       "hippocampus"
     ],
     "path": "plugins/thalius-ai/hippocampus-plugin/.mcp.json"
+  },
+  {
+    "plugin": "the-seo-agent",
+    "servers": [
+      "the-seo-agent"
+    ],
+    "path": "plugins/jeremy665/AI-SEO-Agent/.mcp.json"
   },
   {
     "plugin": "threadfox-lite",
