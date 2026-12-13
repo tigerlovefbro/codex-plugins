@@ -8,7 +8,9 @@ such as `scripts/runs.py` or `../manuscript-prose-edit/scripts/guard.py` is rela
 folder. Always run a script with `uv run --script PATH`. A PATH that does not exist makes uv look for a project in
 the plugin's folder and try to change its `.venv` (under Codex, installed read-only, it fails with "failed to remove
 directory .../.venv/lib"); that error means a wrong path, never something to fix in uv. `runs.py exec` refuses
-such a command before it runs and names the path meant. The scripts run the same
+such a command before it runs and names the path meant. Python of your own (a check, a count) runs the same way,
+as a script with its dependencies inline, or with uv's `--no-project`; plain `python` or `--with` through uv inside
+the authors' project first syncs that project's environment and can reinstall its packages. The scripts run the same
 on Linux, macOS and Windows (`uv run --script`, paths with either slash); shell lines in these skills are
 written for a POSIX shell, so in PowerShell write a variable as `$V = "..."` and a line continuation as a
 backtick.
@@ -140,7 +142,8 @@ one record per distinct problem with its verbatim passage, severity, stage and e
 dismissed and what could not be checked. `manuscript-dashboard` counts the run from these files and
 never infers that a skill without one found nothing. Register outputs, including files
 already written there (give `--name` a path inside the skill's folder, `figures/figure-3/view.png`, when
-several files share a name):
+several files share a name; it is a file's path with its extension, never a label, and `runs.py add` refuses one
+that drops the extension or would put a seat's file on the stage's own `findings.json` or `stage-report.md`):
 
 ```bash
 uv run --script scripts/runs.py add RUN --skill manuscript-story --file REPORT --role report --name stage-report.md
@@ -211,9 +214,10 @@ same five steps before `finish`:
    `../manuscript-dashboard/scripts/stage_check.py` and names each record the dashboard could not use; run
    the check first and fix what it lists in the next attempt (`findings.2.json`). Write each finding once, in
    an items file, and let `../manuscript-dashboard/scripts/stage_findings.py` write both the report's list of
-   findings and `findings.json` from it, so the report's prose and the records never disagree. Add each finding
-   with `stage_findings.py add ITEMS.yaml --skill SKILL --paper PAPER.md --id ... --summary ... --detail ...
-   --action ... --quote ... --severity ... --stage ...`, which checks it as it goes in; the write then runs
+   findings and `findings.json` from it, so the report's prose and the records never disagree. Write the items
+   file whole, or add a finding at a time with `stage_findings.py add ITEMS.yaml --skill SKILL --paper PAPER.md --id ... --summary ... --detail ...
+   --action ... --quote ... --severity ... --stage ...`, which checks it as it goes in; a file already written is
+   never re-added one by one, since the write checks every finding again anyway; the write then runs
    `stage_check.py`'s refusals on the drafted records before anything is written.
 4. **Every applied edit recorded**, best applied and recorded in one step with `runs.py apply RUN --skill SKILL
    --edits EDITS.json --by NAME [--document SUPPLEMENT]` (a list of clean before/after pairs, each with its reason;

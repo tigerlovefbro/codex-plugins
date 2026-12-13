@@ -5,6 +5,7 @@
   "main": "scripts/orchestrate.sh",
   "scripts": {
     "test": "make test",
+    "test:node": "node tests/helpers/run-node-tests.mjs",
     "test:smoke": "make test-smoke",
     "test:unit": "make test-unit",
     "test:integration": "make test-integration",
@@ -29,6 +30,7 @@
     "hooks/",
     "skills/",
     "codex-skills/",
+    "portable/",
     "docs/",
     "config/workflows/",
     "config/templates/",

@@ -187,6 +187,13 @@
     "path": "plugins/ejentum/ejentum-mcp/.mcp.json"
   },
   {
+    "plugin": "feega",
+    "servers": [
+      "feega"
+    ],
+    "path": "plugins/andreabuttarelli/feega/.mcp.json"
+  },
+  {
     "plugin": "forge-anything",
     "servers": [
       "forge-anything"
@@ -841,6 +848,13 @@
     "path": "plugins/foklepoint/court-rules-codex-plugin/.mcp.json"
   },
   {
+    "plugin": "creditable",
+    "servers": [
+      "creditable"
+    ],
+    "path": "plugins/FlicLabs/creditable-mcp/.mcp.json"
+  },
+  {
     "plugin": "damnpdfs",
     "servers": [
       "damnpdfs"
@@ -918,6 +932,13 @@
     "path": "plugins/dodopayments/dodo-agent-plugin/.mcp.json"
   },
   {
+    "plugin": "domainsense",
+    "servers": [
+      "domainsense"
+    ],
+    "path": "plugins/FlicLabs/domainsense-mcp/.mcp.json"
+  },
+  {
     "plugin": "droplinked-codex-plugin",
     "servers": [
       "droplinked"
@@ -974,6 +995,13 @@
       "fontego"
     ],
     "path": "plugins/fontego-ai/fontego-plugin/.mcp.json"
+  },
+  {
+    "plugin": "free-search",
+    "servers": [
+      "web"
+    ],
+    "path": "plugins/terry2010/codex-free-search/.mcp.json"
   },
   {
     "plugin": "fxmacrodata",
@@ -1580,6 +1608,13 @@
       "taskScheduler"
     ],
     "path": "plugins/6Delta9/task-scheduler-codex-plugin/.mcp.json"
+  },
+  {
+    "plugin": "taskade",
+    "servers": [
+      "taskade"
+    ],
+    "path": "plugins/taskade/mcp/.mcp.json"
   },
   {
     "plugin": "taskhold",

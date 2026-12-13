@@ -8,14 +8,15 @@ curl -s -X POST https://api.voygr.tech/calls \
   -H "X-API-Key: $PLACECALL_API_KEY" -H "Content-Type: application/json" \
   -H "X-Client-Surface: gh-repo" \
   -H "X-Client-Agent: ${CLAUDECODE:+claude-code}${CURSOR_AGENT:+cursor}${CODEX_SANDBOX:+codex}${GEMINI_CLI:+gemini-cli}" \
-  -H "X-Client-Version: placecall-skill/6.7.2" \
+  -H "X-Client-Version: placecall-skill/6.7.3" \
   -d '{"target_phone":"+1XXXXXXXXXX","brief":"Call this restaurant and ask what time the kitchen closes tonight.","language":"en"}'
 ```
 
-The raw API takes your key in the `X-API-Key` header. Get one at
-<https://api.voygr.tech/checkout>; it arrives by email. The plugins and MCP
-connectors below sign you in through a browser instead. An agent with no
-browser can [sign you up by email code](#sign-up-by-email-code).
+The raw API takes your key in the `X-API-Key` header. Get one with the
+"Get free API key" form at <https://api.voygr.tech/checkout>; it arrives by
+email. The plugins and MCP connectors below sign you in through a browser
+instead. An agent with no browser can
+[sign you up by email code](#sign-up-by-email-code).
 
 ## What PlaceCall does
 
@@ -65,12 +66,11 @@ Two commands install it, with no shell or git:
 /plugin install placecall@placecall
 ```
 For the Anthropic plugin directory, submit the `claude-directory` folder. It
-connects to `https://api.voygr.tech/claude/mcp`, where every call is prepared
-first (`prepare_call`) and placed only with the plan the user approved
-(`place_call` with its `plan_id`), with the same browser sign-in and an
-MCP-only skill. The root
-marketplace retains the API-key instructions for clients that need API-only
-options.
+connects to `https://api.voygr.tech/claude/mcp`, where the server shows a form
+with the number, brief and cost before every call and dials only after the
+user accepts it. It uses the same browser sign-in and an MCP-only skill. The
+root marketplace retains the API-key instructions for clients that need
+API-only options.
 
 Choose user scope ("Install for you") unless you want it confined to one
 repository. Then run `/mcp`, pick the `placecall` server and sign in. The
@@ -439,7 +439,7 @@ remove or disable that too, for the same reason.
   English and does not switch mid-call; send `es` for a call in Spanish. `en`
   is the most reliable; non-English is best-effort.
 - Only call numbers you're authorized to call; every call rings a real phone.
-  US destinations only, except IN, LA, MN, MT, NE. By default every call opens
+  US destinations only. By default every call opens
   by saying on whose behalf it calls and that the line is recorded. The optional
   `disclosure` and `record_call` fields change or switch off that opening; see
   the skill's "Opening notice" section.

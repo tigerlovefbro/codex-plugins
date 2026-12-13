@@ -893,6 +893,22 @@ def defender(
                            "warnings": prepared.warnings + warnings}, indent=2, ensure_ascii=False))
 
 
+def json_trouble(text: str, exc: ValueError) -> str:
+    """Why a seat's JSON does not parse, said so the fix is plain: a complete document followed by stray text (a
+    closing brace too many) is named with the stray text and where it starts."""
+    stripped = text.lstrip()
+    try:
+        _, end = json.JSONDecoder().raw_decode(stripped)
+    except ValueError:
+        return str(exc)
+    after = stripped[end:]
+    rest = after.strip()
+    line = text.count("\n", 0, len(text) - len(stripped) + end + len(after) - len(after.lstrip())) + 1
+    return (f"one complete JSON document, then stray text from line {line}: {rest[:40]!r}. Keep the seat's file as "
+            f"it is; save the document before the stray text as a copy in a seat folder of its own (with a note "
+            f"that says what was cut), and merge that.")
+
+
 @app.command()
 def merge(
     work: Annotated[Path, typer.Argument(file_okay=False, exists=True, help="This skill's folder in the run")],
@@ -916,7 +932,7 @@ def merge(
         try:
             data = json.loads(path.read_text(encoding="utf-8"))
         except ValueError as exc:
-            refuse(f"{path} is not JSON: {exc}")
+            refuse(f"{path} is not JSON: {json_trouble(path.read_text(encoding='utf-8', errors='replace'), exc)}")
             return
         data = {"findings": data} if isinstance(data, list) else data
         seat = seat_of(name)
@@ -1039,7 +1055,7 @@ def replaced_asks(findings: list[dict]) -> list[str]:
 GROUP_FIELDS = ("severity", "triage", "stage", "route", "hand_to", "placement", "cost")
 # A report item's severity (stage-findings.md) in the adjudicated findings' terms (check_findings.py).
 ITEM_SEVERITY = {"blocker": "blocker", "major": "major", "minor": "optional", "info": "optional",
-                 "optional": "optional", "uncertain": "uncertain"}
+                 "optional": "optional", "uncertain": "uncertain", "unknown": "uncertain"}
 def item_groups(items: list[Any], given: dict[str, Any], findings: dict[str, dict]
                 ) -> tuple[dict[str, Any], dict[str, str], list[str]]:
     """The report's items (the stage_findings.py items file: each root cause with `merges`) as decision groups: one
@@ -1091,16 +1107,27 @@ _GENERIC_TERMS = {"table", "tables", "figure", "figures", "fig", "results", "met
                   "introduction", "supplementary", "supplement", "id", "ids"}
 
 
+_NOT_NAMED = re.compile(
+    r"\b(?:https?://|doi:\s*|10\.\d{4,9}/)\S+"                     # a link or a DOI
+    r"|\b[A-Z][A-Za-z'-]+(?:\s+(?:and|&)\s+[A-Z][A-Za-z'-]+)?\s+et\s+al\.?(?:,?\s*\(?\d{4}[a-z]?\)?)?"  # Chen et al. (2021)
+    r"|\([A-Z][A-Za-z'-]+(?:\s+(?:and|&)\s+[A-Z][A-Za-z'-]+)?,?\s+\d{4}[a-z]?\)")  # (Chen, 2021)
+
+
 def named_terms(text: str) -> list[str]:
     """The named specifics of an ask: a word with a digit (3D, U-Net2) or a capital after a sentence's first word
-    (Cellpose, StarDist, FRN, Table), the ones a general action drops."""
+    (Cellpose, StarDist, FRN), the ones a general action drops. A compound counts by its named part
+    (Zernike-parameterized is Zernike); a citation, a DOI, a link and a lone capital (I) name nothing to keep."""
     out: list[str] = []
-    for sentence in re.split(r"(?<=[.;:!?])\s+", str(text)):
+    for sentence in re.split(r"(?<=[.;:!?])\s+", _NOT_NAMED.sub(" ", str(text))):
         for n, word in enumerate(re.findall(r"[A-Za-z0-9][A-Za-z0-9/-]*", sentence)):
-            if (any(c.isdigit() for c in word) and any(c.isalpha() for c in word)) or (
-                    n and any(c.isupper() for c in word)):
-                if word.lower() not in _GENERIC_TERMS and word.lower() not in (w.lower() for w in out):
-                    out.append(word)
+            whole = any(c.isdigit() for c in word) and any(c.isalpha() for c in word)  # ResNet-50, U-Net2: one name
+            for part in [word] if whole else [p for p in re.split(r"[-/]", word) if p]:
+                if len(part) < 2:
+                    continue
+                if (any(c.isdigit() for c in part) and any(c.isalpha() for c in part)) or (
+                        n and any(c.isupper() for c in part)):
+                    if part.lower() not in _GENERIC_TERMS and part.lower() not in (w.lower() for w in out):
+                        out.append(part)
     return out
 
 
@@ -1111,7 +1138,8 @@ def asks_left_out(items: list[Any], findings: dict[str, dict]) -> list[str]:
     for item in items:
         if not isinstance(item, dict):
             continue
-        said = " ".join(str(item.get(k) or "") for k in ("summary", "detail", "action", "quote")).lower()
+        said = " ".join([*(str(item.get(k) or "") for k in ("summary", "detail", "action", "quote")),
+                         *map(str, item.get("options") or [])]).lower()
         for fid in map(str, item.get("merges") or []):
             f = findings.get(fid)
             if not f or f.get("route") == "dropped":
@@ -1287,6 +1315,10 @@ def draft_decisions(result: dict[str, Any], left: dict[str, Any], given: dict[st
         if "concern" in decided.get(fid, {}):
             lines.append(f"    concern: {scalar(f.get('concern'))}")
         elif f.get("defence_outcome") == "partly answered" and open_part and not f.get("narrowed"):
+            if f.get("defence_quote"):
+                lines.append("    # the defence's answer: " + " ".join(str(f["defence_quote"]).split()))
+                lines.append("    # if it only states the position the concern disputes, it answers nothing: replace the")
+                lines.append("    # offered concern with the referee's own (above) and judge it as raised")
             lines.append(f"    concern: {scalar(open_part)}  # the open part, offered as the narrowed concern")
     return "\n".join(lines) + "\n"
 

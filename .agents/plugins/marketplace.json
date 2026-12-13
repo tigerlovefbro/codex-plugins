@@ -422,6 +422,21 @@
       "icon": "./plugins/study8677/antigravity-workspace-template/assets/icon.png"
     },
     {
+      "name": "aops",
+      "displayName": "aops",
+      "source": {
+        "source": "local",
+        "path": "./plugins/kapilnchauhan77/aops"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Development & Workflow",
+      "description": "Route tasks across Codex and Claude Code accounts and share progress notes between sessions with the same task key.",
+      "icon": "./plugins/kapilnchauhan77/aops/assets/icon.svg"
+    },
+    {
       "name": "archcore",
       "displayName": "Archcore",
       "source": {
@@ -1596,6 +1611,21 @@
       "icon": "./plugins/Breadstick-Crumbs/fanout/assets/icon.svg"
     },
     {
+      "name": "feega",
+      "displayName": "Feega",
+      "source": {
+        "source": "local",
+        "path": "./plugins/andreabuttarelli/feega"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Development & Workflow",
+      "description": "Set up a web project for visual editing, start the Feega editor and write markup it can edit back into source.",
+      "icon": "./plugins/andreabuttarelli/feega/.claude-plugin/icon.png"
+    },
+    {
       "name": "figma-maxxing",
       "displayName": "Figma Maxxing",
       "source": {
@@ -2350,6 +2380,21 @@
       },
       "category": "Development & Workflow",
       "description": "Gives the model randomness from outside it before a creative task, so one prompt gives different answers that still do what was asked."
+    },
+    {
+      "name": "mr-feedback",
+      "displayName": "Mr. Feedback",
+      "source": {
+        "source": "local",
+        "path": "./plugins/arekom/mr-feedback"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Development & Workflow",
+      "description": "Fixes PR review comments, drafts replies in your voice and saves your team's conventions as rules to check the next PR against.",
+      "icon": "./plugins/arekom/mr-feedback/scripts/codex/assets/icon.svg"
     },
     {
       "name": "multi-llm",
@@ -3149,7 +3194,7 @@
       "icon": "./plugins/hinty-eu/smart-glasses-skills/.claude-plugin/icon.png"
     },
     {
-      "name": "sno-station-standalone",
+      "name": "sno-agent-skills",
       "displayName": "Sno Station Skills",
       "source": {
         "source": "local",
@@ -3160,8 +3205,7 @@
         "authentication": "ON_INSTALL"
       },
       "category": "Development & Workflow",
-      "description": "Peer review, delegation, handoff and self-improvement skills that give Codex and Claude Code the working habits of a real team.",
-      "icon": "./plugins/sno-ai/sno-station-skills/.claude-plugin/icon.png"
+      "description": "Peer review, delegation, handoff and self-improvement skills that give Codex and Claude Code the working habits of a real team."
     },
     {
       "name": "somnia",
@@ -3711,6 +3755,21 @@
       "category": "Development & Workflow",
       "description": "AI-native publishing system with a 6-phase pipeline from ideation to EPUB/PDF across 8 genres.",
       "icon": "./plugins/epicsagas/Velith/assets/icon.svg"
+    },
+    {
+      "name": "vibe-game-publishing",
+      "displayName": "Vibe Game Publishing",
+      "source": {
+        "source": "local",
+        "path": "./plugins/LumioGames/vibe-game-publishing"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Development & Workflow",
+      "description": "MIT-licensed Agent Skill and 20-platform game publishing advisor backed by the live 68-guide multilingual wiki at wiki.lumio.games (Steam, App Store, Google Play, itch.io, CrazyGames, TikTok, WeChat, TapTap, and more).",
+      "icon": "./plugins/LumioGames/vibe-game-publishing/assets/icon.svg"
     },
     {
       "name": "vibe-gaming",
@@ -4747,6 +4806,21 @@
       "description": "Emit mathematics as copy- and search-safe inline Unicode (∑, ≤, ℝ, x², matrices, set-builder) instead of LaTeX so equations stay legible in the Codex TUI, terminals, and Claude Code."
     },
     {
+      "name": "clawguard",
+      "displayName": "ClawGuard",
+      "source": {
+        "source": "local",
+        "path": "./plugins/ApatheticMioz/clawguard"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Tools & Integrations",
+      "description": "Zero-dependency security scanner that audits AI agent infrastructure on disk (harness configs, MCP server definitions, and skills) against 26 rules, with SARIF output and a GitHub Action.",
+      "icon": "./plugins/ApatheticMioz/clawguard/assets/icon-512.png"
+    },
+    {
       "name": "clera",
       "displayName": "Clera",
       "source": {
@@ -5073,6 +5147,21 @@
       "icon": "./plugins/foklepoint/court-rules-codex-plugin/assets/icon.svg"
     },
     {
+      "name": "creditable",
+      "displayName": "Creditable",
+      "source": {
+        "source": "local",
+        "path": "./plugins/FlicLabs/creditable-mcp"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Tools & Integrations",
+      "description": "Check published investor deck formats, compare startup credit routes, and validate a founder-approved application before sending.",
+      "icon": "./plugins/FlicLabs/creditable-mcp/assets/icon.png"
+    },
+    {
       "name": "damnpdfs",
       "displayName": "DamnPDFs",
       "source": {
@@ -5342,6 +5431,21 @@
       "icon": "./plugins/dodopayments/dodo-agent-plugin/assets/icon.png"
     },
     {
+      "name": "domainsense",
+      "displayName": "DomainSense",
+      "source": {
+        "source": "local",
+        "path": "./plugins/FlicLabs/domainsense-mcp"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Tools & Integrations",
+      "description": "Zero-auth live IANA RDAP and Cloudflare DNS-over-HTTPS (NS, A, AAAA, MX, TXT, CAA) domain intelligence, 1,435+ IANA delegated TLD Atlas, 4-domain comparison, Verisign DNIB market pulse, and optional Stripe Checkout concierge acquisition over Streamable HTTP MCP.",
+      "icon": "./plugins/FlicLabs/domainsense-mcp/assets/icon.png"
+    },
+    {
       "name": "droplinked-codex-plugin",
       "displayName": "Droplinked",
       "source": {
@@ -5552,21 +5656,6 @@
       "icon": "./plugins/zlsbksdxl/codex-lark/assets/logo.svg"
     },
     {
-      "name": "feraterra",
-      "displayName": "FeraTerra",
-      "source": {
-        "source": "local",
-        "path": "./plugins/FeraTerra/quant-execution-skill"
-      },
-      "policy": {
-        "installation": "AVAILABLE",
-        "authentication": "ON_INSTALL"
-      },
-      "category": "Tools & Integrations",
-      "description": "Quantitative execution skill and hosted Streamable HTTP MCP server for deterministic C++23 L3 FIFO Polymarket and Hyperliquid order-book backtesting, Tardis/S3 replay, and cancel-latency markout auditing.",
-      "icon": "./plugins/FeraTerra/quant-execution-skill/assets/icon.svg"
-    },
-    {
       "name": "fetchproof",
       "displayName": "Fetchproof",
       "source": {
@@ -5637,6 +5726,21 @@
       "category": "Tools & Integrations",
       "description": "Growth ops for ad agencies: audit accounts, write English and Arabic client reports and run ROAS maths, with live Google and Meta changes locked behind a human at a terminal.",
       "icon": "./plugins/mohamedOmar11111/growth-architect-foundry/assets/codex/icon.svg"
+    },
+    {
+      "name": "free-search",
+      "displayName": "Free Search",
+      "source": {
+        "source": "local",
+        "path": "./plugins/terry2010/codex-free-search"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Tools & Integrations",
+      "description": "Keyless multi-engine web search and page fetch for Codex via MCP — 25 free engines with failure-aware fallback and live health probes, no API key or account required.",
+      "icon": "./plugins/terry2010/codex-free-search/assets/icon.png"
     },
     {
       "name": "frugal",
@@ -5872,7 +5976,7 @@
         "authentication": "ON_INSTALL"
       },
       "category": "Tools & Integrations",
-      "description": "Verify IP statutes and Paris/PCT/Madrid/Hague treaties across 191 jurisdictions, compute holiday-aware deadlines (12 IP offices), quote official trademark & Madrid CHF fees (13 offices), audit Nice 2027 terms, and search 25,000+ IP attorneys through the hosted read-only IPRwise MCP server (OAuth 2.1 or API key) and 5 skills.",
+      "description": "Verify IP statutes and Paris/PCT/Madrid/Hague treaties across 191 jurisdictions, compute holiday-aware deadlines (12 IP offices), quote official trademark & Madrid CHF fees (13 offices), search 100M+ EPO OPS patents & INPADOC dossiers, audit Nice 2027 & WIPO MGS terms, and search 25,000+ IP attorneys through the hosted read-only IPRwise MCP server (28 tools, OAuth 2.1 or API key) and 5 skills.",
       "icon": "./plugins/asimokat/iprwise-eklenti/assets/icon.png"
     },
     {
@@ -7478,6 +7582,21 @@
       "icon": "./plugins/serply-inc/skills/assets/icon.png"
     },
     {
+      "name": "setsuzei",
+      "displayName": "setsuzei",
+      "source": {
+        "source": "local",
+        "path": "./plugins/ozko00/setsuzei"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Tools & Integrations",
+      "description": "Estimates Japanese income tax and resident tax for freelancers and side-job workers (furusato nozei limit, iDeCo, mutual aid, blue-return deduction) through a local MCP server and a skill, with each figure cited from primary sources.",
+      "icon": "./plugins/ozko00/setsuzei/assets/icon.svg"
+    },
+    {
       "name": "sfxmint",
       "displayName": "SFXMint",
       "source": {
@@ -7504,8 +7623,7 @@
         "authentication": "ON_INSTALL"
       },
       "category": "Tools & Integrations",
-      "description": "Adds the hosted Shellway MCP server (`https://mcp.getshellway.com/mcp`, OAuth sign-in) and a skill to Codex, so the agent can run commands and work with files on your own Windows, Mac or Linux computers and servers, which connect outbound only with read-only mode, allowed folders and blocked commands enforced on the machine.",
-      "icon": "./plugins/sandeepkumar466/shellway-agent/assets/logo.png"
+      "description": "Adds the hosted Shellway MCP server (`https://mcp.getshellway.com/mcp`, OAuth sign-in) and a skill to Codex, so the agent can run commands and work with files on your own Windows, Mac or Linux computers and servers, which connect outbound only with read-only mode, allowed folders and blocked commands enforced on the machine."
     },
     {
       "name": "shipkey",
@@ -7878,6 +7996,21 @@
       "category": "Tools & Integrations",
       "description": "OpenAI Codex plugin and local MCP server for turning task lists into realistic schedules with blocked dates, capacity overrides, overflow tracking, and markdown planning output.",
       "icon": "./plugins/6Delta9/task-scheduler-codex-plugin/assets/icon.png"
+    },
+    {
+      "name": "taskade",
+      "displayName": "Taskade",
+      "source": {
+        "source": "local",
+        "path": "./plugins/taskade/mcp"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Tools & Integrations",
+      "description": "Hosted Taskade MCP server with OAuth sign-in and job skills that let Codex work with Taskade projects, tasks, AI agents, automations and Taskade Genesis apps.",
+      "icon": "./plugins/taskade/mcp/assets/logo.png"
     },
     {
       "name": "taskhold",

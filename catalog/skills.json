@@ -731,8 +731,18 @@
   },
   {
     "plugin": "repobrain",
+    "skill": "rb-context",
+    "path": "plugins/study8677/antigravity-workspace-template/skills/rb-context/SKILL.md"
+  },
+  {
+    "plugin": "repobrain",
     "skill": "agent-repo-init",
     "path": "plugins/study8677/antigravity-workspace-template/skills/agent-repo-init/SKILL.md"
+  },
+  {
+    "plugin": "aops",
+    "skill": "distribute",
+    "path": "plugins/kapilnchauhan77/aops/skills/distribute/SKILL.md"
   },
   {
     "plugin": "archcore",
@@ -3450,6 +3460,16 @@
     "path": "plugins/Breadstick-Crumbs/fanout/skills/fanout/SKILL.md"
   },
   {
+    "plugin": "feega",
+    "skill": "feega",
+    "path": "plugins/andreabuttarelli/feega/skills/feega/SKILL.md"
+  },
+  {
+    "plugin": "feega",
+    "skill": "feega-test",
+    "path": "plugins/andreabuttarelli/feega/skills/feega-test/SKILL.md"
+  },
+  {
     "plugin": "figma-maxxing",
     "skill": "figma-slop-check",
     "path": "plugins/thiagoxikota/figma-maxxing/skills/figma-slop-check/SKILL.md"
@@ -6021,6 +6041,11 @@
   },
   {
     "plugin": "loom",
+    "skill": "loom-promote",
+    "path": "plugins/ClickHouse/loom/skills/loom-promote/SKILL.md"
+  },
+  {
+    "plugin": "loom",
     "skill": "loom-session",
     "path": "plugins/ClickHouse/loom/skills/loom-session/SKILL.md"
   },
@@ -6028,6 +6053,11 @@
     "plugin": "loom",
     "skill": "loom-setup",
     "path": "plugins/ClickHouse/loom/skills/loom-setup/SKILL.md"
+  },
+  {
+    "plugin": "loom",
+    "skill": "loom-switch",
+    "path": "plugins/ClickHouse/loom/skills/loom-switch/SKILL.md"
   },
   {
     "plugin": "loom",
@@ -6368,6 +6398,21 @@
     "plugin": "model-salt",
     "skill": "model-salt",
     "path": "plugins/modelsalt/model-salt/skills/model-salt/SKILL.md"
+  },
+  {
+    "plugin": "mr-feedback",
+    "skill": "respond",
+    "path": "plugins/arekom/mr-feedback/plugins/mr-feedback/skills/respond/SKILL.md"
+  },
+  {
+    "plugin": "mr-feedback",
+    "skill": "rules",
+    "path": "plugins/arekom/mr-feedback/plugins/mr-feedback/skills/rules/SKILL.md"
+  },
+  {
+    "plugin": "mr-feedback",
+    "skill": "check",
+    "path": "plugins/arekom/mr-feedback/plugins/mr-feedback/skills/check/SKILL.md"
   },
   {
     "plugin": "multi-llm",
@@ -9855,62 +9900,62 @@
     "path": "plugins/hinty-eu/smart-glasses-skills/skills/smart-glasses/SKILL.md"
   },
   {
-    "plugin": "sno-station-standalone",
+    "plugin": "sno-agent-skills",
     "skill": "less-is-more",
     "path": "plugins/sno-ai/sno-station-skills/skills/less-is-more/SKILL.md"
   },
   {
-    "plugin": "sno-station-standalone",
+    "plugin": "sno-agent-skills",
     "skill": "charter",
     "path": "plugins/sno-ai/sno-station-skills/skills/charter/SKILL.md"
   },
   {
-    "plugin": "sno-station-standalone",
+    "plugin": "sno-agent-skills",
     "skill": "e2e-environment-preflight",
     "path": "plugins/sno-ai/sno-station-skills/skills/e2e-environment-preflight/SKILL.md"
   },
   {
-    "plugin": "sno-station-standalone",
+    "plugin": "sno-agent-skills",
     "skill": "e2e-red-triage",
     "path": "plugins/sno-ai/sno-station-skills/skills/e2e-red-triage/SKILL.md"
   },
   {
-    "plugin": "sno-station-standalone",
+    "plugin": "sno-agent-skills",
     "skill": "owner-intent-audit",
     "path": "plugins/sno-ai/sno-station-skills/skills/owner-intent-audit/SKILL.md"
   },
   {
-    "plugin": "sno-station-standalone",
+    "plugin": "sno-agent-skills",
     "skill": "python-coder",
     "path": "plugins/sno-ai/sno-station-skills/skills/python-coder/SKILL.md"
   },
   {
-    "plugin": "sno-station-standalone",
+    "plugin": "sno-agent-skills",
     "skill": "rust-coder",
     "path": "plugins/sno-ai/sno-station-skills/skills/rust-coder/SKILL.md"
   },
   {
-    "plugin": "sno-station-standalone",
+    "plugin": "sno-agent-skills",
     "skill": "ts-coder",
     "path": "plugins/sno-ai/sno-station-skills/skills/ts-coder/SKILL.md"
   },
   {
-    "plugin": "sno-station-standalone",
+    "plugin": "sno-agent-skills",
     "skill": "first-principles-review",
     "path": "plugins/sno-ai/sno-station-skills/skills/first-principles-review/SKILL.md"
   },
   {
-    "plugin": "sno-station-standalone",
+    "plugin": "sno-agent-skills",
     "skill": "test-writer",
     "path": "plugins/sno-ai/sno-station-skills/skills/test-writer/SKILL.md"
   },
   {
-    "plugin": "sno-station-standalone",
+    "plugin": "sno-agent-skills",
     "skill": "agentic-walkthrough",
     "path": "plugins/sno-ai/sno-station-skills/skills/agentic-walkthrough/SKILL.md"
   },
   {
-    "plugin": "sno-station-standalone",
+    "plugin": "sno-agent-skills",
     "skill": "shellscript-coder",
     "path": "plugins/sno-ai/sno-station-skills/skills/shellscript-coder/SKILL.md"
   },
@@ -12485,6 +12530,11 @@
     "path": "plugins/epicsagas/Velith/skills/loom/SKILL.md"
   },
   {
+    "plugin": "vibe-game-publishing",
+    "skill": "vibe-game-publishing",
+    "path": "plugins/LumioGames/vibe-game-publishing/skills/vibe-game-publishing/SKILL.md"
+  },
+  {
     "plugin": "vibe-gaming",
     "skill": "vibe-gaming",
     "path": "plugins/TripoGrowthLab/vibe-gaming-interactive-playbook/skills/vibe-gaming/SKILL.md"
@@ -13341,6 +13391,11 @@
   },
   {
     "plugin": "candor-finance",
+    "skill": "candor-life-decision",
+    "path": "plugins/candorsystems/candor-finance/skills/candor-life-decision/SKILL.md"
+  },
+  {
+    "plugin": "candor-finance",
     "skill": "candor-find-money",
     "path": "plugins/candorsystems/candor-finance/skills/candor-find-money/SKILL.md"
   },
@@ -13348,6 +13403,11 @@
     "plugin": "candor-finance",
     "skill": "candor-plan-a-goal",
     "path": "plugins/candorsystems/candor-finance/skills/candor-plan-a-goal/SKILL.md"
+  },
+  {
+    "plugin": "candor-finance",
+    "skill": "candor-equity-and-tax-planning",
+    "path": "plugins/candorsystems/candor-finance/skills/candor-equity-and-tax-planning/SKILL.md"
   },
   {
     "plugin": "candor-finance",
@@ -13366,8 +13426,18 @@
   },
   {
     "plugin": "candor-finance",
+    "skill": "candor-wealth-onboarding",
+    "path": "plugins/candorsystems/candor-finance/skills/candor-wealth-onboarding/SKILL.md"
+  },
+  {
+    "plugin": "candor-finance",
     "skill": "candor-weekly-check-in",
     "path": "plugins/candorsystems/candor-finance/skills/candor-weekly-check-in/SKILL.md"
+  },
+  {
+    "plugin": "candor-finance",
+    "skill": "candor-market-drawdown",
+    "path": "plugins/candorsystems/candor-finance/skills/candor-market-drawdown/SKILL.md"
   },
   {
     "plugin": "candor-finance",
@@ -13376,8 +13446,18 @@
   },
   {
     "plugin": "candor-finance",
+    "skill": "candor-tax-loss-harvesting",
+    "path": "plugins/candorsystems/candor-finance/skills/candor-tax-loss-harvesting/SKILL.md"
+  },
+  {
+    "plugin": "candor-finance",
     "skill": "candor-finance",
     "path": "plugins/candorsystems/candor-finance/skills/candor-finance/SKILL.md"
+  },
+  {
+    "plugin": "candor-finance",
+    "skill": "candor-wealth-review",
+    "path": "plugins/candorsystems/candor-finance/skills/candor-wealth-review/SKILL.md"
   },
   {
     "plugin": "candor-finance",
@@ -13873,6 +13953,11 @@
     "plugin": "claude-math",
     "skill": "math-unicode",
     "path": "plugins/vladimirrott/claude-math/skills/math-unicode/SKILL.md"
+  },
+  {
+    "plugin": "clawguard",
+    "skill": "clawguard",
+    "path": "plugins/ApatheticMioz/clawguard/skills/clawguard/SKILL.md"
   },
   {
     "plugin": "clera",
@@ -14623,6 +14708,11 @@
     "plugin": "court-rules",
     "skill": "court-rules",
     "path": "plugins/foklepoint/court-rules-codex-plugin/skills/court-rules/SKILL.md"
+  },
+  {
+    "plugin": "creditable",
+    "skill": "creditable",
+    "path": "plugins/FlicLabs/creditable-mcp/skills/creditable/SKILL.md"
   },
   {
     "plugin": "damnpdfs",
@@ -16090,6 +16180,11 @@
     "path": "plugins/dodopayments/dodo-agent-plugin/skills/usage-based-billing/SKILL.md"
   },
   {
+    "plugin": "domainsense",
+    "skill": "domainsense",
+    "path": "plugins/FlicLabs/domainsense-mcp/skills/domainsense/SKILL.md"
+  },
+  {
     "plugin": "droplinked-codex-plugin",
     "skill": "droplinked",
     "path": "plugins/droplinked/droplinked-codex-plugin/skills/droplinked/SKILL.md"
@@ -17198,16 +17293,6 @@
     "plugin": "feishu2codex",
     "skill": "lark-note",
     "path": "plugins/zlsbksdxl/codex-lark/skills/lark-note/SKILL.md"
-  },
-  {
-    "plugin": "feraterra",
-    "skill": "quant-execution-skill",
-    "path": "plugins/FeraTerra/quant-execution-skill/SKILL.md"
-  },
-  {
-    "plugin": "feraterra",
-    "skill": "orderbook-backtest-auditor",
-    "path": "plugins/FeraTerra/quant-execution-skill/skills/orderbook-backtest-auditor/SKILL.md"
   },
   {
     "plugin": "fetchproof",
@@ -19786,6 +19871,11 @@
   },
   {
     "plugin": "questionpunk",
+    "skill": "test-build",
+    "path": "plugins/questionpunk/codex-plugin/skills/test-build/SKILL.md"
+  },
+  {
+    "plugin": "questionpunk",
     "skill": "manage-study",
     "path": "plugins/questionpunk/codex-plugin/skills/manage-study/SKILL.md"
   },
@@ -20635,6 +20725,11 @@
     "path": "plugins/serply-inc/skills/codex/skills/serply-mcp/SKILL.md"
   },
   {
+    "plugin": "setsuzei",
+    "skill": "setsuzei",
+    "path": "plugins/ozko00/setsuzei/skills/setsuzei/SKILL.md"
+  },
+  {
     "plugin": "sfxmint",
     "skill": "sfxmint",
     "path": "plugins/flreey/sfxmint-mcp/skills/sfxmint/SKILL.md"
@@ -21258,6 +21353,86 @@
     "plugin": "task-scheduler",
     "skill": "task-planner",
     "path": "plugins/6Delta9/task-scheduler-codex-plugin/skills/task-planner/SKILL.md"
+  },
+  {
+    "plugin": "taskade",
+    "skill": "taskade-build-agent",
+    "path": "plugins/taskade/mcp/skills/taskade-build-agent/SKILL.md"
+  },
+  {
+    "plugin": "taskade",
+    "skill": "taskade-report",
+    "path": "plugins/taskade/mcp/skills/taskade-report/SKILL.md"
+  },
+  {
+    "plugin": "taskade",
+    "skill": "taskade-build-app",
+    "path": "plugins/taskade/mcp/skills/taskade-build-app/SKILL.md"
+  },
+  {
+    "plugin": "taskade",
+    "skill": "taskade-launch-app",
+    "path": "plugins/taskade/mcp/skills/taskade-launch-app/SKILL.md"
+  },
+  {
+    "plugin": "taskade",
+    "skill": "taskade-markdown",
+    "path": "plugins/taskade/mcp/skills/taskade-markdown/SKILL.md"
+  },
+  {
+    "plugin": "taskade",
+    "skill": "taskade",
+    "path": "plugins/taskade/mcp/skills/taskade/SKILL.md"
+  },
+  {
+    "plugin": "taskade",
+    "skill": "taskade-publish-app",
+    "path": "plugins/taskade/mcp/skills/taskade-publish-app/SKILL.md"
+  },
+  {
+    "plugin": "taskade",
+    "skill": "taskade-clone-kit",
+    "path": "plugins/taskade/mcp/skills/taskade-clone-kit/SKILL.md"
+  },
+  {
+    "plugin": "taskade",
+    "skill": "taskade-spreadsheet-to-app",
+    "path": "plugins/taskade/mcp/skills/taskade-spreadsheet-to-app/SKILL.md"
+  },
+  {
+    "plugin": "taskade",
+    "skill": "taskade-know-my-business",
+    "path": "plugins/taskade/mcp/skills/taskade-know-my-business/SKILL.md"
+  },
+  {
+    "plugin": "taskade",
+    "skill": "taskade-fix-flows",
+    "path": "plugins/taskade/mcp/skills/taskade-fix-flows/SKILL.md"
+  },
+  {
+    "plugin": "taskade",
+    "skill": "taskade-repo-to-project",
+    "path": "plugins/taskade/mcp/skills/taskade-repo-to-project/SKILL.md"
+  },
+  {
+    "plugin": "taskade",
+    "skill": "taskade-fix-first-screen",
+    "path": "plugins/taskade/mcp/skills/taskade-fix-first-screen/SKILL.md"
+  },
+  {
+    "plugin": "taskade",
+    "skill": "taskade-secure-app",
+    "path": "plugins/taskade/mcp/skills/taskade-secure-app/SKILL.md"
+  },
+  {
+    "plugin": "taskade",
+    "skill": "taskade-fix-app",
+    "path": "plugins/taskade/mcp/skills/taskade-fix-app/SKILL.md"
+  },
+  {
+    "plugin": "taskade",
+    "skill": "taskade-check-app",
+    "path": "plugins/taskade/mcp/skills/taskade-check-app/SKILL.md"
   },
   {
     "plugin": "taskhold",

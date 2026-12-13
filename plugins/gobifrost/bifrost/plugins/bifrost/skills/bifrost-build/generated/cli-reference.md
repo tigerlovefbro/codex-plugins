@@ -2256,6 +2256,218 @@ Options:
   --help        Show this message and exit.
 ```
 
+## `reports`
+
+```
+Usage: reports [OPTIONS] COMMAND [ARGS]...
+
+  Explore on-demand usage, storage, and workflow reporting.
+
+Options:
+  --json  Emit JSON instead of human-readable output.
+  --help  Show this message and exit.
+
+Commands:
+  activity
+  ai
+  overview
+  reconciliation
+  storage
+  workflows
+```
+
+### `reports activity`
+
+```
+Usage: reports activity [OPTIONS]
+
+Options:
+  --start-date TEXT
+  --end-date TEXT
+  --org-id TEXT
+  --source [all|executions|chat|agents]
+  --group-by TEXT                 Comma-separated grouping dimensions.
+  --resource-id TEXT
+  --resource-type TEXT
+  --kind [tables|knowledge|files|archives|database]
+  --coverage [observed|unknown]
+  --solution-id TEXT
+  --model TEXT
+  --provider TEXT
+  --agent-id TEXT
+  --workflow-id TEXT
+  --workflow TEXT
+  --initiator-id TEXT
+  --status TEXT
+  --sort TEXT
+  --inactive-days INTEGER RANGE   [1<=x<=366]
+  --include-unknown
+  --page INTEGER RANGE            [x>=1]
+  --page-size INTEGER RANGE       [1<=x<=100]
+  --json                          Emit JSON instead of human-readable output.
+  --help                          Show this message and exit.
+```
+
+### `reports ai`
+
+```
+Usage: reports ai [OPTIONS]
+
+Options:
+  --start-date TEXT
+  --end-date TEXT
+  --org-id TEXT
+  --source [all|executions|chat|agents]
+  --group-by TEXT                 Comma-separated grouping dimensions.
+  --resource-id TEXT
+  --resource-type TEXT
+  --kind [tables|knowledge|files|archives|database]
+  --coverage [observed|unknown]
+  --solution-id TEXT
+  --model TEXT
+  --provider TEXT
+  --agent-id TEXT
+  --workflow-id TEXT
+  --workflow TEXT
+  --initiator-id TEXT
+  --status TEXT
+  --sort TEXT
+  --inactive-days INTEGER RANGE   [1<=x<=366]
+  --include-unknown
+  --page INTEGER RANGE            [x>=1]
+  --page-size INTEGER RANGE       [1<=x<=100]
+  --json                          Emit JSON instead of human-readable output.
+  --help                          Show this message and exit.
+```
+
+### `reports overview`
+
+```
+Usage: reports overview [OPTIONS]
+
+Options:
+  --start-date TEXT
+  --end-date TEXT
+  --org-id TEXT
+  --source [all|executions|chat|agents]
+  --group-by TEXT                 Comma-separated grouping dimensions.
+  --resource-id TEXT
+  --resource-type TEXT
+  --kind [tables|knowledge|files|archives|database]
+  --coverage [observed|unknown]
+  --solution-id TEXT
+  --model TEXT
+  --provider TEXT
+  --agent-id TEXT
+  --workflow-id TEXT
+  --workflow TEXT
+  --initiator-id TEXT
+  --status TEXT
+  --sort TEXT
+  --inactive-days INTEGER RANGE   [1<=x<=366]
+  --include-unknown
+  --page INTEGER RANGE            [x>=1]
+  --page-size INTEGER RANGE       [1<=x<=100]
+  --json                          Emit JSON instead of human-readable output.
+  --help                          Show this message and exit.
+```
+
+### `reports reconciliation`
+
+```
+Usage: reports reconciliation [OPTIONS]
+
+Options:
+  --start-date TEXT
+  --end-date TEXT
+  --org-id TEXT
+  --source [all|executions|chat|agents]
+  --group-by TEXT                 Comma-separated grouping dimensions.
+  --resource-id TEXT
+  --resource-type TEXT
+  --kind [tables|knowledge|files|archives|database]
+  --coverage [observed|unknown]
+  --solution-id TEXT
+  --model TEXT
+  --provider TEXT
+  --agent-id TEXT
+  --workflow-id TEXT
+  --workflow TEXT
+  --initiator-id TEXT
+  --status TEXT
+  --sort TEXT
+  --inactive-days INTEGER RANGE   [1<=x<=366]
+  --include-unknown
+  --page INTEGER RANGE            [x>=1]
+  --page-size INTEGER RANGE       [1<=x<=100]
+  --json                          Emit JSON instead of human-readable output.
+  --help                          Show this message and exit.
+```
+
+### `reports storage`
+
+```
+Usage: reports storage [OPTIONS]
+
+Options:
+  --start-date TEXT
+  --end-date TEXT
+  --org-id TEXT
+  --source [all|executions|chat|agents]
+  --group-by TEXT                 Comma-separated grouping dimensions.
+  --resource-id TEXT
+  --resource-type TEXT
+  --kind [tables|knowledge|files|archives|database]
+  --coverage [observed|unknown]
+  --solution-id TEXT
+  --model TEXT
+  --provider TEXT
+  --agent-id TEXT
+  --workflow-id TEXT
+  --workflow TEXT
+  --initiator-id TEXT
+  --status TEXT
+  --sort TEXT
+  --inactive-days INTEGER RANGE   [1<=x<=366]
+  --include-unknown
+  --page INTEGER RANGE            [x>=1]
+  --page-size INTEGER RANGE       [1<=x<=100]
+  --json                          Emit JSON instead of human-readable output.
+  --help                          Show this message and exit.
+```
+
+### `reports workflows`
+
+```
+Usage: reports workflows [OPTIONS]
+
+Options:
+  --start-date TEXT
+  --end-date TEXT
+  --org-id TEXT
+  --source [all|executions|chat|agents]
+  --group-by TEXT                 Comma-separated grouping dimensions.
+  --resource-id TEXT
+  --resource-type TEXT
+  --kind [tables|knowledge|files|archives|database]
+  --coverage [observed|unknown]
+  --solution-id TEXT
+  --model TEXT
+  --provider TEXT
+  --agent-id TEXT
+  --workflow-id TEXT
+  --workflow TEXT
+  --initiator-id TEXT
+  --status TEXT
+  --sort TEXT
+  --inactive-days INTEGER RANGE   [1<=x<=366]
+  --include-unknown
+  --page INTEGER RANGE            [x>=1]
+  --page-size INTEGER RANGE       [1<=x<=100]
+  --json                          Emit JSON instead of human-readable output.
+  --help                          Show this message and exit.
+```
+
 ## `requirements`
 
 ```
@@ -2328,10 +2540,26 @@ Options:
   --help  Show this message and exit.
 
 Commands:
+  export   Download archived workflow payloads as a private gzip JSONL file.
   preview  Show what a retention run would do now, without changing...
   run      Run retention now: delete expired runs and events, or archive...
   set      Change a retention window.
   show     Show the retention windows, what the oldest data is, and the...
+```
+
+### `retention export`
+
+```
+Usage: retention export [OPTIONS]
+
+  Download archived workflow payloads as a private gzip JSONL file.
+
+Options:
+  --start-date TEXT  First UTC completion date, YYYY-MM-DD.  [required]
+  --end-date TEXT    Last UTC completion date, YYYY-MM-DD.  [required]
+  --output FILE      [required]
+  --json             Emit JSON instead of human-readable output.
+  --help             Show this message and exit.
 ```
 
 ### `retention preview`
@@ -2372,7 +2600,7 @@ Options:
 
 Commands:
   audit  Set the audit database window, the archive window, or both.
-  runs   Set how long finished runs and their events are kept.
+  runs   Set run history and archived-payload retention.
 ```
 
 #### `retention set audit`
@@ -2402,17 +2630,28 @@ Options:
 ```
 Usage: retention set runs [OPTIONS]
 
-  Set how long finished runs and their events are kept.
+  Set run history and archived-payload retention.
 
   Examples:
     bifrost retention set runs --days 60
     bifrost retention set runs --forever
+    bifrost retention set runs --payload-days 7
+    bifrost retention set runs --archive-days forever
 
 Options:
-  --days INTEGER  Keep finished runs and events this many days (30 to 3650).
-  --forever       Keep finished runs and events forever.
-  --json          Emit JSON instead of human-readable output.
-  --help          Show this message and exit.
+  --days INTEGER               Keep finished runs and events this many days
+                               (30 to 3650).
+  --forever                    Keep finished runs and events forever.
+  --payload-days INTEGER       Archive completed run payloads after this many
+                               days.
+  --disable-payload-archive    Keep completed run payloads in the database
+                               until the run is deleted.
+  --archive-days DAYS|FOREVER  Keep archived run payloads this many days, or
+                               'forever'.
+  --archive-follow-retention   Expire archived payloads when their run
+                               retention window ends.
+  --json                       Emit JSON instead of human-readable output.
+  --help                       Show this message and exit.
 ```
 
 ### `retention show`
