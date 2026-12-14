@@ -1,39 +1,42 @@
 # aops
 
-**Automatically route coding tasks across multiple AI providers, models, and accounts.**
+**aops routes coding tasks across accounts and models in Codex, Claude Code and Antigravity.** If a Codex or Claude Code account hits its limit, the next available worker can continue from a saved progress note.
 
-Give aops a brief and a working directory. It chooses an available login for the task, passes progress to the next eligible CLI when a worker stops, and records each attempt.
+[Install aops](#install-aops) · [Try the offline demo](#try-the-offline-demo) · [Explore a handoff in your browser](https://kapilnchauhan77.github.io/aops/) · [Compare retry limits](https://kapilnchauhan77.github.io/aops/friction.html#retry) · [Compare costs](#compare-costs)
 
-**[Explore a handoff in your browser](https://kapilnchauhan77.github.io/aops/)** · See what the next worker received after a quota limit, an expired login, or a timeout. These recordings use the real router and mock accounts.
 
-[Run the experiment in Google Colab](https://colab.research.google.com/github/kapilnchauhan77/aops/blob/main/examples/agent-handoff.ipynb) or [read the notebook on GitHub](examples/agent-handoff.ipynb). Compare a quota failure with and without a task key, then resume a timed-out task. The notebook uses mock workers and needs no API keys.
+- After setup, **[aops selects tools automatically](#use-the-optional-tools)**. A frontend edit can trigger browser checks at phone and desktop widths. The 11 commands include nine adapters plus `aops tools 100x` and `aops tools verify`.
+- **[Kapil UI](#kapil-ui)** applies your locally saved project preferences to frontend builds and UI checks.
+- For **[independent review](#automatic-software-review)**, a second CLI checks changes against your brief in read-only mode. The Prashanth format ranks findings by severity and explains each problem, its impact and the fix. The builder can make up to two repairs.
+- After setup, **[100x](#verify-software-changes-with-100x)** checks evidence for changed source files on frontend builds, backend builds and UI checks. An [acceptance file](#check-a-release-against-the-brief) ties your brief to the properties and user journey that must pass before aops reports release readiness.
 
-| Goal | What aops does | What you control |
-| --- | --- | --- |
-| Keep work moving | Spreads concurrent runs across available accounts and skips those in cooldown. | Which accounts can run and how many tasks each can handle. |
-| Resume interrupted work | [Continue a Claude conversation](#continue-a-claude-code-conversation) or pass a progress note to the next worker. [Save failed runs automatically](#save-progress-automatically-on-failed-writes) for selected write tasks. | Which tasks to retain and which Claude sessions can share notes. |
-| Catch mistakes | Excludes the builder from review and requires an explicit verdict. [Check batch results for missing IDs](#check-one-decision-per-id). | The acceptance criteria, tests, and changes the reviewer sees. |
-| Limit retry time | [Compare retry limits](https://kapilnchauhan77.github.io/aops/friction.html#retry) to see which failures and recoveries it would skip. | How much time to allow for failed attempts before stopping retries. |
-| Track costs | [Compare failed time and list prices by model](#compare-costs) or [explore a sample failure report](https://kapilnchauhan77.github.io/aops/friction.html). | Which models to try first and where to reduce repeat work. |
+**[v0.15.0 results at `1dfae52`](https://github.com/kapilnchauhan77/aops/tree/1dfae52af085e9330f40232af9e51fe6d434ce1d/verify)** · All **86 verification checks** passed. A separate run passed **120 tests**. Of the 86 checks, 85 used samples and one covered all 64 combinations of the [release decision’s six inputs](https://github.com/kapilnchauhan77/aops/blob/1dfae52af085e9330f40232af9e51fe6d434ce1d/tests/test_shipment.py#L28-L35).
 
-[Install aops](#install-aops) · [Try the offline demo](#try-the-offline-demo) · [Codex plugin](#codex-plugin) · [Claude Code plugin](#claude-code-plugin) · [Configure accounts](#configure-accounts) · [Resume work](#resume-after-an-account-switch) · [Review a change](#review-a-change) · [Find repeated failures](#find-repeated-failures) · [Compare costs](#compare-costs)
-
-## Install aops
-
-Use Python 3.10+ on macOS, Linux or WSL. If you have Git and [uv](https://docs.astral.sh/uv/), install the current main branch in an isolated environment. For a published build, use the [latest release](https://github.com/kapilnchauhan77/aops/releases/latest).
-
-```sh
-uv tool install git+https://github.com/kapilnchauhan77/aops.git@main
-aops init
-```
-
-If your shell cannot find `aops`, add the executable directory printed by uv to your `PATH`. You can also use the [standalone Python script](https://github.com/kapilnchauhan77/aops/releases/latest/download/aops). Verify it against the [release checksums](https://github.com/kapilnchauhan77/aops/releases/latest), make it executable and put it on your `PATH`.
-
-`aops init` creates two configuration files in `~/.agent-ops`. It leaves an existing pair alone and stops if one file is missing. Both providers and automatic discovery start disabled. [Choose your CLIs](#configure-accounts) when you're ready.
+In a live test on a sample page, Codex changed a contact link’s label. Design and browser checks ran before and after the edit. Claude Code approved the change. With no acceptance file, `shipment.ready` stayed `false`. Antigravity tests used simulated responses because a quota limit blocked the live run.
 
 ## Try the offline demo
 
-You need Bash and Python 3.10+ on macOS, Linux, or WSL. The router uses the Python standard library. Once you have the checkout, the demo runs offline without API keys or agent subscriptions.
+With Git and [uv](https://docs.astral.sh/uv/) on macOS, Linux or WSL, run this command. The first download needs internet access. The demo itself runs offline without API keys or provider accounts.
+
+```sh
+uvx --isolated --from git+https://github.com/kapilnchauhan77/aops.git@main aops demo
+```
+
+If `aops --help` lists `demo`, run `aops demo` directly, even before `aops init`. Older installations such as v0.14.0 lack this command. Use the `uvx` command above to try it without replacing your installation.
+
+```text
+aops demo uses two simulated local accounts.
+Task: Add 8, 13, and 5.
+Alpha saved 8 + 13 = 21, then hit its quota.
+Beta verified the subtotal and finished with 21 + 5 = 26.
+```
+
+The demo runs the real router in a temporary directory. Alpha saves a subtotal and a unique marker in its note. Beta has to return that marker with the correct total. If the note goes missing, the demo reports an error.
+
+<details>
+<summary>Run more offline examples from a Git checkout</summary>
+
+These examples need Bash and Python 3.10+ on macOS, Linux, or WSL. Once you have the checkout, the scripts run offline without API keys or agent subscriptions. The router uses the Python standard library.
 
 ```sh
 git clone https://github.com/kapilnchauhan77/aops.git
@@ -61,10 +64,9 @@ Run 3 with --retry-budget 0
   Stopped after one failure. No call to beta-one.
 ```
 
-**Why did the second run take one fewer attempt?** The first login hit its quota, so aops skipped it during cooldown. A missing tool calls for a different response. When the second login reports `CANNOT`, aops passes the task and the reason to the next CLI.
+On the second run, aops skips the login that hit its quota because it is still in cooldown. When a worker reports `CANNOT` because a tool is missing, aops passes the task and the reason to the next CLI.
 
-<details>
-<summary>Try a single handoff and watch the terminal recording</summary>
+For a shorter example, run the two-worker demo.
 
 ```sh
 bash examples/demo.sh
@@ -82,17 +84,47 @@ The demo runs the real router with two local mock operators. The first deliberat
 
 [Watch the 52-second walkthrough](https://youtu.be/xWbYDPRttZw) · [Download the demos](https://github.com/kapilnchauhan77/aops/releases/tag/v0.1.0)
 
+To reproduce the [browser examples](https://kapilnchauhan77.github.io/aops/), run `python3 examples/handoff.py` from this checkout. Add `--check` to compare all three runs with the published data.
+
 </details>
 
-To reproduce the [browser examples](https://kapilnchauhan77.github.io/aops/), run `python3 examples/handoff.py` from this checkout. Add `--check` to compare all three runs with the published data.
+[Run the experiment in Google Colab](https://colab.research.google.com/github/kapilnchauhan77/aops/blob/main/examples/agent-handoff.ipynb) or [read the notebook on GitHub](examples/agent-handoff.ipynb). Compare a quota failure with and without a task key, then resume a timed-out task. The notebook uses mock workers and needs no API keys.
+
+| Goal | What aops does | What you control |
+| --- | --- | --- |
+| Keep work moving | Spreads concurrent runs across available accounts and skips those in cooldown. | Which accounts can run and how many tasks each can handle. |
+| Resume interrupted work | [Continue a Claude conversation](#continue-a-claude-code-conversation) or pass a progress note to the next worker. [Save failed runs automatically](#save-progress-automatically-on-failed-writes) for selected write tasks. | Which tasks to retain and [which checkpoint to inspect](#find-a-checkpoint-after-losing-the-key). |
+| Catch mistakes | A different operator reviews software changes and checks up to two repairs. [See how automatic review works](#automatic-software-review). [Check batch results for missing IDs](#check-one-decision-per-id). | The acceptance criteria, tests, and changes the reviewer sees. |
+| Limit retry time | [Compare retry limits](https://kapilnchauhan77.github.io/aops/friction.html#retry) to see which failures and recoveries it would skip. | How much time to allow for failed attempts before stopping retries. |
+| Track costs | [Compare failed time and list prices by model](#compare-costs) or [explore a sample failure report](https://kapilnchauhan77.github.io/aops/friction.html). | Which models to try first and where to reduce repeat work. |
+
+[Install aops](#install-aops) · [Try the offline demo](#try-the-offline-demo) · [Codex plugin](#codex-plugin) · [Claude Code plugin](#claude-code-plugin) · [Configure accounts](#configure-accounts) · [Resume work](#resume-after-an-account-switch) · [Review a change](#review-a-change) · [Find repeated failures](#find-repeated-failures) · [Compare costs](#compare-costs)
+
+## Install aops
+
+To install aops on macOS, Linux or WSL, use Python 3.10+. With Git and uv, you can install the current main branch in an isolated environment. For a published build, use the [latest release](https://github.com/kapilnchauhan77/aops/releases/latest).
+
+```sh
+uv tool install git+https://github.com/kapilnchauhan77/aops.git@main
+```
+
+If your shell cannot find `aops`, add the executable directory printed by uv to your `PATH`. You can also use the [standalone Python script](https://github.com/kapilnchauhan77/aops/releases/latest/download/aops). Verify it against the [release checksums](https://github.com/kapilnchauhan77/aops/releases/latest), make it executable and put it on your `PATH`.
+
+To route tasks to real provider CLIs, initialize aops.
+
+```sh
+aops init
+```
+
+This creates two configuration files in `~/.agent-ops`. It leaves an existing pair alone and stops if one file is missing. Both providers and automatic discovery start disabled. [Choose your CLIs](#configure-accounts) when you're ready.
 
 ## Configure accounts
 
 An **operator** is a CLI such as Codex or Claude Code. An **account** selects a login for that CLI. A **route** lists the operators and models to try for a task type.
 
-If you cloned the repository for the demo, run `export PATH="$PWD/bin:$PATH"` from the checkout root and then `aops init`. Skip this step if you already installed and initialized aops.
+For real provider routing, sign in to the provider CLIs you want to use. If you run aops from a Git checkout, run `export PATH="$PWD/bin:$PATH"` from the checkout root. Run `aops init` if you have yet to initialize aops.
 
-Sign in to the CLIs you want to use. Run only the enable commands for those CLIs, then check your setup.
+Enable only the CLIs you want to use, then check your setup.
 
 ```sh
 aops operator enable codex
@@ -107,7 +139,7 @@ aops account add codex work --env "CODEX_HOME=$HOME/.codex-work"
 aops accounts
 ```
 
-This adds a profile alongside the default login. For Claude Code, use `CLAUDE_CONFIG_DIR`. Only pool accounts authorized for the same work. If two profiles share a login, give them the same `account_key` under that operator in `operators.yaml` so they share a concurrency limit and cooldown.
+This adds a named CLI profile alongside the default login. For Claude Code, use `CLAUDE_CONFIG_DIR`. Selecting a CLI profile in aops does not switch your desktop app login. Only pool accounts authorized for the same work. If two profiles share a login, give them the same `account_key` under that operator in `operators.yaml` so they share a concurrency limit and cooldown.
 
 <details>
 <summary>Use a separate configuration or change discovery settings</summary>
@@ -149,7 +181,126 @@ Run `aops accounts` to see when each login becomes eligible again. If two profil
 
 For example, suppose Antigravity reports that an individual quota resets in 48 hours. A 30-minute cooldown would send more work to the same login too early. With aops 0.11.0 or later, the router waits at least 48 hours before picking that login automatically. Other eligible logins can take the task immediately. `--max-wait` still limits how long your command waits for capacity.
 
-This applies to the `antigravity` operator when it exits with code 3 and provides one recognized `AGY_ERROR` record for an individual quota with a reset within seven days. aops keeps the longer of that delay and your configured cooldown. Unrecognized notices use the configured wait. An explicit `--account` on a regular run can override the cooldown on its first attempt.
+For Antigravity, aops uses the reset from one recognized `AGY_ERROR` record for an individual quota when the CLI exits with code 3 and the reset is within seven days.
+
+On `main` after v0.14.3, aops reads Claude Code’s reset time from a single JSON quota error with status 429. It uses the time zone in the notice. A five-hour limit can reset overnight. For a weekly limit without a date, the time must still be ahead on the same local day. An individual spend limit requires a date. Dated resets must be within seven days.
+
+aops keeps the longer of the provider's wait and your configured cooldown. If the notice is unrecognized or the time is ambiguous, aops uses the configured wait. An explicit `--account` on a regular run can override the cooldown on its first attempt.
+
+### When Claude Code asks you to sign in again
+
+On `main` after v0.14.3, `aops accounts` shows `sign in again` when Claude Code returns a specific JSON error saying the login has expired and cannot be renewed. For regular runs, reviews and live health checks, aops pauses automatic retries on that profile for six hours or your configured cooldown, whichever is longer. Other eligible profiles can still take work. Follow-ups with `--claude-session` keep their existing authentication rules.
+
+The timer controls when aops tries again. To restore access sooner, sign in to the affected profile. Replace `PROFILE` with its name and run `aops health --operator claude --account PROFILE`. This makes a small model call that may cost money. A successful live check of that profile clears the pause early, even during a check of all profiles. `aops health --quick` checks the CLI installation without calling a model or clearing the pause.
+
+## Use the optional tools
+
+The Git checkout and Python package include nine tool adapters. Install the dependencies once in your AOPS home. Copying just `bin/aops` gives you the router, Kapil UI and the 100x commands. Use the full installation for these nine tools.
+
+```sh
+aops tools list
+aops tools setup
+aops tools doctor
+```
+
+Setup downloads pinned source files, Python wheels and npm packages. Use Git, Node with npm, and preferably uv with Python 3.12. Impeccable must be on your PATH or in its version 0.1.46 cache. Install FFmpeg and Chrome for video exports. You can install a subset with `aops tools setup review webtest` or select the groups `python`, `native`, `npm`, `playwright` and `design`. Run the doctor to check local prerequisites. The separate 100x installation is below.
+
+| Command | Use |
+| --- | --- |
+| `aops tools design index.html` | Check the design and copy with Impeccable and Taste Skill. |
+| `aops tools ui index.html` | Run Playwright and axe-core at phone, tablet and desktop widths. |
+| `aops tools webtest` | Read the webapp testing guide. |
+| `aops tools leads saved.html` | Extract unverified public contacts from saved pages with Scrapling. |
+| `aops tools read file.pdf` | Convert a local document with MarkItDown. |
+| `aops tools docs /microsoft/playwright "Locate by role"` | Send a public library question to Context7. |
+| `aops tools review race` | Read a gstack checklist. Use `aops review --gstack race` to select a topic during a review. |
+| `aops tools logs build.log` | Preview a log with Headroom. Check the original for omitted lines. |
+| `aops tools video lint clip` | Lint a trusted HyperFrames composition. Rendering executes project code and requires an explicit request and a new destination. |
+
+After toolkit setup, `aops run` selects relevant tools before dispatch across operators. It checks changed HTML again after a write. Inspect `tools` in the JSON response for runs, findings and errors. Reviewers get checklists and supplied evidence. For private tasks, use a trusted operator and scope the workspace to the files it can read. An explicit website check can visit the target. Context7 receives a fixed library query when you name Context7 or enable `AOPS_AUTO_DOCS=1`. Use `offline` for local checks or `AOPS_NO_TOOLS=1` to skip automatic tools.
+
+### Kapil UI
+
+`frontend-build` and `ui-check` include the [design skill](skills/kapil-ui/SKILL.md) and matching local preferences. Your brief and fixed design requirements take priority. The parent session records explicit choices. Project settings override parent folders and global defaults. The selected rules go to the chosen operator, so keep client details, secrets and personal data out of them.
+
+```sh
+aops kapil-ui set typography.headings "Use the existing sans serif" --project "$PWD"
+aops kapil-ui show --project "$PWD"
+aops kapil-ui forget typography.headings --project "$PWD"
+```
+
+Omit `--project` only for reusable preferences. AOPS stores the rules in `$AOPS_HOME/kapil-ui.json`. Raw runs and independent reviews skip the design context.
+
+## Verify software changes with 100x
+
+Install [100x Engineer 0.1.8](https://github.com/DeadInternetStudios/100x-engineer-skill/tree/89e387a65fa761db1b628a713d07af676313531a) once per AOPS home. Setup needs Git and Node 22.13 or later. It fetches the pinned revision and installs all 13 skills under `$AOPS_HOME/tools`. It leaves shell profiles and provider settings alone. For an offline install, append `--from-checkout /path/to/100x-engineer-skill` to the setup command.
+
+```sh
+aops tools 100x setup
+aops tools 100x doctor
+aops tools 100x modes
+aops tools 100x verification
+```
+
+After setup, `frontend-build`, `backend-build` and `ui-check` use 100x across operators. Before dispatch, aops reads the project ledger and checks coverage for named source files. The worker gets the verification procedure and a local `100x` command. For code reviews, the reviewer sees criteria and uses only the supplied evidence. Other task types skip 100x.
+
+For write tasks, aops compares source files under the working directory before and after the run, including earlier attempts resumed from a checkpoint. For resumable writes, the private checkpoint keeps the initial source paths and file metadata until the worker finishes. This inventory stays out of prompts and checkpoint display. A changed file or an existing source file named in the brief needs current evidence, even in a follow-up that only edits checks. If an older checkpoint has no baseline, review its earlier edits manually. A waiver for code without logic flags the change for human review. The check skips hidden paths, dependencies, output folders at project and package roots, and conventional test folders. Read the `tools` entries in the JSON result for affected files, waivers, hand-written failure records and engine warnings.
+
+If the operator finishes with missing, stale, broken or waived evidence on a changed file, aops exits 4 with `outcome: verification_required`. The answer remains in `operator_answer`. Inspect the changes before doing anything else. Repeating the task could repeat an external action.
+
+```sh
+aops tools verify cover src/price.js
+aops tools verify status
+aops tools verify gaps
+aops tools 100x proof src/price.js
+```
+
+The automatic check reads the ledger, file hashes and recorded failures. It never executes commands from the project ledger. Inspect commands and scripts before running them. Use `aops tools verify add`, `run`, `mutate` and `sync` to check the actual implementation and document a seeded failure. The [verification guide](https://github.com/DeadInternetStudios/100x-engineer-skill/blob/89e387a65fa761db1b628a713d07af676313531a/docs/verification.md) explains the model and its limits. A passing ledger covers only the properties and inputs tested.
+
+Use `no verification` as a separate instruction in the brief or `100x-mockup` for one exception. The project and global `verify.enabled` settings apply. Raw runs, explicit no-tools briefs and `AOPS_NO_TOOLS=1` skip automatic checks. Use `aops tools 100x skill NAME` to read any installed skill. Run `aops tools 100x browsers` separately if you need screenshots.
+
+### Check a release against the brief
+
+A successful build can still have `shipment.ready` set to `false`. For a release, give AOPS a trusted acceptance file before the build. Keep it outside the workspace. Bind it to the UTF-8 task text with a SHA-256 digest, using LF line endings. Each property must match a 100x ledger entry and a named exhaustive check in its version 2 model report. The ledger entry must cover the report and the implementation it checks. The journey entry must cover all listed files with a separate command. Include a trusted SHA-256 hash for each test script in the plan. The ledger must cover each script and use the exact command `node verify/NAME.mjs`. Review the implementation, the tests and their imports before running them.
+
+```json
+{
+  "task_sha256": "<SHA-256 of the brief>",
+  "files": ["orders.mjs"],
+  "requirements": [
+    {
+      "id": "paid",
+      "property": "Only paid orders can ship.",
+      "script": "verify/model.mjs",
+      "sha256": "<SHA-256 of verify/model.mjs>",
+      "report": "verify/order.json",
+      "model": "order workflow, total 3",
+      "check": "inv:shipped-means-paid"
+    }
+  ],
+  "journey": {
+    "id": "buy",
+    "property": "A buyer can pay and receive the order.",
+    "script": "verify/buy.mjs",
+    "sha256": "<SHA-256 of verify/buy.mjs>"
+  }
+}
+```
+
+```sh
+aops run --task-type backend-build --prompt-file ../task.txt --acceptance-file ../acceptance.json --json
+aops ship-check --prompt-file ../task.txt --acceptance-file ../acceptance.json --json
+```
+
+The first command requires a completed build, independent approval, coverage of the reviewed files, current evidence, a passing customer journey and unchanged inputs. It exits 4 on incomplete verification and preserves the result. The second command checks the supplied evidence without calling a provider. It reports `evidence_ready` only. It cannot grant independent review approval.
+
+Both commands replay the approved scripts on a temporary copy of the listed files. Use Node with network permissions support, tested on Node 26. The runner allows reads within this copy and removes inherited environment settings. It runs no ledger shell commands. The model script must emit the matching JSON with `--json`. The journey script must finish successfully and report failures through assertions. The snapshot has a 16 MiB limit. Each script has 30 seconds. Use only trusted projects and isolated CI workers. Node permissions alone cannot contain hostile code.
+
+[The integration test](tests/test_shipment.py) uses the pinned 100x example to build a report, plant a defect and check a purchase. A model proves only its declared properties within its assumptions. The caller must review the model and confirm it represents the brief. The ledger and reports are local evidence without cryptographic signatures. Keep them in a trusted build environment. AOPS cannot prevent direct pushes or deployments outside its process.
+
+### Direct editor sessions
+
+With 100x installed, the [Claude Code and Codex plugin hooks](hooks/hooks.json) record relative source paths for direct editor tools. The stop hook asks the parent to complete missing proof and run an outstanding independent review once. The parent must act on the reminder. The hook itself makes no provider calls. Codex requires [review and trust](https://learn.chatgpt.com/docs/hooks) for new hooks. For [Antigravity](https://antigravity.google/docs/hooks/), merge the [hook example](examples/antigravity-100x.json) into the global hooks configuration with `aops` on the command path. Routed workers skip these reminders. Shell-only edits can bypass editor hooks, so use `aops run` for the full workspace check.
 
 ## Resume after an account switch
 
@@ -222,10 +373,21 @@ task_types:
         model: sonnet
 ```
 
-Run `aops validate`. Start the task as usual, keeping a copy of the brief. If a worker starts and the run fails, use the generated `checkpoint_key` from the JSON output or look it up with `aops checkpoint list` in the same directory.
+Run `aops validate`. Start the task as usual and keep the original brief. If the run fails after a worker starts, look for `checkpoint_key` in the JSON output.
+
+### Find a checkpoint after losing the key
+
+Your terminal closed during a long run. You still have `brief.txt`, but `aops checkpoint list` shows several keys. From the original workspace, run
 
 ```sh
-aops checkpoint list
+aops checkpoint find --task-type backend-build --prompt-file brief.txt --cwd "$PWD"
+```
+
+The command lists all unfinished runs that match the workspace, task type, configured access and brief. Keep the exact text, including the final newline. Use `--prompt-file -` to read it from standard input. The lookup works offline and never starts a worker.
+
+Inspect the matching keys before you choose one. A saved note can be stale. A run marked `running` might still be active. Check the files and any external actions before you retry.
+
+```sh
 # Replace the example value with the exact key from the failed run.
 key=auto-REPLACE_ME
 aops checkpoint show "$key"
@@ -234,9 +396,11 @@ aops run --task-type backend-build --task-key "$key" --resume \
   --prompt-file brief.txt --cwd "$PWD" --json
 ```
 
+For scripts, add `--json`. Each entry in `matches` contains `key`, `status`, `updated` and `has_note`. The lookup keeps note text private. It exits with `0` for matches, `1` for none or `2` for an input or scan error.
+
 Automatic checkpoints keep the worker's latest note if it wrote one, recent attempt history and a hash that identifies the brief and task settings. They skip Git path collection. Workers may include paths in their notes. A successful run clears its automatic checkpoint. Use your own `--task-key` to keep the record after success and collect Git path hints on failed writes.
 
-This setting is off by default. It does not apply to read tasks, raw prompts or reviews. Resuming still requires your action. A saved note can be stale, so verify completed work before repeating a step.
+Automatic checkpoints are off by default. They skip read tasks, raw prompts and reviews.
 
 ### Check how old a note is
 
@@ -320,17 +484,47 @@ Keyed records live under `$AOPS_HOME/checkpoints/`. They store selected progress
 | Claude cannot reach its API | Check network connectivity and service availability. Changing logins alone may leave the problem in place. |
 | Empty reply | Run the CLI directly to check its output. Inspect the checkpoint before retrying. |
 | Timeout or interruption | Look at the last saved milestone. For a large task, split the remaining work or set a longer `--timeout` in seconds per attempt. |
-| Timeout with output | A worker returned text but aops could not confirm completion. Inspect the workspace and any external actions before retrying. Look for `timeout_with_output: true` in the attempt or saved history. |
+| Timeout with output | Look for `"timeout_with_output": true` on the matching `--json` attempt, in its row in `$AOPS_HOME/ledger.jsonl`, or in saved checkpoint history. The flag means aops captured answer text. Completion is unconfirmed, and side effects are possible even without the flag. Inspect the workspace and any external actions before retrying. |
 | Missing or conflicting review verdict | Use a single `VERDICT: APPROVE` or `VERDICT: REQUEST_CHANGES` line for text reviews. Claude Code also supports [structured verdicts](#get-a-structured-verdict-from-claude-code). |
 
 
 ## Review a change
 
-If Codex built the change, give another operator the original requirement and the diff. Run this from the target Git checkout with your requirement saved in `brief.txt`.
+### Automatic software review
+
+With a read-only `code-review` route, `aops run` reviews changes from `backend-build`, `frontend-build` and `ui-check` after the builder and any enabled 100x checks succeed. Allow for a separate provider call per review and per repair. Keep the working directory scoped to one task. Files edited there concurrently can be included in the change.
+
+AOPS compares the sources, tests and styles in that directory with their contents at the start of the task. It sends the original requirement, scoped changes and available verification or UI evidence to a different operator. The review excludes aliases of the builder, earlier operators that changed the source, builder explanations and previous verdicts. The private checkpoint keeps file metadata. After a restart the reviewer may receive the current file with a note that the earlier contents are unavailable.
+
+| Severity | Meaning | Action |
+| --- | --- | --- |
+| Blocker | The default path silently loses human work or counts money twice. | Request a fix. |
+| Should fix | A reachable defect gives wrong data, compromises security or leaves a workflow stuck. | Request a fix. |
+| Nit | An advisory improvement or an issue outside the change. | Report it and leave the code alone. |
+
+The original builder can make up to two scoped repairs. Each repair goes through the enabled proof checks and an independent review of the updated change. AOPS stops on stalled progress, an inconsistent or missing verdict with no eligible fallback, changed inputs, or unresolved material findings at the limit. Repair instructions prohibit publishing and repeating external actions. Operator permissions still determine what a worker can do.
+
+Read `review.status` in the JSON result. Only `approved` means a reviewer cleared the change. `review.rounds` contains each verdict, ranked findings, strengths, evidence digest and Markdown report. `review.repairs` contains the builder responses and proof receipts. The top-level attempts describe the original build. Total time and list cost include the subsequent calls.
+
+If the result is `review_required` or `verification_required`, the command exits 4 and preserves the worker result. Inspect the files and receipts before taking another action. Use a scoped manual review for large, private or unavailable inputs. Hidden files, generated outputs and unsupported file types can fall outside the scan. `no_changes` means there was no reviewable source change or UI evidence. Registries without a `code-review` route return `unconfigured`.
+
+Use `--no-review` or `AOPS_NO_REVIEW=1` to skip review for a build and keep its proof checks. Raw, no-tools, no-verification and mockup requests skip the automatic loop. Non-software tasks and review requests never launch repairs.
+
+If you interrupt a review or repair, inspect the completed build and any partial repair in the working directory. The private run directory keeps a `review-pending.json` marker. A handled interrupt returns the operator response with status 130. Review the existing changes without rerunning the original task.
+
+### Review a direct change
+
+For a change built outside the router, give another operator the original requirement and the diff. Run this from the target Git checkout with your requirement saved in `brief.txt`.
 
 ```sh
-aops review --builder codex --task-file brief.txt --working-tree --cwd "$PWD" --json
+aops review --prashanth --builder codex --task-file brief.txt --working-tree --cwd "$PWD" --json
 ```
+
+New registries set `prashanth: true` under `task_types.code-review`. This gives standalone reviews the same severity scale, strengths, summary table and Problem, Impact and Fix details. Existing registries can add the setting or pass `--prashanth`. Use `aops review --no-prashanth` for the original verdict format. Standalone reviews never start repairs.
+
+With `aops run --task-type code-review`, the brief controls the answer format. The configured review style applies where the brief leaves it open. Use `--no-prashanth` to remove that guidance while keeping the task rules. Use `--prashanth` to require a validated report. With `--json`, the original reply stays in `answer`, the parsed findings in `report` and the rendered review in `markdown`. These flags apply to standalone reviews. Software builds trigger independent review automatically.
+
+Avoid a duplicate review when `aops run` already returned an approval for the same inputs.
 
 After fallback, use the final `operator` from the run as the builder. Review excludes that operator and aliases pointing to the same executable. You can also pass `--diff-file`, `--git-range`, or `--artifact` instead of `--working-tree`.
 
@@ -368,7 +562,7 @@ Check that `claude --help` lists `--json-schema`. In `operators.yaml`, add `revi
 
 Run `aops validate` and use `aops review` as usual. The operator must already invoke Claude with `--output-format json`. Let aops supply the schema. Other task types and operators keep their current format.
 
-aops checks the decision and each finding. A valid structured review can have an empty text reply. A missing structured decision, a conflicting verdict line, or an approval with a major or critical finding fails that attempt. The next eligible reviewer can still try. The CLI and JSON output keep the same `APPROVE` and `REQUEST_CHANGES` values.
+aops checks the decision and each finding. A valid structured review can have an empty text reply. A missing structured decision, a conflicting verdict line, or an approval with a material finding fails that attempt. The next eligible reviewer can still try. The CLI and JSON output keep the same `APPROVE` and `REQUEST_CHANGES` values.
 
 ### Keep build reminders out of read-only reviews
 
@@ -387,6 +581,18 @@ This leaves the reminder active for writers and interactive sessions. These valu
 ### Check the review inputs
 
 A reviewer once [rejected a live feature](examples/review-cost.md) because we sent it an old checkout. To catch the wrong revision before a model call, take the commit ID from a trusted source, such as your deployment record. Set `--cwd` to the checkout root and pass the full ID to `--expect-head`. A matching commit can still have local edits.
+
+To catch edits during a review of uncommitted work, run this from the checkout root. Use a build from `main` that lists `--guard-worktree` in `aops review --help`.
+
+```sh
+aops review --builder codex --working-tree --guard-worktree --json
+```
+
+The guard checks HEAD, the Git index entries, and the paths, bytes, and executable bits of tracked files and non-ignored untracked files. It skips ignored untracked files and empty folders. It requires a checkout with a commit and refuses symlinks, nested Git repositories, submodules, unmerged entries, and special files among the inputs it checks. You can also pass `--expect-head` or `--expect-file`.
+
+The guard reads the files again before dispatch, each time aops checks for available capacity, after a reviewer returns and before retries. On a large checkout, these scans take time and disk I/O. Add `--max-wait 0` to skip waiting for capacity.
+
+If the inputs change or a recheck fails, aops discards the verdict and leaves `--out` alone. JSON includes the starting snapshot as `review_input.worktree_sha256`. The guard detects accidental changes. An edit that is undone between scans can go undetected.
 
 For an exported directory without Git, compare the files that matter. In this example, run the commands from the source clone. Set `REVIEW_DIR` to the exported directory and provide the brief and diff in the current directory.
 
@@ -420,7 +626,9 @@ The first command works offline without a configured operator. It lists each rel
 
 A missing, added, renamed or modified file stops the review before a model call. The error gives counts. To locate differences locally, run `aops manifest --cwd ./review-copy > actual.json` and compare the two JSON files. On a match, `review_input.manifest` records the file count and SHA256 of the sorted, compact JSON with its final newline. The check does not add the listing to the prompt.
 
-Both folders must be static exports without `.git`, symlinks or special files. File modes and empty directories are outside the comparison. Use Git checks separately. Keep the copy read-only while the review runs. The check runs once at the start, so it cannot catch later edits or tell you which files the reviewer opened.
+Both folders must be static exports without `.git`, symlinks or special files. The manifest excludes file modes and empty directories. Use Git checks separately. `--expect-manifest` checks the review copy before the reviewer starts and again before aops accepts the verdict. It cannot tell you which files the reviewer opened.
+
+In one review, a tool added a hidden state file. All 124 original file hashes still matched, but aops rejected the result after 69 seconds. The retry succeeded with a fresh, read-only export checked against the original trusted manifest.
 
 ### What if a file changes during review?
 
@@ -457,14 +665,19 @@ The command reads UTF-8 CSV files locally. Each field can hold up to 8,388,608 c
 
 ## Find repeated failures
 
-[Try the interactive report](https://kapilnchauhan77.github.io/aops/friction.html) with sample data. Groups start with the most time spent on failed attempts. You can also sort by reported cost or by how many runs lacked a later `ok` result.
+[Open the interactive report](https://kapilnchauhan77.github.io/aops/friction.html) to see which tasks spent the most time on failed attempts. You can also sort by reported cost or runs without a recorded reply.
+
+If `aops usage --help` lists `--report`, export two days of activity.
 
 ```sh
-aops usage --friction --days 2
-aops usage --friction --days 2 --json > failures.json
+aops usage --report --days 2 --json > aops-report.json
 ```
 
-To inspect your own summary, run the commands with aops 0.6.0 or later. Choose **Open report** and select `failures.json`. The page reads it in memory and never uploads or saves it. For offline use, open [docs/friction.html](docs/friction.html) from a local clone. Keep the raw ledger private.
+Choose **Open report** and select `aops-report.json`. Under **Compare retry limits**, pick a task to see how much failed worker time each limit would skip and how many later replies you would miss. All nine limits (0 to 120 minutes) use one snapshot. Your settings stay the same.
+
+The page reads the file in memory without uploading or saving it. You can also use the [offline page](docs/friction.html) in your checkout. Keep the ledger private. Exported labels can identify projects.
+
+For text, run `aops usage --friction --days 2`. On older versions with `--friction`, `aops usage --friction --days 2 --json > failures.json` exports just the failure summary.
 
 Find which tasks spent the most time on unsuccessful attempts. The report reads the local usage ledger and groups attempts by operator, task type and issue. A run can have several failed attempts and still get a usable response later. The same run can appear in multiple groups. Attempt times can overlap.
 
@@ -526,17 +739,46 @@ aops usage --days 7 --json
 
 Usage groups attempts by operator, routed model, and task type. For a single run, read `attempts` in the JSON response. It includes failed attempts as well as the successful one. `elapsed_s` includes time waiting for capacity.
 
+On `main` after v0.14.3, `aops usage` shows how many attempts reported token counts. If a timeout reports no input count and a retry reports 17, you’ll see `17 (1/2)` under `tokens in`. If neither attempt reports a count, you’ll see `unknown`. A reported zero counts. Input and output coverage can differ.
+
+```sh
+aops usage --days 2 --token-coverage
+aops usage --days 2 --token-coverage --json
+```
+
+With `--token-coverage`, the table includes fractions for every group, even `0/2` and `2/2`. In JSON, `tokens_in` and `tokens_out` keep their original numeric subtotals. A subtotal of zero alone cannot tell you whether any attempt reported a count. The flag adds `tokens_in_reported_attempts` and `tokens_out_reported_attempts` plus `total_tokens_in` and `total_tokens_out`. Each total is `null` if any attempt omitted that count. Use this flag with the task breakdown. Other report modes such as `--by-model` have their own summaries.
+
 | Field | Meaning |
 | --- | --- |
 | `list_cost_usd` | The provider's reported list price for one attempt, when available. |
+| `list_cost_scope` | `session` for attempts made with `--claude-session`. |
 | `list_cost_reported_attempts` | How many attempts supplied a price. |
 | `total_list_cost_usd` | The sum when every attempt has a price. A missing price makes the total `null`. |
 
-A missing price is **unknown**, never zero. List prices can differ from your bill. aops follows your route order without comparing live prices.
+Claude Code can return a cumulative price for the whole conversation, including earlier turns on other models. With `--claude-session`, the attempt and ledger row have `list_cost_usd` set to `null`. Usage still counts the attempt, including its time, and excludes the session receipt from price coverage, totals and subtotals.
+
+Usage also treats historical rows marked `list_cost_scope: "session"` or carrying a nonempty `claude_session` as unpriced. Reports leave the ledger intact. Untagged historical rows keep their stored prices because the receipt scope is unknown.
+
+A missing price is **unknown**, never zero. These reports cannot tell you what the provider charged. aops follows your route order without comparing live prices.
 
 Compare **cost per verified result**. Try a cheaper model first for routine lookups, then compare both routes on the same tasks with the same acceptance checks. Include retries and reviews. For example, a $0.02 failed attempt followed by a $0.08 success costs $0.10 before review. A model that gets it right on the first try for $0.07 would cost less.
 
 [How an outdated test directory led to a second review](examples/review-cost.md). The two reviews took 67 seconds and reported $1.52 in list prices. The example includes a local Git check that would have caught the mismatch.
+
+### How much input came from cache?
+
+Run `aops usage --help` to see whether your version supports `--cache-reads`. This option is available on `main` after v0.15.0.
+
+```sh
+aops usage --cache-reads --days 2
+aops usage --cache-reads --days 2 --json
+```
+
+If two of three attempts report 9,900 cached tokens out of 10,000 input tokens, the report shows `2/3` and `99.00%`. The third attempt has unknown counts. Each percentage uses the combined counts for that operator, model and task type.
+
+aops records these counts for new, successful Codex and Claude attempts with one complete usage receipt. Codex includes cache reads in its input total. For Claude, aops adds ordinary input, cache writes and cache reads. The report leaves older attempts and resumed sessions unknown. It reads only the ledger. The share alone cannot tell you what a job cost.
+
+In JSON, `attempts` counts all attempts in the group. Only `reported_attempts` contribute to `reported_input_tokens` and `reported_cache_read_tokens`. Both token counts are `null` if no attempt reported them. The `cache_read_percent` field is also `null` when reported input is zero.
 
 ## Permissions and privacy
 

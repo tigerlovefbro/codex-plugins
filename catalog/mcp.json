@@ -1006,7 +1006,7 @@
   {
     "plugin": "fxmacrodata",
     "servers": [
-      "FXMacroData"
+      "fxmacrodata"
     ],
     "path": "plugins/fxmacrodata/claude-plugin-fxmacrodata/.mcp.json"
   },
@@ -1095,6 +1095,13 @@
     "path": "plugins/l3mpire/lemlist-plugin/.mcp.json"
   },
   {
+    "plugin": "linkbunny-exchange",
+    "servers": [
+      "linkbunny-exchange"
+    ],
+    "path": "plugins/hboon/linkbunny-exchange-codex/.mcp.json"
+  },
+  {
     "plugin": "linkmcp",
     "servers": [
       "linkmcp"
@@ -1144,6 +1151,13 @@
     "path": "plugins/negm17111995/mcp-server/.mcp.json"
   },
   {
+    "plugin": "mcpmails",
+    "servers": [
+      "mcpmails"
+    ],
+    "path": "plugins/FlicLabs/mcpmails-mcp/.mcp.json"
+  },
+  {
     "plugin": "metis-check",
     "servers": [
       "metis-check"
@@ -1178,6 +1192,13 @@
       "movekit"
     ],
     "path": "plugins/movekit-dev/agent-skills/.mcp.json"
+  },
+  {
+    "plugin": "mylastwill",
+    "servers": [
+      "mylastwill"
+    ],
+    "path": "plugins/FlicLabs/mylastwill-mcp/.mcp.json"
   },
   {
     "plugin": "notfair",

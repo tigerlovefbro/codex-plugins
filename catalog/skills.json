@@ -741,6 +741,11 @@
   },
   {
     "plugin": "aops",
+    "skill": "kapil-ui",
+    "path": "plugins/kapilnchauhan77/aops/skills/kapil-ui/SKILL.md"
+  },
+  {
+    "plugin": "aops",
     "skill": "distribute",
     "path": "plugins/kapilnchauhan77/aops/skills/distribute/SKILL.md"
   },
@@ -5873,6 +5878,11 @@
     "plugin": "krypton",
     "skill": "krypton-planning",
     "path": "plugins/jturntdev/krypton/skills/krypton-planning/SKILL.md"
+  },
+  {
+    "plugin": "lemryn",
+    "skill": "lemryn",
+    "path": "plugins/erangeles/lemryn-action/skills/lemryn/SKILL.md"
   },
   {
     "plugin": "lgpd-skills",
@@ -17785,6 +17795,21 @@
     "path": "plugins/asimokat/imzala-eklenti/skills/ictihat-arastirma/SKILL.md"
   },
   {
+    "plugin": "imzala-musavir",
+    "skill": "fis-fatura-mutabakat-anomali",
+    "path": "plugins/asimokat/imzala-musavir-eklenti/skills/fis-fatura-mutabakat-anomali/SKILL.md"
+  },
+  {
+    "plugin": "imzala-musavir",
+    "skill": "ozelge-denetim-izaha-davet",
+    "path": "plugins/asimokat/imzala-musavir-eklenti/skills/ozelge-denetim-izaha-davet/SKILL.md"
+  },
+  {
+    "plugin": "imzala-musavir",
+    "skill": "vergi-takvimi-nakit-akisi",
+    "path": "plugins/asimokat/imzala-musavir-eklenti/skills/vergi-takvimi-nakit-akisi/SKILL.md"
+  },
+  {
     "plugin": "installtally",
     "skill": "setup-app-store-reports",
     "path": "plugins/InstallTally/installtally-ai-plugins/skills/setup-app-store-reports/SKILL.md"
@@ -18275,6 +18300,11 @@
     "path": "plugins/LienDeadline/skills/skills/liendeadline/SKILL.md"
   },
   {
+    "plugin": "linkbunny-exchange",
+    "skill": "linkbunny",
+    "path": "plugins/hboon/linkbunny-exchange-codex/skills/linkbunny/SKILL.md"
+  },
+  {
     "plugin": "linkedin-skills",
     "skill": "linkedin-skills",
     "path": "plugins/sergebulaev/linkedin-skills/SKILL.md"
@@ -18695,6 +18725,21 @@
     "path": "plugins/summer521521/MATLAB_Simulink_plugin/skills/simulink-baseline-test/SKILL.md"
   },
   {
+    "plugin": "mcpmails",
+    "skill": "mcpmails-bespoke-negotiator",
+    "path": "plugins/FlicLabs/mcpmails-mcp/skills/mcpmails-bespoke-negotiator/SKILL.md"
+  },
+  {
+    "plugin": "mcpmails",
+    "skill": "mcpmails-hyper-abm",
+    "path": "plugins/FlicLabs/mcpmails-mcp/skills/mcpmails-hyper-abm/SKILL.md"
+  },
+  {
+    "plugin": "mcpmails",
+    "skill": "mcpmails-physical",
+    "path": "plugins/FlicLabs/mcpmails-mcp/skills/mcpmails-physical/SKILL.md"
+  },
+  {
     "plugin": "metamask-agent-wallet",
     "skill": "metamask-agent-wallet",
     "path": "plugins/MetaMask/agent-skills/skills/metamask-agent-wallet/SKILL.md"
@@ -18863,6 +18908,11 @@
     "plugin": "movekit",
     "skill": "movekit",
     "path": "plugins/movekit-dev/agent-skills/skills/movekit/SKILL.md"
+  },
+  {
+    "plugin": "mylastwill",
+    "skill": "mylastwill",
+    "path": "plugins/FlicLabs/mylastwill-mcp/skills/mylastwill/SKILL.md"
   },
   {
     "plugin": "nia-teams-agent-bridge",
@@ -19925,6 +19975,56 @@
     "path": "plugins/layervai/codex-plugins/skills/access/SKILL.md"
   },
   {
+    "plugin": "rankbyai-skills",
+    "skill": "local-business-page",
+    "path": "plugins/meestierolff/rankbyai-skills/skills/local-business-page/SKILL.md"
+  },
+  {
+    "plugin": "rankbyai-skills",
+    "skill": "local-aeo-audit",
+    "path": "plugins/meestierolff/rankbyai-skills/skills/local-aeo-audit/SKILL.md"
+  },
+  {
+    "plugin": "rankbyai-skills",
+    "skill": "citation-index-lookup",
+    "path": "plugins/meestierolff/rankbyai-skills/skills/citation-index-lookup/SKILL.md"
+  },
+  {
+    "plugin": "rankbyai-skills",
+    "skill": "buyer-questions",
+    "path": "plugins/meestierolff/rankbyai-skills/skills/buyer-questions/SKILL.md"
+  },
+  {
+    "plugin": "seo-geo-rankmaxxing",
+    "skill": "business-citations",
+    "path": "plugins/justrank/seo-geo-rankmaxxing/skills/business-citations/SKILL.md"
+  },
+  {
+    "plugin": "seo-geo-rankmaxxing",
+    "skill": "rankmaxxing",
+    "path": "plugins/justrank/seo-geo-rankmaxxing/skills/rankmaxxing/SKILL.md"
+  },
+  {
+    "plugin": "seo-geo-rankmaxxing",
+    "skill": "seo-content-blog",
+    "path": "plugins/justrank/seo-geo-rankmaxxing/skills/seo-content-blog/SKILL.md"
+  },
+  {
+    "plugin": "seo-geo-rankmaxxing",
+    "skill": "seo-geo-audit",
+    "path": "plugins/justrank/seo-geo-rankmaxxing/skills/seo-geo-audit/SKILL.md"
+  },
+  {
+    "plugin": "seo-geo-rankmaxxing",
+    "skill": "seo-geo-monitor",
+    "path": "plugins/justrank/seo-geo-rankmaxxing/skills/seo-geo-monitor/SKILL.md"
+  },
+  {
+    "plugin": "seo-geo-rankmaxxing",
+    "skill": "seo-geo-fix",
+    "path": "plugins/justrank/seo-geo-rankmaxxing/skills/seo-geo-fix/SKILL.md"
+  },
+  {
     "plugin": "omnimodal",
     "skill": "omnimodal",
     "path": "plugins/ZXY1240/read-image/skills/omnimodal/SKILL.md"
@@ -20511,6 +20611,11 @@
   },
   {
     "plugin": "safetocall",
+    "skill": "review-diff-contract-addresses",
+    "path": "plugins/AvrahamAdvisory/safetocall-plugins/skills/review-diff-contract-addresses/SKILL.md"
+  },
+  {
+    "plugin": "safetocall",
     "skill": "check-before-send",
     "path": "plugins/AvrahamAdvisory/safetocall-plugins/skills/check-before-send/SKILL.md"
   },
@@ -20728,6 +20833,11 @@
     "plugin": "setsuzei",
     "skill": "setsuzei",
     "path": "plugins/ozko00/setsuzei/skills/setsuzei/SKILL.md"
+  },
+  {
+    "plugin": "setsuzei",
+    "skill": "setsuzei-en",
+    "path": "plugins/ozko00/setsuzei/skills/setsuzei-en/SKILL.md"
   },
   {
     "plugin": "sfxmint",

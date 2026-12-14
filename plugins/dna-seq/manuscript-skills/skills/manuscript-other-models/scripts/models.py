@@ -20,7 +20,9 @@ and Gemini limit writes, not reads, so for them the brief's instruction to read 
 boundary. seat-run.json records which (read_isolation: enforced or instruction-only). When it ends, the files it created are copied back into WS; a file it was given
 and changed is reported and left as it was. Its last message is saved as WS/seat-answer.md, and
 WS/seat-run.json records the CLI and its version, the model, the exact command, the exit status, the
-duration, the files returned, and where the prompt as sent, the CLI's output and its errors were saved.
+duration, the files returned, where the prompt as sent, the CLI's output and its errors were saved, and,
+from a CLI whose event stream records them (Codex), the shell commands the seat ran and each that failed
+(`commands`: run, failed with command, exit code and last output line), also said before "Seat finished".
 The copy is then deleted. Working in a copy keeps the project's own instructions (CLAUDE.md, AGENTS.md,
 GEMINI.md), its git history and the agent's memory of the project away from the seat. The authors' own setup in
 their home folder is left out where the CLI allows it: Claude Code reads no user settings (`--setting-sources
@@ -44,6 +46,12 @@ expected file, each .json among them parsing, is recorded as answered, with what
 `note`; an expected .json that does not parse fails the seat (`unparsable` names each, a stray character after a
 complete document said as such, so the reader can keep the document before it instead of running the seat again).
 
+With --check COMMAND (repeatable), a session that answered has its files checked by each command, run from the
+current folder with {workspace} replaced by the seat's copy (check_findings.py on its findings.json, say). When one
+exits non-zero, the seat is asked once more in the same copy, with its brief and the check's output, to fix its own
+files; the checks then run again, and `check` in seat-run.json keeps both rounds. A seat that still fails is
+recorded as answered, with `check.passed` false, for the coordinator to read.
+
 Exit codes: 0 the session finished and answered; 1 it ran but failed or gave no answer (seat-run.json says
 why); 2 bad arguments, an unknown or missing CLI, or a workspace a seat already ran in; 3 it timed out; 4 the CLI
 stopped on the account's usage or rate limit (status `limited`, with the reset time the CLI gave in seat-run.json's
@@ -57,6 +65,7 @@ import hashlib
 import json
 import os
 import re
+import shlex
 import shutil
 import signal
 import subprocess
@@ -75,6 +84,28 @@ import typer
 app = typer.Typer(add_completion=False, no_args_is_help=True)
 
 RECORD, ANSWER = "seat-run.json", "seat-answer.md"
+
+
+def shell_commands(stdout_text: str) -> dict | None:
+    """The shell commands a seat ran, from the CLI's event stream (Codex `exec --json`: `item.completed` events of
+    type `command_execution`): how many ran and each that exited non-zero, with its exit code and last output line.
+    None when the stream records no commands (a CLI that runs none, or prints no events)."""
+    run, failed = 0, []
+    for line in stdout_text.splitlines():
+        try:
+            event = json.loads(line)
+        except ValueError:
+            continue
+        item = event.get("item") if isinstance(event, dict) else None
+        if event.get("type") != "item.completed" or not isinstance(item, dict) or item.get("type") != "command_execution":
+            continue
+        run += 1
+        code = item.get("exit_code")
+        if code not in (0, None):
+            output = [l for l in str(item.get("aggregated_output") or "").splitlines() if l.strip()]
+            failed.append({"command": str(item.get("command") or ""), "exit_code": code,
+                           "last_line": output[-1][:300] if output else ""})
+    return {"run": run, "failed": failed} if run else None
 EXIT_CODES = {"answered": 0, "failed": 1, "timeout": 3, "limited": 4}
 MODEL_NAME = re.compile(r"[\w.:@/\[\]-]+")
 PING = "Reply with the single word READY and nothing else."
@@ -505,9 +536,23 @@ def limit_advice(limit: dict[str, Any]) -> str:
     return ("The CLI stopped on the account's usage or rate limit"
             + (f"; it resets {limit['reset']}" if limit.get("reset") else "; it gave no reset time")
             + ". This is no fault of the seat: wait until the limit resets, then run the seat again in a fresh "
-            "workspace (build it with the command that built this one, which names the next free folder, e.g. "
-            "skeptic.2); this workspace keeps the attempt's record and is refused. Rerunning before then fails the "
-            "same way.")
+            "workspace (a referee's or the defender's: `workspaces.py again WORK SEAT`; another seat's: the command "
+            "that built this one, which names the next free folder, e.g. skeptic.2); this workspace keeps the "
+            "attempt's record and is refused. Rerunning before then fails the same way.")
+
+
+def again_command(workspace: Path) -> str | None:
+    """The one command that builds a peer-review seat's or the defender's workspace again, when this is one: its
+    work folder's builds.json lists it."""
+    work = workspace.parent.parent if workspace.parent.name == "seats" else workspace.parent
+    try:
+        builds = json.loads((work / "builds.json").read_text(encoding="utf-8"))
+        rel = workspace.resolve().relative_to(work.resolve()).as_posix()
+    except (OSError, ValueError):
+        return None
+    if not any(isinstance(b, dict) and b.get("workspace") == rel for b in builds):
+        return None
+    return (f"uv run --script ../manuscript-peer-review/scripts/workspaces.py again {work} {workspace.name}")
 
 
 def sign_in(key: str) -> dict[str, Any]:
@@ -639,6 +684,50 @@ def session(key: str, copy: Path, prompt: str, model: str | None, effort: str | 
                      "model": f"{key}/{reported or model or configured or 'default'}", "sign_in": sign_in(key)}
 
 
+FIX_BRIEF = """
+
+---
+
+You already did this work in this folder, and the files you wrote fail a check that every seat's files must pass.
+The check's output follows. Fix your own files in place so that they pass: fill what is missing from your own
+reading, keep every finding you made, and change nothing else. Reply with one line saying what you fixed.
+
+"""
+
+
+def run_checks(commands: list[str], copy: Path) -> list[dict[str, Any]]:
+    """Each check command, run from the current folder with {workspace} the seat's copy: its exit and its output's
+    last lines."""
+    results = []
+    for command in commands:
+        argv = [part.replace("{workspace}", copy.as_posix()) for part in shlex.split(command, posix=not WINDOWS)]
+        try:
+            done = subprocess.run(argv, capture_output=True, text=True, encoding="utf-8", errors="replace",
+                                  timeout=900, check=False)
+            code, output = done.returncode, (done.stdout + done.stderr).strip()
+        except (OSError, subprocess.TimeoutExpired) as exc:
+            code, output = -1, f"The check could not run: {exc}"
+        output = output.replace(copy.as_posix(), "{workspace}").replace(str(copy), "{workspace}")
+        results.append({"command": command, "exit_code": code, "output": "\n".join(output.splitlines()[-40:])})
+    return results
+
+
+def checked(key: str, copy: Path, prompt: str, commands: list[str], model: str | None, effort: str | None,
+            timeout: float, workspace: Path, state_dir: Path | None) -> dict[str, Any]:
+    """The checks on a seat's answer, and when one fails, one more session in the same copy to fix its files."""
+    first = run_checks(commands, copy)
+    record: dict[str, Any] = {"commands": commands, "first": first, "passed": all(r["exit_code"] == 0 for r in first)}
+    if record["passed"]:
+        return record
+    failures = "\n\n".join(f"$ {r['command']}\n(exit {r['exit_code']})\n{r['output']}" for r in first if r["exit_code"])
+    fix = session(key, copy, prompt + FIX_BRIEF + failures + "\n", model, effort, timeout,
+                  workspace / "seat-run.fix.stdout.txt", workspace / "seat-run.fix.stderr.txt", state_dir)
+    record["fix"] = {k: fix.get(k) for k in ("status", "error", "seconds", "session_id", "answer")}
+    record["after"] = run_checks(commands, copy)
+    record["passed"] = all(r["exit_code"] == 0 for r in record["after"])
+    return record
+
+
 def emit(result: dict[str, Any], as_json: bool, lines: list[str]) -> None:
     typer.echo(json.dumps(result, indent=2) if as_json else "\n".join(lines))
 
@@ -746,6 +835,9 @@ def run(cli: str,
         expect: Annotated[list[str] | None, typer.Option("--expect", help="A file the seat must write (repeat): a "
                                                           "session that returns none of them failed, whatever it "
                                                           "answered")] = None,
+        check: Annotated[list[str] | None, typer.Option("--check", help="A command that checks the seat's files "
+                                                         "({workspace} is its copy), repeatable: on a failure the "
+                                                         "seat is asked once to fix them")] = None,
         as_json: Annotated[bool, typer.Option("--json")] = False) -> None:
     """Run one seat as a fresh session of CLI in a copy of WORKSPACE; copy back the files it wrote."""
     info = validate(cli, model, effort)
@@ -779,6 +871,9 @@ def run(cli: str,
         result = session(cli, copy, prompt, model, effort, timeout,
                          workspace / "seat-run.stdout.txt", workspace / "seat-run.stderr.txt",
                          None if shared_state else parent / "codex-home")
+        if check and result["status"] == "answered":
+            result["check"] = checked(cli, copy, prompt, check, model, effort, timeout, workspace,
+                                      None if shared_state else parent / "codex-home")
         after = snapshot(copy)
         returned, changed = [], []
         for name, sha in after.items():
@@ -831,6 +926,10 @@ def run(cli: str,
                        "error": f"{limit_advice(limit)} The CLI said: {limit['line']}"}
         if tail:
             result["stderr_tail"] = tail
+    commands = shell_commands((workspace / "seat-run.stdout.txt").read_text(encoding="utf-8", errors="replace")
+                              if (workspace / "seat-run.stdout.txt").is_file() else "")
+    if commands is not None:
+        result["commands"] = commands
     record = {"cli": cli, "name": info.name, "family": info.family, "version": version(cli), "host": host()} | result | {
         "read_isolation": info.read_isolation, "write_isolation": ("by the host's Codex sandbox (the seat runs inside it, without a sandbox of its own)"
                             if cli == "codex" and inside_codex() else "enforced"),
@@ -857,15 +956,29 @@ def run(cli: str,
         lines.append(record["note"])
     for name, problem in (record.get("unparsable") or {}).items():
         lines.append(f"{name} does not parse: {problem}")
+    if commands is not None:
+        failed = commands["failed"]
+        lines.append(f"Shell commands: {commands['run']} run, {len(failed)} failed"
+                     + (": " + "; ".join(f"{f['command'][:80]} (exit {f['exit_code']})" for f in failed[:3])
+                        + (f"; {len(failed) - 3} more in the record" if len(failed) > 3 else "") if failed else ""))
+    if record.get("check"):
+        verdict = record["check"]
+        lines.append("Check: " + ("passed" if verdict["passed"] and "fix" not in verdict else
+                                  "failed, then passed after the seat fixed its files" if verdict["passed"] else
+                                  "still fails after the seat was asked once to fix its files; read check.after in "
+                                  f"{RECORD} before merging"))
     if answer:
         lines.append(f"Answer: {workspace / ANSWER}")
     lines.append(f"Record: {workspace / RECORD}")
     # One fixed last line to wait on ("exit" alone also appears in other lines).
     if record["status"] == "limited":
+        command = again_command(workspace)
         lines.append("Wait until the limit resets"
                      + (f" ({record['limit']['reset']})" if record["limit"].get("reset") else "")
-                     + ", then build a fresh workspace (the command that built this one names the next free "
-                       "folder, e.g. skeptic.2) and run the seat there.")
+                     + (f", then build a fresh workspace with `{command}` and run the seat there with the brief it "
+                        "prints." if command else
+                        ", then build a fresh workspace (the command that built this one names the next free "
+                        "folder, e.g. skeptic.2) and run the seat there."))
     lines.append(f"Seat finished: {record['status']} ({workspace.name})")
     emit(record, as_json, lines)
     raise typer.Exit(EXIT_CODES.get(record["status"], 1))

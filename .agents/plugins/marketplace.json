@@ -2056,6 +2056,21 @@
       "icon": "./plugins/jturntdev/krypton/assets/icon.svg"
     },
     {
+      "name": "lemryn",
+      "displayName": "Lemryn",
+      "source": {
+        "source": "local",
+        "path": "./plugins/erangeles/lemryn-action"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Development & Workflow",
+      "description": "Review Lean 4 proofs against a pinned theorem and trace hidden proof holes before running Lean.",
+      "icon": "./plugins/erangeles/lemryn-action/assets/icon.png"
+    },
+    {
       "name": "lgpd-skills",
       "displayName": "lgpd-skills",
       "source": {
@@ -5950,6 +5965,21 @@
       "icon": "./plugins/asimokat/imzala-eklenti/assets/icon.png"
     },
     {
+      "name": "imzala-musavir",
+      "displayName": "imzala: Mali Müşavir & Vergi",
+      "source": {
+        "source": "local",
+        "path": "./plugins/asimokat/imzala-musavir-eklenti"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Tools & Integrations",
+      "description": "Search 18,000+ daily-updated GİB tax rulings and Danıştay tax case law, retrieve verbatim Turkish tax statutes, check invoice VAT withholding, run 191-391 / 120-320 reconciliation and ledger (mizan) anomaly checks, forecast tax-calendar cash flow, and export offline UYAP `.udf` reports for Turkish CPAs (SMMM/YMM) through the hosted imzala.net tax MCP server (OAuth 2.1 or API key) and 3 skills.",
+      "icon": "./plugins/asimokat/imzala-musavir-eklenti/assets/icon.png"
+    },
+    {
       "name": "installtally",
       "displayName": "InstallTally",
       "source": {
@@ -6233,6 +6263,21 @@
       "icon": "./plugins/LienDeadline/skills/.claude-plugin/icon.svg"
     },
     {
+      "name": "linkbunny-exchange",
+      "displayName": "LinkBunny Exchange",
+      "source": {
+        "source": "local",
+        "path": "./plugins/hboon/linkbunny-exchange-codex"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Tools & Integrations",
+      "description": "Connects Codex to LinkBunny's hosted MCP server to run contextual nofollow link exchanges for sites you control, with your approval before each placement goes live.",
+      "icon": "./plugins/hboon/linkbunny-exchange-codex/assets/icon.png"
+    },
+    {
       "name": "linkedin-skills",
       "displayName": "LinkedIn Skills",
       "source": {
@@ -6443,6 +6488,21 @@
       "icon": "./plugins/summer521521/MATLAB_Simulink_plugin/assets/icon.svg"
     },
     {
+      "name": "mcpmails",
+      "displayName": "MCPMails",
+      "source": {
+        "source": "local",
+        "path": "./plugins/FlicLabs/mcpmails-mcp"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Tools & Integrations",
+      "description": "Quote postage, send USPS letters and postcards, and manage custom-domain email through a remote MCP server and three Codex skills.",
+      "icon": "./plugins/FlicLabs/mcpmails-mcp/assets/icon.png"
+    },
+    {
       "name": "metamask-agent-wallet",
       "displayName": "MetaMask Agent Wallet",
       "source": {
@@ -6618,6 +6678,21 @@
       "category": "Tools & Integrations",
       "description": "Search hundreds of looping 3D exercise animations, display workout cards with audited form cues, and import self-hosted clips via a keyless hosted MCP server and cross-platform app skill.",
       "icon": "./plugins/movekit-dev/agent-skills/assets/icon.png"
+    },
+    {
+      "name": "mylastwill",
+      "displayName": "MyLastWill",
+      "source": {
+        "source": "local",
+        "path": "./plugins/FlicLabs/mylastwill-mcp"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Tools & Integrations",
+      "description": "Free 501(c)(3) nonprofit Codex plugin and zero-auth Streamable HTTP MCP server (15 tools) for U.S. will and codicil drafting, 50-state signing/probate/intestacy rules, IRS charity EIN lookup, shadow-estate audits, and pre-tax IRA charitable tax-alpha modeling.",
+      "icon": "./plugins/FlicLabs/mylastwill-mcp/assets/icon.svg"
     },
     {
       "name": "nia-teams-agent-bridge",
@@ -7119,6 +7194,51 @@
       "category": "Tools & Integrations",
       "description": "Share a running local app with approved people or agents from Codex through OpenNHP identity-first access, without deployment, a publisher account or a public inbound app port.",
       "icon": "./plugins/layervai/codex-plugins/assets/logo.png"
+    },
+    {
+      "name": "rankbyai",
+      "displayName": "Rank By AI",
+      "source": {
+        "source": "local",
+        "path": "./plugins/meestierolff/rankbyai-skills/plugins/rankbyai"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Tools & Integrations",
+      "description": "The Rank By AI MCP connector (hosted, OAuth) with five skills that measure AI answers for a local business, work the sources they cite, write pages and report counts each month.",
+      "icon": "./plugins/meestierolff/rankbyai-skills/plugins/rankbyai/assets/logo.png"
+    },
+    {
+      "name": "rankbyai-skills",
+      "displayName": "Rank By AI skills",
+      "source": {
+        "source": "local",
+        "path": "./plugins/meestierolff/rankbyai-skills"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Tools & Integrations",
+      "description": "Four free skills for a local business and AI answers, with no account and no key: source counts for a trade in a place, a site check, buyer questions and page drafts.",
+      "icon": "./plugins/meestierolff/rankbyai-skills/assets/logo.png"
+    },
+    {
+      "name": "seo-geo-rankmaxxing",
+      "displayName": "Rankmaxxing",
+      "source": {
+        "source": "local",
+        "path": "./plugins/justrank/seo-geo-rankmaxxing"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Tools & Integrations",
+      "description": "SEO and GEO skills: get your business listed, cited and found by search and AI engines.",
+      "icon": "./plugins/justrank/seo-geo-rankmaxxing/assets/icon.png"
     },
     {
       "name": "omnimodal",
@@ -8543,7 +8663,8 @@
         "authentication": "ON_INSTALL"
       },
       "category": "Tools & Integrations",
-      "description": "Read, edit, calculate, audit, compare and create Excel workbooks (.xlsx, .xlsm) through a local MCP server with a prebuilt engine, changing only the cells asked for and copying every other part of the file byte for byte."
+      "description": "Read, edit, calculate, audit, compare and create Excel workbooks (.xlsx, .xlsm) through a local MCP server with a prebuilt engine, changing only the cells asked for and copying every other part of the file byte for byte.",
+      "icon": "./plugins/kodatahq/xle/assets/icon.png"
     },
     {
       "name": "yandex-direct-for-all",
