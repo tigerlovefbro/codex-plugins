@@ -108,7 +108,7 @@ Then:
 /mr-feedback:check
 ```
 
-He compares what you've changed on this branch, committed or not, with the rules you've saved for the repo and its team. For each conflict he shows the line, the rule, why your team cares and who asked for it on which PR. He checks nothing else: no bug hunting and no rules of his own.
+He compares what you've changed on this branch, committed or not, with the rules you've saved for the repo and its team. For each conflict he shows the line, the rule, why your team cares and who asked for it on which PR. He checks nothing else: no bug hunting and no rules of his own. Add `--review` and he also runs Claude Code's code review on the same changes, with your rules and its bugs in one report.
 
 It's a report. He fixes only what you agree to, doesn't commit it and never blocks you. If a rule looks out of date, he says so and offers to reword or retire it.
 
@@ -124,13 +124,15 @@ He lists the rules saved for the repo you're in, project rules first, then team 
 
 You can ask him to edit, approve, lock, retire or bring back a rule, move it between the project and the team, or share it with your team: `/mr-feedback:rules share R-001`. He shows you the change first and saves it only if you agree.
 
+**Same rule in several repos?** Ask `/mr-feedback:rules which rules repeat across my projects?` He compares your rules with the other repos in the same team folder, groups the ones that mean the same thing however they're worded, and offers to make one a team rule. He shows only repo names, rule ids and counts, never another repo's reviewers, PRs or client names, and he only looks when you ask.
+
 ### Cost
 
 There's no separate fee. He uses the Claude or OpenAI account you already work with.
 
 ## Replies that sound like you
 
-He drafts replies the way you write them. He looks at your own earlier comments in the repo if your host's tool is set up, or you can paste 3 to 5 replies you've sent. He shows you what he noticed, such as length, tone and emoji, and saves it only if you agree.
+He drafts replies the way you write them. He looks at your own earlier comments in the repo if your host's tool is set up, or you can paste 3 to 5 replies you've sent. He shows you what he noticed, such as length, tone and emoji, and saves it only if you agree. If you'd rather give small, finished fixes a 👍 reaction than a reply, tell him once and he'll do that too, after your yes.
 
 The result is a short `voice.md` next to your rules. It describes habits and never quotes your messages. Edit it whenever you like. If you reword one of his drafts, tell him what you sent and he'll suggest an update.
 
@@ -145,6 +147,7 @@ Rules are plain Markdown files on your machine, kept outside your repos:
 
 - A rule is saved for the repo unless you say it's for the whole team. When two of your rules conflict, the one closest to the repo wins. A shared rule beats both.
 - Both files are private to you. A team rule covers all of that team's repos, but your teammates can't see it.
+- He reads only the files for the repo you're in. The one exception is when you ask which rules repeat across your projects: then he reads the rules of the other repos in the same team folder, and nothing outside it.
 - Each rule says what to look for, why, who asked and on which PR. You can check that in the file at any time.
 - He suggests approving a rule once it has come from two reviewers or two PRs.
 - If you keep ignoring a rule, he suggests dropping it. Add `locked: true` to a rule to keep it for good.
@@ -168,7 +171,7 @@ Rules your team agrees on can live in the repo, so everyone gets them with a `gi
 
 ## Contribute
 
-Bug reports, ideas and pull requests are welcome. The [changelog](CHANGELOG.md) lists what each version changed. For anything bigger than a small fix, [open an issue](https://github.com/arekom/mr-feedback/issues) first so we can agree on the approach. A change to the skills must keep every promise in [GUARANTEES.md](GUARANTEES.md), and `scripts/check-plugin.sh` runs on every PR.
+Bug reports, ideas and pull requests are welcome. [CONTRIBUTING.md](CONTRIBUTING.md) covers how the skills are written and how to add an eval. The [changelog](CHANGELOG.md) lists what each version changed. For anything bigger than a small fix, [open an issue](https://github.com/arekom/mr-feedback/issues) first so we can agree on the approach. A change to the skills must keep every promise in [GUARANTEES.md](GUARANTEES.md), and `scripts/check-plugin.sh` runs on every PR.
 
 1. Fork and clone the repo.
 2. Load your copy of the plugin in any project:
@@ -201,7 +204,7 @@ Bug reports, ideas and pull requests are welcome. The [changelog](CHANGELOG.md) 
 
 Anthropic's directory refuses plugins whose files contain code blocks, changed images, shell commands, web addresses, settings file names or Claude Code options, so keep those out of `plugins/mr-feedback/`. This README is fine.
 
-The Codex listing lives in `.codex-plugin/plugin.json` at the repo root and uses the same skills. When you bump the version in `plugins/mr-feedback/.claude-plugin/plugin.json`, bump it there too. For OpenAI's plugin directory, `scripts/codex-zip.sh` builds a ZIP from them, and stops if the two versions differ.
+The Codex listing lives in `.codex-plugin/plugin.json` at the repo root and uses the same skills. When a release bumps the version in `plugins/mr-feedback/.claude-plugin/plugin.json`, it's bumped there too. Contributors leave versions alone: see [CONTRIBUTING.md](CONTRIBUTING.md). For OpenAI's plugin directory, `scripts/codex-zip.sh` builds a ZIP from them, and stops if the two versions differ.
 
 Please keep him independent of any one code host, and never put real review comments, client names or private code in issues, tests or examples.
 

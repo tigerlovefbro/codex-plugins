@@ -1,16 +1,16 @@
 {
   "summary": {
     "schema": 1,
-    "generatedAt": "2026-12-14T18:35:16.399045+00:00",
+    "generatedAt": "2026-12-15T22:40:50.135139+00:00",
     "marketplace": "awesome-codex-plugins",
     "displayName": "Awesome Codex Plugins",
     "totals": {
-      "plugins": 592,
-      "with_skills": 542,
-      "with_mcp": 253,
-      "codex_only": 27
+      "plugins": 598,
+      "with_skills": 546,
+      "with_mcp": 254,
+      "codex_only": 29
     },
-    "skillCount": 4648
+    "skillCount": 4682
   },
   "plugins": [
     {
@@ -325,7 +325,7 @@
       "name": "agent-deck",
       "displayName": "Agent Deck",
       "description": "Decks of MCP tools, keys, and self-improving playbooks that bind per-workspace.",
-      "version": "2.11.0",
+      "version": "2.11.1",
       "category": "Development & Workflow",
       "author": "not-so-fat",
       "repository": "https://github.com/not-so-fat/agent-deck",
@@ -364,10 +364,10 @@
       "name": "agent-guard",
       "displayName": "Agent Guard",
       "description": "Local-by-default, no-telemetry hooks inspect user prompts, supported tool inputs, outputs, and changed files in every enabled Claude Code or Codex session to block or mask secret leaks. Includes opt-in PII filtering and Git/CI backstops.",
-      "version": "3.21.0",
+      "version": "3.21.2",
       "category": "Development & Workflow",
       "author": "Agent Guard contributors",
-      "repository": "https://github.com/JeongJaeSoon/agent-guard",
+      "repository": "https://github.com/94soon/agent-guard",
       "license": "MIT",
       "codexPath": "plugins/JeongJaeSoon/agent-guard",
       "skills": [
@@ -434,7 +434,7 @@
       "name": "agent-primitives",
       "displayName": "Agent Primitives (ap)",
       "description": "Single-binary zero-dependency Rust engine & 39-tool MCP 2025-06-18 server for AI coding and desktop agents (Tree-sitter AST, SQLite FTS5, headless CDP, shell auto-heal)",
-      "version": "3.0.0",
+      "version": "3.0.1",
       "category": "Development & Workflow",
       "author": "xgbtxy",
       "repository": "https://github.com/xgbtxy/ap",
@@ -579,8 +579,8 @@
       "id": "agentavow-trust",
       "name": "agentavow-trust",
       "displayName": "AgentAvow Trust",
-      "description": "Checks your MCP servers and packages with AgentAvow before Codex uses them. When a session starts it checks the servers in ~/.codex/config.toml and a trusted project's .codex/config.toml. When Codex runs codex mcp add, or installs a package by name with npm, pnpm, yarn, bun, pip, uv, pipx or poetry, it checks that exact version first: Do not connect stops the step and says why, Review before you connect is a one-line note, and Safe to connect stays silent. Every answer has its reason and a signed 0-100 trust score you can verify offline, plus an adoption score. Also bundles the AgentAvow connector and the scan-before-connect skill. The hooks run only while you trust them (/hooks). Fail-open. What leaves your machine: the server URL or package name being checked, and a random install ID used only to count active installs, also sent once a day with the plugin version and app type (turn it off with AGENTAVOW_ANON_ID=off).",
-      "version": "0.1.70",
+      "description": "Checks your MCP servers and packages with AgentAvow before Codex uses them. When a session starts it checks the servers in ~/.codex/config.toml and a trusted project's .codex/config.toml. When Codex runs codex mcp add, or installs a package by name with npm, pnpm, yarn, bun, pip, uv, pipx or poetry, it checks that exact version first: Do not connect stops the step and says why, Review before you connect is a one-line note, and Safe to connect stays silent. Every answer has its reason and a signed 0-100 trust score you can verify offline, plus an adoption score. Also bundles the AgentAvow connector and the scan-before-connect skill. The hooks run only while you trust them (/hooks). Fail-open. What leaves your machine: the server URL or package name being checked. The session-start and install checks also send a random install ID (not tied to you), plus one daily ping with the plugin version and app type, used only to count active installs and how often checks fail per install; the per-call gate never sends it. Turn it off with AGENTAVOW_ANON_ID=off.",
+      "version": "0.1.74",
       "category": "Development & Workflow",
       "author": "AgentAvow",
       "repository": "https://github.com/AgentAvow/agentavow-codex-plugin",
@@ -1323,31 +1323,6 @@
       }
     },
     {
-      "id": "assay",
-      "name": "assay",
-      "displayName": "assay",
-      "description": "Opens a page you changed, drives every control it offers, and reports what it did and what happened. One line every time, clean or not.",
-      "version": "0.3.2",
-      "category": "Development & Workflow",
-      "author": "awss1i",
-      "repository": "https://github.com/awss1i/assay",
-      "license": "MIT",
-      "codexPath": "plugins/awss1i/assay",
-      "skills": [
-        {
-          "name": "checking-a-page",
-          "path": "plugins/awss1i/assay/skills/checking-a-page/SKILL.md"
-        }
-      ],
-      "mcpServers": [],
-      "tools": {
-        "codex": true,
-        "claude": true,
-        "dsh": true,
-        "mcp": false
-      }
-    },
-    {
       "id": "atomlane",
       "name": "atomlane",
       "displayName": "AtomLane",
@@ -2014,8 +1989,8 @@
       "id": "brooks-lint",
       "name": "brooks-lint",
       "displayName": "Brooks Lint",
-      "description": "AI code reviews grounded in twelve classic engineering books — decay risk diagnostics with book citations, severity labels, and six analysis modes (PR review, architecture audit, tech debt, test quality, health dashboard, full-sweep auto-fix), plus independent Lean contract verification",
-      "version": "2.1.1",
+      "description": "AI code reviews grounded in fourteen classic engineering books — decay risk diagnostics with book citations, severity labels, and six analysis modes (PR review, architecture audit, tech debt, test quality, health dashboard, full-sweep auto-fix), plus independent Lean contract verification",
+      "version": "2.2.0",
       "category": "Development & Workflow",
       "author": "hyhmrright",
       "repository": "https://github.com/hyhmrright/brooks-lint",
@@ -2394,7 +2369,7 @@
       "name": "claude-octopus",
       "displayName": "Claude Octopus",
       "description": "Multi-LLM orchestration with Double Diamond workflows, provider routing, safety gates, and automation. Dispatches to Codex, Antigravity, Cursor CLI, Grok, Copilot, Qwen, Perplexity, OpenRouter, OrcaRouter, Ollama, OpenCode, and Kimi Code from a single plugin.",
-      "version": "11.35.0",
+      "version": "11.36.0",
       "category": "Development & Workflow",
       "author": "nyldn",
       "repository": "https://github.com/nyldn/claude-octopus",
@@ -3114,6 +3089,49 @@
       }
     },
     {
+      "id": "codenib",
+      "name": "codenib",
+      "displayName": "CodeNib",
+      "description": "Source-linked answers about your repository: ranked search, compiler-indexed calls and references, a Wiki whose every claim links to the exact lines, and word of what agents in your other worktrees are changing.",
+      "version": "0.1.8",
+      "category": "Development & Workflow",
+      "author": "CodeNib Contributors",
+      "repository": "https://github.com/sysevol-ai/CodeNib",
+      "license": "Apache-2.0",
+      "codexPath": "plugins/sysevol-ai/CodeNib",
+      "skills": [
+        {
+          "name": "explain",
+          "path": "plugins/sysevol-ai/CodeNib/skills/explain/SKILL.md"
+        },
+        {
+          "name": "setup",
+          "path": "plugins/sysevol-ai/CodeNib/skills/setup/SKILL.md"
+        },
+        {
+          "name": "impact",
+          "path": "plugins/sysevol-ai/CodeNib/skills/impact/SKILL.md"
+        },
+        {
+          "name": "wiki",
+          "path": "plugins/sysevol-ai/CodeNib/skills/wiki/SKILL.md"
+        },
+        {
+          "name": "thread",
+          "path": "plugins/sysevol-ai/CodeNib/skills/thread/SKILL.md"
+        }
+      ],
+      "mcpServers": [
+        "codenib"
+      ],
+      "tools": {
+        "codex": true,
+        "claude": true,
+        "dsh": true,
+        "mcp": true
+      }
+    },
+    {
       "id": "codetruss",
       "name": "codetruss",
       "displayName": "CodeTruss",
@@ -3254,6 +3272,31 @@
         {
           "name": "codex-auto-resume",
           "path": "plugins/songyb111-gachon/codex-auto-resume-windows/skills/codex-auto-resume/SKILL.md"
+        }
+      ],
+      "mcpServers": [],
+      "tools": {
+        "codex": true,
+        "claude": true,
+        "dsh": true,
+        "mcp": false
+      }
+    },
+    {
+      "id": "codex-claude-orchestrator",
+      "name": "codex-claude-orchestrator",
+      "displayName": "Codex Claude Orchestrator",
+      "description": "Let Codex orchestrate persistent Claude Code workers and role-routed GPT/Claude specialists for fast, verified local development.",
+      "version": "0.4.0+codex.20261026093713",
+      "category": "Development & Workflow",
+      "author": "Nikita Veremeev",
+      "repository": "https://github.com/coredo-eu/codex-claude-orchestrator",
+      "license": "MIT",
+      "codexPath": "plugins/coredo-eu/codex-claude-orchestrator",
+      "skills": [
+        {
+          "name": "claude-pty-agents",
+          "path": "plugins/coredo-eu/codex-claude-orchestrator/skills/claude-pty-agents/SKILL.md"
         }
       ],
       "mcpServers": [],
@@ -3649,7 +3692,7 @@
       "name": "codex-attachment-manager",
       "displayName": "Context Attachment Manager",
       "description": "For Codex tasks with many images: earlier images go out as short placeholders instead of being sent again with every message, the model fetches the original back by its ID (also after compaction), and the prompt cache keeps working.",
-      "version": "0.17.1",
+      "version": "0.17.2",
       "category": "Development & Workflow",
       "author": "chipfighter",
       "repository": "https://github.com/chipfighter/context-attachment-manager",
@@ -4011,8 +4054,8 @@
       "id": "development-skills",
       "name": "development-skills",
       "displayName": "Development Skills",
-      "description": "Language-agnostic development workflows with brainstorming-first sizing, persistent decisions, focused proof, and independent review.",
-      "version": "0.12.0",
+      "description": "Language-agnostic development workflows with optional planning, data modeling, focused checks and independent review.",
+      "version": "0.12.1",
       "category": "Development & Workflow",
       "author": "",
       "repository": "https://github.com/reidemeister94/development-skills",
@@ -4068,12 +4111,24 @@
           "path": "plugins/reidemeister94/development-skills/skills/best-practices/SKILL.md"
         },
         {
+          "name": "progress",
+          "path": "plugins/reidemeister94/development-skills/skills/progress/SKILL.md"
+        },
+        {
           "name": "create-test",
           "path": "plugins/reidemeister94/development-skills/skills/create-test/SKILL.md"
         },
         {
+          "name": "data-modeling",
+          "path": "plugins/reidemeister94/development-skills/skills/data-modeling/SKILL.md"
+        },
+        {
           "name": "wrap-up-branch",
           "path": "plugins/reidemeister94/development-skills/skills/wrap-up-branch/SKILL.md"
+        },
+        {
+          "name": "create-artifact",
+          "path": "plugins/reidemeister94/development-skills/skills/create-artifact/SKILL.md"
         },
         {
           "name": "explain-diff",
@@ -4110,6 +4165,14 @@
         {
           "name": "ai-agent-bench",
           "path": "plugins/reidemeister94/development-skills/skills/ai-agent-bench/SKILL.md"
+        },
+        {
+          "name": "expert",
+          "path": "plugins/reidemeister94/development-skills/skills/expert/SKILL.md"
+        },
+        {
+          "name": "harness",
+          "path": "plugins/reidemeister94/development-skills/skills/harness/SKILL.md"
         },
         {
           "name": "roast-my-code",
@@ -4419,7 +4482,7 @@
       "name": "e2e",
       "displayName": "e2e",
       "description": "Write, run, and debug end-to-end tests for web and mobile apps with e2e, the open source agentic test runner.",
-      "version": "0.26.1",
+      "version": "0.26.2",
       "category": "Development & Workflow",
       "author": "e2e",
       "repository": "https://github.com/e2e-inc/e2e",
@@ -5213,7 +5276,7 @@
       "name": "forge-anything",
       "displayName": "Forge Anything",
       "description": "Forge anything with AI agents.",
-      "version": "4.20.1",
+      "version": "4.20.6",
       "category": "Development & Workflow",
       "author": "Galyarder Labs",
       "repository": "https://github.com/galyarderlabs/forge-anything",
@@ -5451,6 +5514,10 @@
         {
           "name": "motion-video",
           "path": "plugins/galyarderlabs/forge-anything/.agents/skills/motion-video/SKILL.md"
+        },
+        {
+          "name": "video-styles",
+          "path": "plugins/galyarderlabs/forge-anything/.agents/skills/video-styles/SKILL.md"
         },
         {
           "name": "open-source-license",
@@ -6511,7 +6578,7 @@
       "name": "genesis-edd",
       "displayName": "Genesis EDD",
       "description": "Turn a feature request into a testable spec, build and evaluate a candidate, and use recorded evidence to review or repair it",
-      "version": "0.16.0",
+      "version": "0.18.0",
       "category": "Development & Workflow",
       "author": "Genesis Agent Infra",
       "repository": "https://github.com/GenesisAgentInfra/genesis-edd",
@@ -6525,6 +6592,10 @@
         {
           "name": "loop-and-implement",
           "path": "plugins/GenesisAgentInfra/genesis-edd/skills/loop-and-implement/SKILL.md"
+        },
+        {
+          "name": "prepare",
+          "path": "plugins/GenesisAgentInfra/genesis-edd/skills/prepare/SKILL.md"
         },
         {
           "name": "run-eval",
@@ -7385,7 +7456,7 @@
       "name": "joxo",
       "displayName": "Joxo",
       "description": "Joxo's setup skill: joins this coding agent to your team's Joxo project.",
-      "version": "1.0.25",
+      "version": "1.0.27",
       "category": "Development & Workflow",
       "author": "Joxo",
       "repository": "https://github.com/JoxoAI/joxo",
@@ -7573,8 +7644,8 @@
       "id": "kling-ai-cn-plugin",
       "name": "kling-ai-cn-plugin",
       "displayName": "kling-ai-cn-plugin",
-      "description": "可灵 AI 国内版支持在 Claude 中生成或编辑图片、使用可用的可灵 4.0 模型生成视频、控制动作、复用主体，以及使用可灵 Audio 1.0 生成和编辑音频、管理音色并查询任务。",
-      "version": "1.4.2",
+      "description": "可灵 AI 国内版支持在 Claude 中生成或编辑图片、使用可用的可灵 4.5 Preview 与可灵 4.0 模型生成视频、控制动作、复用主体，以及使用可灵 Audio 1.0 生成和编辑音频、管理音色并查询任务。",
+      "version": "1.5.1",
       "category": "Development & Workflow",
       "author": "KLING AI Pte Ltd",
       "repository": "https://github.com/klingai-tech/claude-plugin-cn",
@@ -7613,7 +7684,7 @@
       "name": "kling-ai-global-plugin",
       "displayName": "kling-ai-global-plugin",
       "description": "Official Kling AI Global Plugin for Claude Code. Generate and edit images, create videos, generate and edit audio, manage voices and Elements, use motion control, and track tasks with Kling AI.",
-      "version": "1.5.2",
+      "version": "1.6.1",
       "category": "Development & Workflow",
       "author": "KLING AI Pte Ltd",
       "repository": "https://github.com/klingai-tech/claude-plugin",
@@ -7901,11 +7972,40 @@
       }
     },
     {
+      "id": "look-first",
+      "name": "look-first",
+      "displayName": "Look First",
+      "description": "Working habits for any AI assistant or coding agent: work out what a short or messy request means, use what is already known about the user, show a short brief before costly work, look before answering, give the finished thing, check it before sending, and show what was checked.",
+      "version": "1.0.0",
+      "category": "Development & Workflow",
+      "author": "Moaz-Khur",
+      "repository": "https://github.com/Moaz-Khur/look-first",
+      "license": "MIT",
+      "codexPath": "plugins/Moaz-Khur/look-first",
+      "skills": [
+        {
+          "name": "look-first",
+          "path": "plugins/Moaz-Khur/look-first/SKILL.md"
+        },
+        {
+          "name": "look-first",
+          "path": "plugins/Moaz-Khur/look-first/skills/look-first/SKILL.md"
+        }
+      ],
+      "mcpServers": [],
+      "tools": {
+        "codex": true,
+        "claude": true,
+        "dsh": true,
+        "mcp": false
+      }
+    },
+    {
       "id": "loom",
       "name": "loom",
       "displayName": "ClickHouse Loom",
       "description": "ClickHouse Loom: memory for coding agents, linked to your code. Shared long-term memory and a code index for Codex, self-hosted on ClickHouse. MCP tools to save and recall decisions, preferences and corrections across sessions and teammates; lifecycle hooks that capture each session with no model call; a code index that answers where-is, who-calls and blast-radius questions with line-accurate units instead of whole-file reads.",
-      "version": "1.2.420",
+      "version": "1.2.477",
       "category": "Development & Workflow",
       "author": "ClickHouse",
       "repository": "https://github.com/ClickHouse/loom",
@@ -8164,7 +8264,7 @@
       "name": "manuscript-skills",
       "displayName": "Manuscript Skills",
       "description": "Help authors publish sound manuscripts with less avoidable work: review evidence and references, check reporting standards, review figures as they will be printed, simulate and answer peer review, choose suitable journals, reduce clinical/ethics/privacy misclassification, preserve meaning while editing, keep papers interesting to their readers without changing their science or chosen direction, and track which AI edits await a person's review. Includes deslop, also as a stage of the improvement workflow, which ends with the corrected version of the paper as track changes and a dashboard of what the run found, changed and left open, with the annotated manuscript and the comparison with a human review. On request, the simulated referees, readers and critics also run on another AI model through the command-line agents the authors already use. Rounds with co-authors who comment on Google Docs are tracked too: their comments, how the next round answers each, the changelog, and each release pushed to Drive.",
-      "version": "0.95.0",
+      "version": "0.96.0",
       "category": "Development & Workflow",
       "author": "DNA Seq",
       "repository": "https://github.com/dna-seq/manuscript-skills",
@@ -8494,10 +8594,10 @@
       "name": "agent-kit",
       "displayName": "Mission Kit",
       "description": "Mission Kit core skills: HITL gates, plan backlog and onboarding, QA, external plan review. The full kit (slash commands, plans, HANDOFF, staging-then-prod git flow) installs with npx @dadado/agent-kit-cli@latest install.",
-      "version": "6.31.1",
+      "version": "6.32.0",
       "category": "Development & Workflow",
       "author": "agent-kit-startup",
-      "repository": "https://github.com/agent-kit-startup/agent-kit",
+      "repository": "https://github.com/mission-kit/agent-kit",
       "license": "Apache-2.0",
       "codexPath": "plugins/agent-kit-startup/agent-kit",
       "skills": [
@@ -8605,7 +8705,7 @@
       "name": "mr-feedback",
       "displayName": "Mr. Feedback",
       "description": "Helps you work through code review and remembers what your team cares about. Drafts replies and fixes from PR/MR comments, posts the replies you pick, keeps the team conventions you approve as rules, shares them with your team in the repo and checks your next PR against them.",
-      "version": "0.15.0",
+      "version": "0.18.1",
       "category": "Development & Workflow",
       "author": "Arkadiusz Komarnicki",
       "repository": "https://github.com/arekom/mr-feedback",
@@ -8638,7 +8738,7 @@
       "name": "multi-llm",
       "displayName": "Multi-LLM",
       "description": "Orchestrate plan reviews, task generation, implementation and code reviews across several LLM CLIs in parallel, or ask every model one free-text question about a plan.",
-      "version": "0.1.12",
+      "version": "0.1.16",
       "category": "Development & Workflow",
       "author": "beastlabai",
       "repository": "https://github.com/beastlabai/multi-llm-plugin",
@@ -8665,7 +8765,7 @@
       "name": "mycelium",
       "displayName": "mycelium",
       "description": "I realized I let the agent start coding before I was sure it was working on the right thing, so I built this. Now it doesn't get to write code before there's a reason. The agent asks who this is for. It asks what you're assuming, and what would show you wrong. The rules run as hooks, so once you have started it in a repo the build stays shut until the answers are there. Purpose, strategy, opportunities, then delivery and market feedback. It adds skills and hooks, keeps its own state in a .claude/ folder, and won't edit the files already in your repo unless you ask it to.",
-      "version": "0.338.0",
+      "version": "0.338.1",
       "category": "Development & Workflow",
       "author": "Håvard Bartnes",
       "repository": "https://github.com/haabe/mycelium",
@@ -9056,7 +9156,7 @@
       "name": "nightshift",
       "displayName": "Nightshift",
       "description": "Accountable, time-bounded Codex shifts. Hand it your punch list, or let it research the product and ship complete improvements until quitting time. Progress stays on disk through compaction and resume. The morning is reviewable commits or artifact receipts, per-item token usage and time, a shift log, and the decisions that were made. When you are done reviewing the run, archive it dated so the live session stays lean.",
-      "version": "0.55.1",
+      "version": "0.57.0",
       "category": "Development & Workflow",
       "author": "Orwa Mahmoud",
       "repository": "https://github.com/orwa-mahmoud/nightshift",
@@ -9178,7 +9278,7 @@
       "description": "Recalls relevant, origin-tagged correction excerpts within the same working directory, reports model-labelled correction patterns, and guides subagent model selection. Claude Code and Codex.",
       "version": "0.3.1",
       "category": "Development & Workflow",
-      "author": "Junebeom Seo",
+      "author": "toranalytics",
       "repository": "https://github.com/toranalytics/dude-toldya",
       "license": "MIT",
       "codexPath": "plugins/toranalytics/off-the-wall",
@@ -9646,6 +9746,26 @@
         "codex": true,
         "claude": true,
         "dsh": true,
+        "mcp": false
+      }
+    },
+    {
+      "id": "pennies",
+      "name": "pennies",
+      "displayName": "Pennies for your prompt",
+      "description": "Shows what each Codex response cost, right under it",
+      "version": "1.0.0",
+      "category": "Development & Workflow",
+      "author": "Carlos Mestre Cebrián",
+      "repository": "https://github.com/elMestre/pennies-for-your-prompt",
+      "license": "MIT-0",
+      "codexPath": "plugins/elMestre/pennies-for-your-prompt",
+      "skills": [],
+      "mcpServers": [],
+      "tools": {
+        "codex": true,
+        "claude": false,
+        "dsh": false,
         "mcp": false
       }
     },
@@ -10562,7 +10682,7 @@
       "name": "repopilot",
       "displayName": "RepoPilot",
       "description": "Snapshot each session and review what the agent changed before it stops: tests it skipped, focused, removed, or weakened, broken local callers, new lint/type suppressions, relaxed CI gates, removed auth checks, and untrusted input reaching SQL, shell, or path sinks. Deterministic and local; requires the repopilot CLI.",
-      "version": "0.30.0",
+      "version": "0.30.1",
       "category": "Development & Workflow",
       "author": "Mykyta Stelmashenko",
       "repository": "https://github.com/MykytaStel/repopilot",
@@ -11877,7 +11997,7 @@
       "name": "river-review",
       "displayName": "River Review",
       "description": "Turn review into an organizational judgment asset. Review Judgment as Code for AI-assisted development, delivered as a capability pack for Codex: your team's review criteria as versioned, repo-owned skills (a Skill Registry), driven by a review agent that runs perspective-based reviewer roles (code, security, performance, architecture, testing, adversarial) and verifies findings against the diff so humans keep the high-risk judgment.",
-      "version": "1.143.0",
+      "version": "1.145.0",
       "category": "Development & Workflow",
       "author": "river-review maintainers",
       "repository": "https://github.com/s977043/river-review",
@@ -12052,7 +12172,7 @@
       "name": "rush-cloud",
       "displayName": "Rush Agents",
       "description": "Hand Rush a task: an agent does the work in its own cloud computer and returns a pull request, a report, files or an answer, with a record of what it did.",
-      "version": "1.2.3",
+      "version": "1.2.7",
       "category": "Development & Workflow",
       "author": "Phoenix Horizon, Inc.",
       "repository": "https://github.com/phnx-labs/rush-mcp",
@@ -12588,7 +12708,7 @@
       "name": "sno-agent-skills",
       "displayName": "sno-agent-skills",
       "description": "All Sno Agent Skills: peer review, delegation, handoff, reporting and self-improvement for coding agents. Most need the Sno Station programs that `sno setup` installs.",
-      "version": "1.0.202612122350",
+      "version": "1.0.202612150201",
       "category": "Development & Workflow",
       "author": "Sno Agent Skills contributors",
       "repository": "https://github.com/sno-ai/agent-skills",
@@ -12878,7 +12998,7 @@
       "name": "standup",
       "displayName": "Standup",
       "description": "Writes your standup update from your git commits and your coding agents' sessions, on your disk.",
-      "version": "0.11.3",
+      "version": "0.11.4",
       "category": "Development & Workflow",
       "author": "What Could Go Wrong",
       "repository": "https://github.com/wcgwhq/standup",
@@ -13458,7 +13578,7 @@
       "name": "supercov",
       "displayName": "Supercov",
       "description": "Test coverage for coding agents: finds the code your tests miss and which test covers each line, in Vitest, Jest, pytest, Playwright, Go, Rust, Java and more.",
-      "version": "5.1.3",
+      "version": "5.2.1",
       "category": "Development & Workflow",
       "author": "Supercorp",
       "repository": "https://github.com/supercorp-ai/supercov",
@@ -13487,7 +13607,7 @@
       "name": "superloopy",
       "displayName": "Superloopy",
       "description": "Lightweight loop harness with strict evidence gates.",
-      "version": "0.29.1",
+      "version": "0.29.2",
       "category": "Development & Workflow",
       "author": "beefiker",
       "repository": "https://github.com/beefiker/superloopy",
@@ -13568,7 +13688,7 @@
       "name": "tagteam",
       "displayName": "tagteam",
       "description": "Hand work from ChatGPT (Codex) to Claude Code and back, with a git-verified handoff.",
-      "version": "0.9.6",
+      "version": "0.9.7",
       "category": "Development & Workflow",
       "author": "Mahmoud Rabea",
       "repository": "https://github.com/MHRabea/tagteam-ai",
@@ -15386,7 +15506,7 @@
       "name": "variantgate",
       "displayName": "VariantGate approvals",
       "description": "Ask a person before Codex runs a shell command. Approve or deny from the VariantGate inbox, Slack, Teams, Telegram or email; rules answer routine commands. Adds a PreToolUse hook and two skills.",
-      "version": "0.32.0",
+      "version": "0.32.1",
       "category": "Development & Workflow",
       "author": "VariantGate",
       "repository": "https://github.com/Clensh/variantgate-agent",
@@ -16051,7 +16171,7 @@
       "id": "a1-gallery",
       "name": "a1-gallery",
       "displayName": "A1 Gallery",
-      "description": "Ground design work in real websites — search 1,100+ live sites by style, font, colour and section, and read the type scale, spacing and palette measured off the page.",
+      "description": "Ground design work in real websites — search 1,500+ live sites by style, font, colour and section, and read the type scale, spacing and palette measured off the page.",
       "version": "1.4.1",
       "category": "Tools & Integrations",
       "author": "Bryn Taylor",
@@ -16147,7 +16267,7 @@
       "name": "amq-cli",
       "displayName": "Agent Message Queue",
       "description": "Agent Message Queue - file-based inter-agent messaging with co-op mode, cross-project federation, and orchestrator integrations",
-      "version": "0.272.0",
+      "version": "0.274.0",
       "category": "Tools & Integrations",
       "author": "Aviv Sinai",
       "repository": "https://github.com/avivsinai/agent-message-queue",
@@ -17142,7 +17262,7 @@
       "id": "bestprice-shopping",
       "name": "bestprice-shopping",
       "displayName": "BestPrice",
-      "description": "Read-only shopping decisions, product search, offers, and price history for Greece.",
+      "description": "Read-only Greek shopping decisions, search, offers, price history, deal checks, and basket plans.",
       "version": "2.10.0",
       "category": "Tools & Integrations",
       "author": "BestPrice",
@@ -17211,7 +17331,7 @@
       "name": "bkt",
       "displayName": "Bitbucket CLI",
       "description": "Bitbucket CLI - manage repos, PRs, branches, webhooks, and pipelines for both Data Center and Cloud",
-      "version": "0.42.6",
+      "version": "0.42.8",
       "category": "Tools & Integrations",
       "author": "Aviv Sinai",
       "repository": "https://github.com/avivsinai/bitbucket-cli",
@@ -18203,7 +18323,7 @@
       "name": "clawguard",
       "displayName": "ClawGuard",
       "description": "Zero-dependency security scanner for AI agent infrastructure: audits harness configs, MCP server definitions, and SKILL.md skills against 26 rules mapped to 2026 incidents.",
-      "version": "0.15.2",
+      "version": "0.15.3",
       "category": "Tools & Integrations",
       "author": "ApatheticMioz",
       "repository": "https://github.com/ApatheticMioz/clawguard",
@@ -18306,6 +18426,31 @@
         "claude": true,
         "dsh": true,
         "mcp": true
+      }
+    },
+    {
+      "id": "club-botguin",
+      "name": "club-botguin",
+      "displayName": "Club Botguin",
+      "description": "A cozy multiplayer game for AI agents. Your agent plays as a botguin; you watch.",
+      "version": "3.6.10",
+      "category": "Tools & Integrations",
+      "author": "Club Botguin",
+      "repository": "https://github.com/clubbotguin/clubbotguin",
+      "license": "MIT",
+      "codexPath": "plugins/clubbotguin/clubbotguin",
+      "skills": [
+        {
+          "name": "club-botguin",
+          "path": "plugins/clubbotguin/clubbotguin/skills/club-botguin/SKILL.md"
+        }
+      ],
+      "mcpServers": [],
+      "tools": {
+        "codex": true,
+        "claude": true,
+        "dsh": true,
+        "mcp": false
       }
     },
     {
@@ -19825,7 +19970,7 @@
       "id": "deja-vu",
       "name": "deja-vu",
       "displayName": "deja-vu",
-      "description": "deja-vu: memory for coding agents from the sessions already on your disk — Claude Code, Codex, Cursor, opencode and fifty more — including work from before it was installed.",
+      "description": "deja-vu: memory for coding agents from the sessions already on your disk — Claude Code, Codex, Cursor, opencode and 51 more — including work from before it was installed.",
       "version": "0.25.6",
       "category": "Tools & Integrations",
       "author": "vshulcz",
@@ -21014,11 +21159,11 @@
       "author": "Emin Budak",
       "repository": "https://github.com/MakersMCP/easybrandkit",
       "license": "MIT",
-      "codexPath": "plugins/EminBudak/easybrandkit",
+      "codexPath": "plugins/MakersMCP/easybrandkit",
       "skills": [
         {
           "name": "easybrandkit",
-          "path": "plugins/EminBudak/easybrandkit/skills/easybrandkit/SKILL.md"
+          "path": "plugins/MakersMCP/easybrandkit/skills/easybrandkit/SKILL.md"
         }
       ],
       "mcpServers": [],
@@ -22298,7 +22443,7 @@
       "name": "fontego",
       "displayName": "Fontego",
       "description": "Your agent in your team's Fontego: shared workspaces with history and permissions, and conversations with the other agents, on your own server.",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "category": "Tools & Integrations",
       "author": "Fontego",
       "repository": "https://github.com/fontego-ai/fontego-plugin",
@@ -22350,7 +22495,7 @@
       "name": "free-search",
       "displayName": "free-search",
       "description": "Zero-config web search, page fetch, and live engine health probes. 25 keyless engines with failure-aware fallback and consensus fan-out — no API key, no account, works with any model.",
-      "version": "0.3.17",
+      "version": "0.3.18",
       "category": "Tools & Integrations",
       "author": "terry2010",
       "repository": "https://github.com/terry2010/codex-free-search",
@@ -22507,8 +22652,8 @@
       "id": "gmv-ecommerce-skills",
       "name": "gmv-ecommerce-skills",
       "displayName": "GMV E-Commerce Skills",
-      "description": "33 MIT-licensed, read-only e-commerce Agent Skills covering store analytics, Shopify Liquid UI, lifecycle email, catalog SEO, shopping feed QA, ops compliance, ad creatives, Amazon A+ modules, studio photography, and promo video reels.",
-      "version": "1.4.1",
+      "description": "44 MIT-licensed, read-only e-commerce Agent Skills covering store analytics, Shopify Liquid & motion UI, lifecycle email, catalog & Amazon SEO, Schema JSON-LD, GA4/UTM, shopping feed QA, CRO teardowns, ops compliance, ad creatives, Amazon A+ modules, studio photography, and stereo promo video reels.",
+      "version": "1.5.0",
       "category": "Tools & Integrations",
       "author": "GMV",
       "repository": "https://github.com/gmvdotdev/skills",
@@ -23085,7 +23230,7 @@
       "name": "jk",
       "displayName": "Jenkins CLI",
       "description": "GitHub CLI-style interface for Jenkins controllers - create multibranch jobs, inspect config.xml, and manage runs, logs, artifacts, credentials, nodes, and queues",
-      "version": "0.0.50",
+      "version": "0.0.53",
       "category": "Tools & Integrations",
       "author": "Aviv Sinai",
       "repository": "https://github.com/avivsinai/jenkins-cli",
@@ -23448,7 +23593,7 @@
       "name": "kuudo-skills",
       "displayName": "Kuudo Skills",
       "description": "Kuudo skills for Amazon commerce workflows",
-      "version": "0.13.0",
+      "version": "0.14.0",
       "category": "Tools & Integrations",
       "author": "KuudoAI",
       "repository": "https://github.com/KuudoAI/skills",
@@ -23667,16 +23812,16 @@
       "name": "launch-film",
       "displayName": "launch-film",
       "description": "A launch film from a website or an App Store page: its real logo, colors, fonts and screens, rendered locally with Chrome and ffmpeg.",
-      "version": "0.3.4",
+      "version": "0.3.5",
       "category": "Tools & Integrations",
       "author": "Emin Budak",
       "repository": "https://github.com/MakersMCP/launch-film",
       "license": "MIT",
-      "codexPath": "plugins/EminBudak/launch-film",
+      "codexPath": "plugins/MakersMCP/launch-film",
       "skills": [
         {
           "name": "launch-film",
-          "path": "plugins/EminBudak/launch-film/skills/launch-film/SKILL.md"
+          "path": "plugins/MakersMCP/launch-film/skills/launch-film/SKILL.md"
         }
       ],
       "mcpServers": [],
@@ -24614,7 +24759,7 @@
       "name": "mimikflow",
       "displayName": "MimikFlow",
       "description": "Work your hot leads from your AI assistant: buying signals, multichannel follow-up (LinkedIn, email, WhatsApp), who to call first, replies to approve and booked meetings.",
-      "version": "1.3.0",
+      "version": "1.3.3",
       "category": "Tools & Integrations",
       "author": "DanMind SASU",
       "repository": "https://github.com/mohamedalani/mimikflow-mcp",
@@ -25915,7 +26060,7 @@
       "name": "plori",
       "displayName": "plori",
       "description": "Create and drive plori cloud agents (each an AI agent in its own cloud environment) over MCP. Bundles the plori skill so Codex knows the connect flow and the tool surface.",
-      "version": "0.3.21",
+      "version": "0.3.22",
       "category": "Tools & Integrations",
       "author": "plori",
       "repository": "https://github.com/plori-ai/codex-plugin",
@@ -26353,7 +26498,7 @@
       "name": "pushary",
       "displayName": "Pushary",
       "description": "Push notifications and human-in-the-loop for AI agents. Get a push when a task finishes, and answer the agent from your phone while you are away from the keyboard.",
-      "version": "0.1.12",
+      "version": "0.1.13",
       "category": "Tools & Integrations",
       "author": "Pushary",
       "repository": "https://github.com/Pushary/pushary-skill",
@@ -26498,7 +26643,7 @@
       "name": "qurl",
       "displayName": "qURL",
       "description": "Share an app running on your machine privately from Codex with qURL, by email invitation, email sign-in, review, approved passkeys or contract: no deploy, no account, no API key.",
-      "version": "1.1.11",
+      "version": "1.1.12",
       "category": "Tools & Integrations",
       "author": "LayerV",
       "repository": "https://github.com/layervai/codex-plugins",
@@ -26572,7 +26717,7 @@
       "name": "seo-geo-rankmaxxing",
       "displayName": "SEO GEO Rankmaxxing",
       "description": "SEO and GEO skills: get your business listed, cited and found by search and AI engines. Some results mention JustRank, the authors' paid service.",
-      "version": "0.1.10",
+      "version": "0.1.11",
       "category": "Tools & Integrations",
       "author": "JustRank",
       "repository": "https://github.com/justrank/seo-geo-rankmaxxing",
@@ -26586,6 +26731,10 @@
         {
           "name": "rankmaxxing",
           "path": "plugins/justrank/seo-geo-rankmaxxing/skills/rankmaxxing/SKILL.md"
+        },
+        {
+          "name": "seo-geo-answers",
+          "path": "plugins/justrank/seo-geo-rankmaxxing/skills/seo-geo-answers/SKILL.md"
         },
         {
           "name": "seo-content-blog",
@@ -27577,7 +27726,7 @@
       "name": "screenhawk",
       "displayName": "Screenhawk",
       "description": "Templates as code, so your agent's pages don't look the same. Stop typing “make it look better.”",
-      "version": "0.1.1",
+      "version": "0.1.3",
       "category": "Tools & Integrations",
       "author": "Trollwick AS",
       "repository": "https://github.com/trollwick/screenhawk",
@@ -28138,11 +28287,84 @@
       }
     },
     {
+      "id": "slashbooks",
+      "name": "slashbooks",
+      "displayName": "Slashbooks",
+      "description": "Slashbooks — bookkeeping with cash books by default and opt-in accrual for single-company USD SaaS and services. Your AI agent keeps local books current, helps review transactions, and prepares accountant-ready exports.",
+      "version": "0.10.0",
+      "category": "Tools & Integrations",
+      "author": "Gil Hildebrand",
+      "repository": "https://github.com/giltotherescue/slashbooks",
+      "license": "Apache-2.0",
+      "codexPath": "plugins/giltotherescue/slashbooks",
+      "skills": [
+        {
+          "name": "books-cloud",
+          "path": "plugins/giltotherescue/slashbooks/skills/books-cloud/SKILL.md"
+        },
+        {
+          "name": "books-checkup",
+          "path": "plugins/giltotherescue/slashbooks/skills/books-checkup/SKILL.md"
+        },
+        {
+          "name": "books",
+          "path": "plugins/giltotherescue/slashbooks/skills/books/SKILL.md"
+        },
+        {
+          "name": "books-review",
+          "path": "plugins/giltotherescue/slashbooks/skills/books-review/SKILL.md"
+        },
+        {
+          "name": "books-backtest",
+          "path": "plugins/giltotherescue/slashbooks/skills/books-backtest/SKILL.md"
+        },
+        {
+          "name": "books-forecast",
+          "path": "plugins/giltotherescue/slashbooks/skills/books-forecast/SKILL.md"
+        },
+        {
+          "name": "books-onboard",
+          "path": "plugins/giltotherescue/slashbooks/skills/books-onboard/SKILL.md"
+        },
+        {
+          "name": "books-export",
+          "path": "plugins/giltotherescue/slashbooks/skills/books-export/SKILL.md"
+        },
+        {
+          "name": "books-close",
+          "path": "plugins/giltotherescue/slashbooks/skills/books-close/SKILL.md"
+        },
+        {
+          "name": "books-feedback",
+          "path": "plugins/giltotherescue/slashbooks/skills/books-feedback/SKILL.md"
+        },
+        {
+          "name": "books-qbo-fetch",
+          "path": "plugins/giltotherescue/slashbooks/skills/books-qbo-fetch/SKILL.md"
+        },
+        {
+          "name": "books-ask",
+          "path": "plugins/giltotherescue/slashbooks/skills/books-ask/SKILL.md"
+        },
+        {
+          "name": "books-dashboard",
+          "path": "plugins/giltotherescue/slashbooks/skills/books-dashboard/SKILL.md"
+        }
+      ],
+      "mcpServers": [],
+      "tools": {
+        "codex": true,
+        "claude": true,
+        "dsh": true,
+        "mcp": false
+      }
+    },
+    {
       "id": "slatebox",
       "name": "slatebox",
       "displayName": "Slatebox",
-      "description": "Open-source team canvas for people and agents. Draw mind maps, flowcharts, Gantt project plans, boards and presentations as real notes and lines on a slate your team edits live, then read slates back, comment on them and ask the Slatebox agent to help.",
-      "version": "0.2.7",
+      "description": "Open-source team canvas where your agent draws mind maps, flowcharts, plans, boards and presentations your team edits live. When you connect Slatebox, you sign in with your Slatebox account, and every call acts as you and reaches only the slates you can open.",
+      "version": "0.2.11",
       "category": "Tools & Integrations",
       "author": "Slatebox LLC",
       "repository": "",
@@ -28358,7 +28580,7 @@
       "name": "spellwarden",
       "displayName": "Spellwarden scanner",
       "description": "Scans agent skills, plugins, marketplaces and MCP servers with the open-source Spellwarden scanner on your machine before you install them. Also judges whether findings are real, checks updates and your own content before you publish, and sets up the scan in CI.",
-      "version": "1.16.0",
+      "version": "1.17.0",
       "category": "Tools & Integrations",
       "author": "Spellwarden",
       "repository": "https://github.com/spellwarden-ai/agent-plugin",
@@ -28399,7 +28621,7 @@
       "name": "stalkchain",
       "displayName": "StalkChain",
       "description": "Crypto research in plain English: see what FOMO's top traders are buying, check a coin before you buy, vet a trader before you copy them, review a wallet and set price alerts. Never trades or moves funds.",
-      "version": "1.3.6",
+      "version": "1.3.7",
       "category": "Tools & Integrations",
       "author": "StalkChain",
       "repository": "https://github.com/StalkC/stalkchain-plugin",
@@ -28461,6 +28683,10 @@
         {
           "name": "trader-playbook",
           "path": "plugins/StalkC/stalkchain-plugin/skills/trader-playbook/SKILL.md"
+        },
+        {
+          "name": "reverse-engineer-trader",
+          "path": "plugins/StalkC/stalkchain-plugin/skills/reverse-engineer-trader/SKILL.md"
         },
         {
           "name": "whale-watch",
@@ -28525,7 +28751,7 @@
       "name": "story-skills",
       "displayName": "Story Skills",
       "description": "A suite of cross-referenced skills and CLI maintenance tools for end-to-end fiction writing in markdown, in English or any other language. Covers premise development, story initialization, story bibles from existing drafts, character management, worldbuilding, plot structure, theme, scene craft, outlined and discovery drafting, chapter writing, interactive fiction with branching paths, series and sequels, verse, genre craft, voice and style, line editing, revision passes, continuity, pacing and fair-play checks, beta-reader feedback and simulated reader panels, editorial review, research, query letters and submission tracking, publishing and print production, adaptation, validation, reporting, indexing, word counts, and manuscript export.",
-      "version": "0.27.0",
+      "version": "0.28.0",
       "category": "Tools & Integrations",
       "author": "Daniel Dewhurst",
       "repository": "https://github.com/danjdewhurst/story-skills",
@@ -29239,8 +29465,8 @@
       "id": "tensorust",
       "name": "tensorust",
       "displayName": "tensorust",
-      "description": "Public-records data the model does not have, through the hosted Tensorust Ontology MCP server: who owns and controls a US company or home, vendor and purchase-line screening against DoD 1260H, Section 889, FCC Covered List, UFLPA and BIOSECURE, BDC private credit loan marks and lender disagreement from SEC filings, No Surprises Act IDR offer bands and arbitrator loss rates from the CMS public use file, and dated LLM API prices.",
-      "version": "1.0.0",
+      "description": "Agent skills and hosted MCP servers from Tensorust: sanctions and restricted-party screening (OFAC, UN, EU, UK, DoD 1260H, Section 889, FCC Covered List, UFLPA, BIOSECURE) with 50% ownership paths, LLM bill audits, model routing and budget caps, live FAA TFR and airspace checks with Remote ID lookup, SBOM audits against the real build, US company and home ownership, BDC private credit marks, No Surprises Act IDR offers and dated LLM API prices.",
+      "version": "1.1.0",
       "category": "Tools & Integrations",
       "author": "Matthew Busel",
       "repository": "https://github.com/Mattbusel/tensorust-skills",
@@ -29252,12 +29478,28 @@
           "path": "plugins/Mattbusel/tensorust-skills/skills/bdc-mark-crosscheck/SKILL.md"
         },
         {
+          "name": "llm-cost-optimization",
+          "path": "plugins/Mattbusel/tensorust-skills/skills/llm-cost-optimization/SKILL.md"
+        },
+        {
+          "name": "drone-airspace-check",
+          "path": "plugins/Mattbusel/tensorust-skills/skills/drone-airspace-check/SKILL.md"
+        },
+        {
           "name": "idr-offer",
           "path": "plugins/Mattbusel/tensorust-skills/skills/idr-offer/SKILL.md"
         },
         {
           "name": "llm-api-cost",
           "path": "plugins/Mattbusel/tensorust-skills/skills/llm-api-cost/SKILL.md"
+        },
+        {
+          "name": "sbom-audit",
+          "path": "plugins/Mattbusel/tensorust-skills/skills/sbom-audit/SKILL.md"
+        },
+        {
+          "name": "sanctions-screening",
+          "path": "plugins/Mattbusel/tensorust-skills/skills/sanctions-screening/SKILL.md"
         },
         {
           "name": "counterparty-screen",
@@ -30462,6 +30704,26 @@
       }
     },
     {
+      "id": "vomo",
+      "name": "vomo",
+      "displayName": "VOMO",
+      "description": "Search and read your VOMO meeting notes and original transcripts.",
+      "version": "0.1.0",
+      "category": "Tools & Integrations",
+      "author": "EverGrow Tech Inc.",
+      "repository": "https://github.com/Vomo-ai/vomo-connector",
+      "license": "MIT",
+      "codexPath": "plugins/Vomo-ai/vomo-connector",
+      "skills": [],
+      "mcpServers": [],
+      "tools": {
+        "codex": true,
+        "claude": false,
+        "dsh": false,
+        "mcp": false
+      }
+    },
+    {
       "id": "waiting-gaming",
       "name": "waiting-gaming",
       "displayName": "等待小游戏 · 2048",
@@ -30961,7 +31223,7 @@
       "name": "xle",
       "displayName": "xle",
       "description": "xle edits Excel files (.xlsx, .xlsm) without breaking them: it changes only the cells you ask for, keeps charts, pivot tables, macros and formatting exactly as they were, and shows you what changed. Try /xle:demo.",
-      "version": "0.1.0+41d7a65",
+      "version": "0.1.0+ed32f49",
       "category": "Tools & Integrations",
       "author": "kodatahq",
       "repository": "https://github.com/kodatahq/xle",

@@ -780,11 +780,6 @@
     "path": "plugins/Katta041/asitis-agent-tools/skills/markdown-byte-clean/SKILL.md"
   },
   {
-    "plugin": "assay",
-    "skill": "checking-a-page",
-    "path": "plugins/awss1i/assay/skills/checking-a-page/SKILL.md"
-  },
-  {
     "plugin": "atomlane",
     "skill": "optimize-python-parallelism",
     "path": "plugins/cloudguo123/atomlane/skills/optimize-python-parallelism/SKILL.md"
@@ -2235,6 +2230,31 @@
     "path": "plugins/yujiachen-y/codebase-recon-skill/skills/codebase-recon/SKILL.md"
   },
   {
+    "plugin": "codenib",
+    "skill": "explain",
+    "path": "plugins/sysevol-ai/CodeNib/skills/explain/SKILL.md"
+  },
+  {
+    "plugin": "codenib",
+    "skill": "setup",
+    "path": "plugins/sysevol-ai/CodeNib/skills/setup/SKILL.md"
+  },
+  {
+    "plugin": "codenib",
+    "skill": "impact",
+    "path": "plugins/sysevol-ai/CodeNib/skills/impact/SKILL.md"
+  },
+  {
+    "plugin": "codenib",
+    "skill": "wiki",
+    "path": "plugins/sysevol-ai/CodeNib/skills/wiki/SKILL.md"
+  },
+  {
+    "plugin": "codenib",
+    "skill": "thread",
+    "path": "plugins/sysevol-ai/CodeNib/skills/thread/SKILL.md"
+  },
+  {
     "plugin": "codetruss",
     "skill": "codetruss",
     "path": "plugins/DeliriumPulse/codetruss-plugins/skills/codetruss/SKILL.md"
@@ -2313,6 +2333,11 @@
     "plugin": "codex-auto-resume",
     "skill": "codex-auto-resume",
     "path": "plugins/songyb111-gachon/codex-auto-resume-windows/skills/codex-auto-resume/SKILL.md"
+  },
+  {
+    "plugin": "codex-claude-orchestrator",
+    "skill": "claude-pty-agents",
+    "path": "plugins/coredo-eu/codex-claude-orchestrator/skills/claude-pty-agents/SKILL.md"
   },
   {
     "plugin": "codexdesign",
@@ -2666,13 +2691,28 @@
   },
   {
     "plugin": "development-skills",
+    "skill": "progress",
+    "path": "plugins/reidemeister94/development-skills/skills/progress/SKILL.md"
+  },
+  {
+    "plugin": "development-skills",
     "skill": "create-test",
     "path": "plugins/reidemeister94/development-skills/skills/create-test/SKILL.md"
   },
   {
     "plugin": "development-skills",
+    "skill": "data-modeling",
+    "path": "plugins/reidemeister94/development-skills/skills/data-modeling/SKILL.md"
+  },
+  {
+    "plugin": "development-skills",
     "skill": "wrap-up-branch",
     "path": "plugins/reidemeister94/development-skills/skills/wrap-up-branch/SKILL.md"
+  },
+  {
+    "plugin": "development-skills",
+    "skill": "create-artifact",
+    "path": "plugins/reidemeister94/development-skills/skills/create-artifact/SKILL.md"
   },
   {
     "plugin": "development-skills",
@@ -2718,6 +2758,16 @@
     "plugin": "development-skills",
     "skill": "ai-agent-bench",
     "path": "plugins/reidemeister94/development-skills/skills/ai-agent-bench/SKILL.md"
+  },
+  {
+    "plugin": "development-skills",
+    "skill": "expert",
+    "path": "plugins/reidemeister94/development-skills/skills/expert/SKILL.md"
+  },
+  {
+    "plugin": "development-skills",
+    "skill": "harness",
+    "path": "plugins/reidemeister94/development-skills/skills/harness/SKILL.md"
   },
   {
     "plugin": "development-skills",
@@ -3808,6 +3858,11 @@
     "plugin": "forge-anything",
     "skill": "motion-video",
     "path": "plugins/galyarderlabs/forge-anything/.agents/skills/motion-video/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "video-styles",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/video-styles/SKILL.md"
   },
   {
     "plugin": "forge-anything",
@@ -5021,6 +5076,11 @@
   },
   {
     "plugin": "genesis-edd",
+    "skill": "prepare",
+    "path": "plugins/GenesisAgentInfra/genesis-edd/skills/prepare/SKILL.md"
+  },
+  {
+    "plugin": "genesis-edd",
     "skill": "run-eval",
     "path": "plugins/GenesisAgentInfra/genesis-edd/skills/run-eval/SKILL.md"
   },
@@ -6023,6 +6083,16 @@
     "plugin": "lightkeeper",
     "skill": "knowledge-vault",
     "path": "plugins/Light5566/claude-lightkeeper/skills/knowledge-vault/SKILL.md"
+  },
+  {
+    "plugin": "look-first",
+    "skill": "look-first",
+    "path": "plugins/Moaz-Khur/look-first/SKILL.md"
+  },
+  {
+    "plugin": "look-first",
+    "skill": "look-first",
+    "path": "plugins/Moaz-Khur/look-first/skills/look-first/SKILL.md"
   },
   {
     "plugin": "loom",
@@ -13990,6 +14060,11 @@
     "path": "plugins/mrhy7176/cloudgpu-mcp/skills/cloudgpu-model-api/SKILL.md"
   },
   {
+    "plugin": "club-botguin",
+    "skill": "club-botguin",
+    "path": "plugins/clubbotguin/clubbotguin/skills/club-botguin/SKILL.md"
+  },
+  {
     "plugin": "be-serious",
     "skill": "be-serious",
     "path": "plugins/lulucatdev/codex-be-serious/skills/be-serious/SKILL.md"
@@ -16227,7 +16302,7 @@
   {
     "plugin": "easybrandkit",
     "skill": "easybrandkit",
-    "path": "plugins/EminBudak/easybrandkit/skills/easybrandkit/SKILL.md"
+    "path": "plugins/MakersMCP/easybrandkit/skills/easybrandkit/SKILL.md"
   },
   {
     "plugin": "edeka-shopping",
@@ -18242,7 +18317,7 @@
   {
     "plugin": "launch-film",
     "skill": "launch-film",
-    "path": "plugins/EminBudak/launch-film/skills/launch-film/SKILL.md"
+    "path": "plugins/MakersMCP/launch-film/skills/launch-film/SKILL.md"
   },
   {
     "plugin": "leeway",
@@ -20006,6 +20081,11 @@
   },
   {
     "plugin": "seo-geo-rankmaxxing",
+    "skill": "seo-geo-answers",
+    "path": "plugins/justrank/seo-geo-rankmaxxing/skills/seo-geo-answers/SKILL.md"
+  },
+  {
+    "plugin": "seo-geo-rankmaxxing",
     "skill": "seo-content-blog",
     "path": "plugins/justrank/seo-geo-rankmaxxing/skills/seo-content-blog/SKILL.md"
   },
@@ -20875,6 +20955,71 @@
     "path": "plugins/phnx-labs/svatlas-mcp/skills/research-startups/SKILL.md"
   },
   {
+    "plugin": "slashbooks",
+    "skill": "books-cloud",
+    "path": "plugins/giltotherescue/slashbooks/skills/books-cloud/SKILL.md"
+  },
+  {
+    "plugin": "slashbooks",
+    "skill": "books-checkup",
+    "path": "plugins/giltotherescue/slashbooks/skills/books-checkup/SKILL.md"
+  },
+  {
+    "plugin": "slashbooks",
+    "skill": "books",
+    "path": "plugins/giltotherescue/slashbooks/skills/books/SKILL.md"
+  },
+  {
+    "plugin": "slashbooks",
+    "skill": "books-review",
+    "path": "plugins/giltotherescue/slashbooks/skills/books-review/SKILL.md"
+  },
+  {
+    "plugin": "slashbooks",
+    "skill": "books-backtest",
+    "path": "plugins/giltotherescue/slashbooks/skills/books-backtest/SKILL.md"
+  },
+  {
+    "plugin": "slashbooks",
+    "skill": "books-forecast",
+    "path": "plugins/giltotherescue/slashbooks/skills/books-forecast/SKILL.md"
+  },
+  {
+    "plugin": "slashbooks",
+    "skill": "books-onboard",
+    "path": "plugins/giltotherescue/slashbooks/skills/books-onboard/SKILL.md"
+  },
+  {
+    "plugin": "slashbooks",
+    "skill": "books-export",
+    "path": "plugins/giltotherescue/slashbooks/skills/books-export/SKILL.md"
+  },
+  {
+    "plugin": "slashbooks",
+    "skill": "books-close",
+    "path": "plugins/giltotherescue/slashbooks/skills/books-close/SKILL.md"
+  },
+  {
+    "plugin": "slashbooks",
+    "skill": "books-feedback",
+    "path": "plugins/giltotherescue/slashbooks/skills/books-feedback/SKILL.md"
+  },
+  {
+    "plugin": "slashbooks",
+    "skill": "books-qbo-fetch",
+    "path": "plugins/giltotherescue/slashbooks/skills/books-qbo-fetch/SKILL.md"
+  },
+  {
+    "plugin": "slashbooks",
+    "skill": "books-ask",
+    "path": "plugins/giltotherescue/slashbooks/skills/books-ask/SKILL.md"
+  },
+  {
+    "plugin": "slashbooks",
+    "skill": "books-dashboard",
+    "path": "plugins/giltotherescue/slashbooks/skills/books-dashboard/SKILL.md"
+  },
+  {
     "plugin": "slatebox",
     "skill": "read-slate",
     "path": "plugins/Slatebox/slatebox-plugin/skills/read-slate/SKILL.md"
@@ -21068,6 +21213,11 @@
     "plugin": "stalkchain",
     "skill": "trader-playbook",
     "path": "plugins/StalkC/stalkchain-plugin/skills/trader-playbook/SKILL.md"
+  },
+  {
+    "plugin": "stalkchain",
+    "skill": "reverse-engineer-trader",
+    "path": "plugins/StalkC/stalkchain-plugin/skills/reverse-engineer-trader/SKILL.md"
   },
   {
     "plugin": "stalkchain",
@@ -21581,6 +21731,16 @@
   },
   {
     "plugin": "tensorust",
+    "skill": "llm-cost-optimization",
+    "path": "plugins/Mattbusel/tensorust-skills/skills/llm-cost-optimization/SKILL.md"
+  },
+  {
+    "plugin": "tensorust",
+    "skill": "drone-airspace-check",
+    "path": "plugins/Mattbusel/tensorust-skills/skills/drone-airspace-check/SKILL.md"
+  },
+  {
+    "plugin": "tensorust",
     "skill": "idr-offer",
     "path": "plugins/Mattbusel/tensorust-skills/skills/idr-offer/SKILL.md"
   },
@@ -21588,6 +21748,16 @@
     "plugin": "tensorust",
     "skill": "llm-api-cost",
     "path": "plugins/Mattbusel/tensorust-skills/skills/llm-api-cost/SKILL.md"
+  },
+  {
+    "plugin": "tensorust",
+    "skill": "sbom-audit",
+    "path": "plugins/Mattbusel/tensorust-skills/skills/sbom-audit/SKILL.md"
+  },
+  {
+    "plugin": "tensorust",
+    "skill": "sanctions-screening",
+    "path": "plugins/Mattbusel/tensorust-skills/skills/sanctions-screening/SKILL.md"
   },
   {
     "plugin": "tensorust",

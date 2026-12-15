@@ -553,6 +553,38 @@ Needs no baseline. The classes of finding:
   format declares none (in scope), declares nothing readable, or the warehouse
   is unreachable.
 
+- **Orchestration contract** (#1737): where `orchestration.vendor` is set,
+  whether the project runs when it says, read from the repository alone (the
+  schedule file, the project's graph and its declarations; no warehouse, no
+  run history):
+  - `deadline_unreachable` (high): a declared `freshness.deadline` whose model
+    no trigger in `dex_schedule.yml` reaches in the window before it
+    (`lower_bound_delta`, as the plan derives it) on some day of the coming
+    year, in the declaration's zone. The triggers are the model's own
+    `on_cron` entry, or the `on_cron` entries below a `downstream` one. Every
+    declared deadline is judged, one listed under `not_carried` (one policy
+    per asset) included, against the trigger that carries the other
+    (`data.not_carried: true`), and the finding names the declaration. An
+    `on_cron` entry whose ticks miss its own `freshness` window (a hand edit)
+    is the same finding, with `data.policy` and `data.day`. One per model.
+  - `root_untriggered` (high): a model with no model above it that no trigger
+    reaches (no entry, `trigger: none`, or `downstream` with no `on_cron`
+    model below), where it or a model below it declares freshness. An
+    `on_cron` consumer waits for every dependency to update after its tick, so
+    it waits on a root nothing runs. `data.consumers` names them.
+  - `schedule_entry_dangling` (medium): an entry naming a model or source the
+    project no longer defines (a disabled or ephemeral model still exists; a
+    bare name matches a versioned model).
+  - `orchestration_unloadable` (high): the code location does not load (`dg
+    check defs` on a copy of the tree, as before a plan is stored).
+
+  `data.suppressed` names `orchestration` where no orchestration project is
+  configured, the schedule file is missing or does not load, or there is no
+  dbt project, so an unconfigured project is never read as clean; and
+  `orchestration_load` where the load was not run (no `[dagster]` extra, or a
+  sweep of chosen models). A caller that selects classes (the Dagster asset
+  checks) gets both as `not_selected`.
+
 A project that does not compile is reported first and suppresses everything
 else. `data.suppressed` names every class that did not run and why.
 
@@ -660,6 +692,25 @@ one coverage number.
   (`no_mutable_sql`) is a model a run refused for its SQL alone: no comparison,
   filter, join, CASE, division, window frame or aggregate to plant a defect in.
   It reads `missing` again once its SQL or tests change.
+- **Schedule.** Where `orchestration.vendor` is set, `data.schedule` says which
+  selected models `dex_schedule.yml` reaches (#1755), read from the repository
+  alone as `maintain verify`'s orchestration contract reads it. Each record
+  names the `model`, its own entry's `trigger` (`null` with no entry), `cron`,
+  `tz`, `evidence` and `line`, `reached`, and `reached_by`, the `on_cron`
+  entries whose runs build it (its own, or those below a `downstream` entry;
+  10 at most, the rest in `reached_by_elided`). Orphans come first, each with
+  a `reason` (`no_entry`, `trigger_none`, `no_scheduled_model_below`) and the
+  `declaration` that would schedule it; 25 records at most, the rest counted
+  in `data.elided.schedule`, and `--full` lists them all. `by_trigger` counts
+  the entries, and `summary.models.scheduled` is the models reached over the
+  models the schedule can name, `complete` when every one is reached. An
+  ephemeral model builds no asset and is listed under `not_assets`, outside
+  the ratio. Where the file was not read, `status` is `not_read` with a
+  `reason_code` (`orchestration_unconfigured`, `no_dbt_project`,
+  `no_schedule_file`, `schedule_unreadable`, `schedule_does_not_load`,
+  `graph_unreadable`, or `no_inventory` where coverage stopped before its
+  inventory) and no ratio is given: never a project with nothing to
+  schedule.
 - **Refresh (`--mutate`).** Runs `transform test --mutate` for each `stale` and
   `missing` model, then reports the sections as they now stand. Models run in
   the order the selector names them; with no selector, `missing` before

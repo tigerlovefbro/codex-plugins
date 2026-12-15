@@ -122,6 +122,13 @@
     "path": null
   },
   {
+    "plugin": "codenib",
+    "servers": [
+      "codenib"
+    ],
+    "path": "plugins/sysevol-ai/CodeNib/.mcp.json"
+  },
+  {
     "plugin": "codex-agents-workflow",
     "servers": [
       "codex-agents-workflow",

@@ -464,8 +464,9 @@ tests", "would our tests catch a bug", "did they pass"), run `maintain coverage`
 It is free and needs no baseline. Report its answers apart, each with the
 denominator it states: which resources and columns have tests, each test's
 status in the last run (with that run's age), each model's recorded mutation
-score (`fresh` or `stale`, never quoted as current when stale), and what checks
-each declared fact. Never combine them into one coverage number. A column only
+score (`fresh` or `stale`, never quoted as current when stale), what checks
+each declared fact, and, where orchestration is on, which models no schedule
+reaches (`data.schedule`, orphans first, with `summary.models.scheduled`). Never combine them into one coverage number. A column only
 a singular test reads is `referenced`, with the role it is read in, and never
 counts as asserted: a `join` read asserts nothing about the key. A model with
 no score is measured with `transform test --mutate <model>`; to refresh every
@@ -506,8 +507,12 @@ the latest build skipped the test, with the failed node under
 `evidence.caused_by` and the run under `evidence.run`), as what the evidence
 could not show. A late source's repair
 is a rebuild once the rows have landed, and the incident read again; where the
-delay recurs, suggest a declared `freshness.deadline` or a later schedule,
-which is the orchestrator's change and not a project file. `snapshots.series: none` means no baseline was committed, so a
+delay recurs, suggest a declared `freshness.deadline` or a later schedule.
+Where the project has a `dex_schedule.yml`, a schedule step
+(`schedule_parent_downstream`, `observe_late_source`) carries the `transform
+plan` command and its `edits` payload: hand both to the transform workflow,
+which pipes the payload to `--edits-file -`; `schedule_after_arrival` names
+the entry and leaves the new time to the person. `snapshots.series: none` means no baseline was committed, so a
 confirmed cause is present now and when it entered the break is unseen. The
 repair in `next_steps` is a `transform` plan for the transform workflow to
 author; diagnosis writes nothing. Each step also carries a `code` naming the
