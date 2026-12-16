@@ -2480,6 +2480,26 @@
     "path": "plugins/everclear077/codex-learning-plugin/skills/learn-core/SKILL.md"
   },
   {
+    "plugin": "dealportrait-skills",
+    "skill": "audit-to-offer",
+    "path": "plugins/dealportrait/skills/skills/audit-to-offer/SKILL.md"
+  },
+  {
+    "plugin": "dealportrait-skills",
+    "skill": "agency-retainer-pitch",
+    "path": "plugins/dealportrait/skills/skills/agency-retainer-pitch/SKILL.md"
+  },
+  {
+    "plugin": "dealportrait-skills",
+    "skill": "b2b-sales-proposal",
+    "path": "plugins/dealportrait/skills/skills/b2b-sales-proposal/SKILL.md"
+  },
+  {
+    "plugin": "dealportrait-skills",
+    "skill": "saas-roi-business-case",
+    "path": "plugins/dealportrait/skills/skills/saas-roi-business-case/SKILL.md"
+  },
+  {
     "plugin": "debt-ops",
     "skill": "metrics",
     "path": "plugins/bcanfield/agentic-tech-debt/skills/metrics/SKILL.md"
@@ -5385,6 +5405,11 @@
     "path": "plugins/plastic-labs/codex-honcho/skills/honcho-memory/SKILL.md"
   },
   {
+    "plugin": "hopper-documentation",
+    "skill": "hopper-documentation",
+    "path": "plugins/jonathanpah/hopper-documentation/skills/hopper-documentation/SKILL.md"
+  },
+  {
     "plugin": "hotl",
     "skill": "verification-before-completion",
     "path": "plugins/yimwoo/hotl-plugin/skills/verification-before-completion/SKILL.md"
@@ -6138,6 +6163,11 @@
     "plugin": "loom",
     "skill": "loom-switch",
     "path": "plugins/ClickHouse/loom/skills/loom-switch/SKILL.md"
+  },
+  {
+    "plugin": "loom",
+    "skill": "loom-runs",
+    "path": "plugins/ClickHouse/loom/skills/loom-runs/SKILL.md"
   },
   {
     "plugin": "loom",
@@ -7858,6 +7888,11 @@
     "plugin": "quiver",
     "skill": "ship",
     "path": "plugins/yagizdo/quiver/skills/ship/SKILL.md"
+  },
+  {
+    "plugin": "quorumproof-verify",
+    "skill": "quorumproof-verify",
+    "path": "plugins/Quorum-Proof/quorumproof-verify/skills/quorumproof-verify/SKILL.md"
   },
   {
     "plugin": "rag-reviewer",

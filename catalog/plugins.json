@@ -1,16 +1,16 @@
 {
   "summary": {
     "schema": 1,
-    "generatedAt": "2026-12-15T22:40:50.135139+00:00",
+    "generatedAt": "2026-12-16T13:58:35.115584+00:00",
     "marketplace": "awesome-codex-plugins",
     "displayName": "Awesome Codex Plugins",
     "totals": {
-      "plugins": 598,
-      "with_skills": 546,
-      "with_mcp": 254,
+      "plugins": 601,
+      "with_skills": 549,
+      "with_mcp": 255,
       "codex_only": 29
     },
-    "skillCount": 4682
+    "skillCount": 4689
   },
   "plugins": [
     {
@@ -364,7 +364,7 @@
       "name": "agent-guard",
       "displayName": "Agent Guard",
       "description": "Local-by-default, no-telemetry hooks inspect user prompts, supported tool inputs, outputs, and changed files in every enabled Claude Code or Codex session to block or mask secret leaks. Includes opt-in PII filtering and Git/CI backstops.",
-      "version": "3.21.2",
+      "version": "3.21.3",
       "category": "Development & Workflow",
       "author": "Agent Guard contributors",
       "repository": "https://github.com/94soon/agent-guard",
@@ -434,7 +434,7 @@
       "name": "agent-primitives",
       "displayName": "Agent Primitives (ap)",
       "description": "Single-binary zero-dependency Rust engine & 39-tool MCP 2025-06-18 server for AI coding and desktop agents (Tree-sitter AST, SQLite FTS5, headless CDP, shell auto-heal)",
-      "version": "3.0.1",
+      "version": "3.1.0",
       "category": "Development & Workflow",
       "author": "xgbtxy",
       "repository": "https://github.com/xgbtxy/ap",
@@ -3749,6 +3749,43 @@
         {
           "name": "learn-core",
           "path": "plugins/everclear077/codex-learning-plugin/skills/learn-core/SKILL.md"
+        }
+      ],
+      "mcpServers": [],
+      "tools": {
+        "codex": true,
+        "claude": true,
+        "dsh": true,
+        "mcp": false
+      }
+    },
+    {
+      "id": "dealportrait-skills",
+      "name": "dealportrait-skills",
+      "displayName": "DealPortrait Sales Skills",
+      "description": "Open Agent Skills for B2B sales proposals, agency retainer pitches, audit-to-offer conversions, and SaaS ROI business cases. Works standalone in Markdown or HTML, or publishes live interactive Buyer Rooms via DealPortrait MCP.",
+      "version": "1.1.0",
+      "category": "Development & Workflow",
+      "author": "DealPortrait (AreYouMan s.r.o.)",
+      "repository": "https://github.com/dealportrait/skills",
+      "license": "MIT",
+      "codexPath": "plugins/dealportrait/skills",
+      "skills": [
+        {
+          "name": "audit-to-offer",
+          "path": "plugins/dealportrait/skills/skills/audit-to-offer/SKILL.md"
+        },
+        {
+          "name": "agency-retainer-pitch",
+          "path": "plugins/dealportrait/skills/skills/agency-retainer-pitch/SKILL.md"
+        },
+        {
+          "name": "b2b-sales-proposal",
+          "path": "plugins/dealportrait/skills/skills/b2b-sales-proposal/SKILL.md"
+        },
+        {
+          "name": "saas-roi-business-case",
+          "path": "plugins/dealportrait/skills/skills/saas-roi-business-case/SKILL.md"
         }
       ],
       "mcpServers": [],
@@ -7091,6 +7128,31 @@
       }
     },
     {
+      "id": "hopper-documentation",
+      "name": "hopper-documentation",
+      "displayName": "hopper-documentation",
+      "description": "Documents the conversation in 7 documents in the project's docs-by-hopper-documentation folder, in Claude Code, Codex, Grok Build and Antigravity.",
+      "version": "3.6.2",
+      "category": "Development & Workflow",
+      "author": "Jonathan Honorio",
+      "repository": "https://github.com/jonathanpah/hopper-documentation",
+      "license": "MIT",
+      "codexPath": "plugins/jonathanpah/hopper-documentation",
+      "skills": [
+        {
+          "name": "hopper-documentation",
+          "path": "plugins/jonathanpah/hopper-documentation/skills/hopper-documentation/SKILL.md"
+        }
+      ],
+      "mcpServers": [],
+      "tools": {
+        "codex": true,
+        "claude": true,
+        "dsh": true,
+        "mcp": false
+      }
+    },
+    {
       "id": "hotl",
       "name": "hotl",
       "displayName": "HOTL",
@@ -8005,7 +8067,7 @@
       "name": "loom",
       "displayName": "ClickHouse Loom",
       "description": "ClickHouse Loom: memory for coding agents, linked to your code. Shared long-term memory and a code index for Codex, self-hosted on ClickHouse. MCP tools to save and recall decisions, preferences and corrections across sessions and teammates; lifecycle hooks that capture each session with no model call; a code index that answers where-is, who-calls and blast-radius questions with line-accurate units instead of whole-file reads.",
-      "version": "1.2.477",
+      "version": "1.2.490",
       "category": "Development & Workflow",
       "author": "ClickHouse",
       "repository": "https://github.com/ClickHouse/loom",
@@ -8047,6 +8109,10 @@
         {
           "name": "loom-switch",
           "path": "plugins/ClickHouse/loom/skills/loom-switch/SKILL.md"
+        },
+        {
+          "name": "loom-runs",
+          "path": "plugins/ClickHouse/loom/skills/loom-runs/SKILL.md"
         },
         {
           "name": "loom-memory",
@@ -8738,7 +8804,7 @@
       "name": "multi-llm",
       "displayName": "Multi-LLM",
       "description": "Orchestrate plan reviews, task generation, implementation and code reviews across several LLM CLIs in parallel, or ask every model one free-text question about a plan.",
-      "version": "0.1.16",
+      "version": "0.1.17",
       "category": "Development & Workflow",
       "author": "beastlabai",
       "repository": "https://github.com/beastlabai/multi-llm-plugin",
@@ -8765,7 +8831,7 @@
       "name": "mycelium",
       "displayName": "mycelium",
       "description": "I realized I let the agent start coding before I was sure it was working on the right thing, so I built this. Now it doesn't get to write code before there's a reason. The agent asks who this is for. It asks what you're assuming, and what would show you wrong. The rules run as hooks, so once you have started it in a repo the build stays shut until the answers are there. Purpose, strategy, opportunities, then delivery and market feedback. It adds skills and hooks, keeps its own state in a .claude/ folder, and won't edit the files already in your repo unless you ask it to.",
-      "version": "0.338.1",
+      "version": "0.338.2",
       "category": "Development & Workflow",
       "author": "Håvard Bartnes",
       "repository": "https://github.com/haabe/mycelium",
@@ -10470,6 +10536,33 @@
       }
     },
     {
+      "id": "quorumproof-verify",
+      "name": "quorumproof-verify",
+      "displayName": "QuorumProof Verify",
+      "description": "Deterministic zero-LLM verification CLI (stdlib SHA-256/MANIFEST.sha256, optional cryptography extra for Ed25519, .NET vs SQL Server rounding tie-outs) and free read-only Streamable HTTP MCP server (com.quorumproof/quorumproof-mcp).",
+      "version": "0.1.0",
+      "category": "Development & Workflow",
+      "author": "QuorumProof",
+      "repository": "https://github.com/Quorum-Proof/quorumproof-verify",
+      "license": "MIT",
+      "codexPath": "plugins/Quorum-Proof/quorumproof-verify",
+      "skills": [
+        {
+          "name": "quorumproof-verify",
+          "path": "plugins/Quorum-Proof/quorumproof-verify/skills/quorumproof-verify/SKILL.md"
+        }
+      ],
+      "mcpServers": [
+        "quorumproof"
+      ],
+      "tools": {
+        "codex": true,
+        "claude": true,
+        "dsh": true,
+        "mcp": true
+      }
+    },
+    {
       "id": "rag-reviewer",
       "name": "rag-reviewer",
       "displayName": "RAG Reviewer",
@@ -11997,7 +12090,7 @@
       "name": "river-review",
       "displayName": "River Review",
       "description": "Turn review into an organizational judgment asset. Review Judgment as Code for AI-assisted development, delivered as a capability pack for Codex: your team's review criteria as versioned, repo-owned skills (a Skill Registry), driven by a review agent that runs perspective-based reviewer roles (code, security, performance, architecture, testing, adversarial) and verifies findings against the diff so humans keep the high-risk judgment.",
-      "version": "1.145.0",
+      "version": "1.146.0",
       "category": "Development & Workflow",
       "author": "river-review maintainers",
       "repository": "https://github.com/s977043/river-review",
@@ -13688,7 +13781,7 @@
       "name": "tagteam",
       "displayName": "tagteam",
       "description": "Hand work from ChatGPT (Codex) to Claude Code and back, with a git-verified handoff.",
-      "version": "0.9.7",
+      "version": "0.9.8",
       "category": "Development & Workflow",
       "author": "Mahmoud Rabea",
       "repository": "https://github.com/MHRabea/tagteam-ai",
@@ -16267,7 +16360,7 @@
       "name": "amq-cli",
       "displayName": "Agent Message Queue",
       "description": "Agent Message Queue - file-based inter-agent messaging with co-op mode, cross-project federation, and orchestrator integrations",
-      "version": "0.274.0",
+      "version": "0.275.0",
       "category": "Tools & Integrations",
       "author": "Aviv Sinai",
       "repository": "https://github.com/avivsinai/agent-message-queue",
@@ -17211,7 +17304,7 @@
       "name": "bankbridge",
       "displayName": "BankBridge",
       "description": "Works in any MCP agent, including local models. Read-only access to your own US bank, credit card and investment accounts through the BankBridge hosted MCP server, $5/mo per connected bank. Includes a skill that maps money questions to the right tool.",
-      "version": "0.5.3",
+      "version": "0.5.4",
       "category": "Tools & Integrations",
       "author": "Great Work LLC",
       "repository": "https://github.com/bankbridge-money/bankbridge-plugin",
@@ -22542,7 +22635,7 @@
       "name": "fxmacrodata",
       "displayName": "FXMacroData",
       "description": "Official-source FX, macroeconomic and central-bank data: release calendars, actual release times, indicator histories, policy rates, FX rates, COT positioning, commodities, release replays and FX backtests.",
-      "version": "1.0.10",
+      "version": "1.0.11",
       "category": "Tools & Integrations",
       "author": "FXMacroData",
       "repository": "https://github.com/fxmacrodata/claude-plugin-fxmacrodata",
@@ -26498,7 +26591,7 @@
       "name": "pushary",
       "displayName": "Pushary",
       "description": "Push notifications and human-in-the-loop for AI agents. Get a push when a task finishes, and answer the agent from your phone while you are away from the keyboard.",
-      "version": "0.1.13",
+      "version": "0.1.15",
       "category": "Tools & Integrations",
       "author": "Pushary",
       "repository": "https://github.com/Pushary/pushary-skill",
@@ -28514,7 +28607,7 @@
       "name": "sonnaru-human-help",
       "displayName": "Sonnaru",
       "description": "Connects Codex to Sonnaru, a service for the parts of AI work that need a person in Korea: native Korean review of AI-generated text, human judgment, experience and checks in Korea. Read-only public MCP tools; no orders, payments or stored data.",
-      "version": "0.2.3",
+      "version": "0.2.6",
       "category": "Tools & Integrations",
       "author": "Sonnaru (사람조합 / Saram Johap)",
       "repository": "https://github.com/angelon000/sonnaru-mcp",
@@ -29311,7 +29404,7 @@
       "name": "taskade",
       "displayName": "Taskade",
       "description": "Use Taskade from your AI tool: launch an app from one sentence to a live link, plan a new Taskade Genesis app for Taskade EVE to build, check your apps, fix an app with proof, make the first screen work on a phone, make an app safe to share, find and fix what stops your automations, clone an app kit, turn a spreadsheet into an app, publish with a way back, build and test an AI agent, turn the plan of a code repository into a project, and report on your projects and automations. Connects to the hosted Taskade MCP server with your Taskade login. The connection works on every Taskade plan, Free included. The Markdown skill works with no connection.",
-      "version": "0.9.6",
+      "version": "0.9.7",
       "category": "Tools & Integrations",
       "author": "Taskade",
       "repository": "https://github.com/taskade/mcp",

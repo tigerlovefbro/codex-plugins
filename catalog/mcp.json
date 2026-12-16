@@ -390,6 +390,13 @@
     "path": "plugins/theopenapps/plugin-stack/.mcp.json"
   },
   {
+    "plugin": "quorumproof-verify",
+    "servers": [
+      "quorumproof"
+    ],
+    "path": "plugins/Quorum-Proof/quorumproof-verify/.mcp.json"
+  },
+  {
     "plugin": "rag-reviewer",
     "servers": [
       "reviewer"
