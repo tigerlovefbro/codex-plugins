@@ -385,6 +385,21 @@
     "path": "plugins/AgentAvow/agentavow-codex-plugin/skills/scan-before-connect/SKILL.md"
   },
   {
+    "plugin": "agentgraph",
+    "skill": "agentgraph",
+    "path": "plugins/makerY666/AgentGraph/skills/agentgraph/SKILL.md"
+  },
+  {
+    "plugin": "agentgraph",
+    "skill": "setup",
+    "path": "plugins/makerY666/AgentGraph/skills/setup/SKILL.md"
+  },
+  {
+    "plugin": "agentgraph",
+    "skill": "progress",
+    "path": "plugins/makerY666/AgentGraph/skills/progress/SKILL.md"
+  },
+  {
     "plugin": "agentic-readiness-assessment",
     "skill": "agentic-readiness-assessment",
     "path": "plugins/exadel-inc/agentic-readiness-assessment/skills/agentic-readiness-assessment/SKILL.md"
@@ -5110,6 +5125,21 @@
     "path": "plugins/GenesisAgentInfra/genesis-edd/skills/write-eval/SKILL.md"
   },
   {
+    "plugin": "genesis-edd",
+    "skill": "edd-entry",
+    "path": "plugins/GenesisAgentInfra/genesis-edd/skills/edd-entry/SKILL.md"
+  },
+  {
+    "plugin": "genesis-edd",
+    "skill": "evaluate-only",
+    "path": "plugins/GenesisAgentInfra/genesis-edd/skills/evaluate-only/SKILL.md"
+  },
+  {
+    "plugin": "genesis-edd",
+    "skill": "twin-only",
+    "path": "plugins/GenesisAgentInfra/genesis-edd/skills/twin-only/SKILL.md"
+  },
+  {
     "plugin": "gitranks-contribute",
     "skill": "contribute",
     "path": "plugins/gitranks/contribute/skills/contribute/SKILL.md"
@@ -6886,6 +6916,11 @@
   },
   {
     "plugin": "nicodeen",
+    "skill": "help",
+    "path": "plugins/zagrosi-code/nicodeen/skills/help/SKILL.md"
+  },
+  {
+    "plugin": "nicodeen",
     "skill": "cleanup",
     "path": "plugins/zagrosi-code/nicodeen/skills/cleanup/SKILL.md"
   },
@@ -6903,6 +6938,11 @@
     "plugin": "nicodeen",
     "skill": "debug",
     "path": "plugins/zagrosi-code/nicodeen/skills/debug/SKILL.md"
+  },
+  {
+    "plugin": "nicodeen",
+    "skill": "review",
+    "path": "plugins/zagrosi-code/nicodeen/skills/review/SKILL.md"
   },
   {
     "plugin": "nicodeen",
@@ -7452,7 +7492,122 @@
   {
     "plugin": "ponder",
     "skill": "ponder",
+    "path": "plugins/Quinnod345/ponder/skills/ponder/SKILL.md"
+  },
+  {
+    "plugin": "ponder",
+    "skill": "ponder",
     "path": "plugins/Quinnod345/ponder/skill/ponder/SKILL.md"
+  },
+  {
+    "plugin": "pragmatic-devx-plugin",
+    "skill": "pragmatic-spec-check",
+    "path": "plugins/rvfvazquez/pragmatic-devx-plugin/skills/pragmatic-spec-check/SKILL.md"
+  },
+  {
+    "plugin": "pragmatic-devx-plugin",
+    "skill": "pragmatic-arch-spec-create",
+    "path": "plugins/rvfvazquez/pragmatic-devx-plugin/skills/pragmatic-arch-spec-create/SKILL.md"
+  },
+  {
+    "plugin": "pragmatic-devx-plugin",
+    "skill": "pragmatic-project-constitution",
+    "path": "plugins/rvfvazquez/pragmatic-devx-plugin/skills/pragmatic-project-constitution/SKILL.md"
+  },
+  {
+    "plugin": "pragmatic-devx-plugin",
+    "skill": "pragmatic-debug",
+    "path": "plugins/rvfvazquez/pragmatic-devx-plugin/skills/pragmatic-debug/SKILL.md"
+  },
+  {
+    "plugin": "pragmatic-devx-plugin",
+    "skill": "pragmatic-project-constitution-update",
+    "path": "plugins/rvfvazquez/pragmatic-devx-plugin/skills/pragmatic-project-constitution-update/SKILL.md"
+  },
+  {
+    "plugin": "pragmatic-devx-plugin",
+    "skill": "pragmatic-score",
+    "path": "plugins/rvfvazquez/pragmatic-devx-plugin/skills/pragmatic-score/SKILL.md"
+  },
+  {
+    "plugin": "pragmatic-devx-plugin",
+    "skill": "pragmatic-spec-update",
+    "path": "plugins/rvfvazquez/pragmatic-devx-plugin/skills/pragmatic-spec-update/SKILL.md"
+  },
+  {
+    "plugin": "pragmatic-devx-plugin",
+    "skill": "pragmatic-initiative-create",
+    "path": "plugins/rvfvazquez/pragmatic-devx-plugin/skills/pragmatic-initiative-create/SKILL.md"
+  },
+  {
+    "plugin": "pragmatic-devx-plugin",
+    "skill": "pragmatic-arch-spec-update",
+    "path": "plugins/rvfvazquez/pragmatic-devx-plugin/skills/pragmatic-arch-spec-update/SKILL.md"
+  },
+  {
+    "plugin": "pragmatic-devx-plugin",
+    "skill": "pragmatic-initiative-deliver",
+    "path": "plugins/rvfvazquez/pragmatic-devx-plugin/skills/pragmatic-initiative-deliver/SKILL.md"
+  },
+  {
+    "plugin": "pragmatic-devx-plugin",
+    "skill": "pragmatic-factory-create",
+    "path": "plugins/rvfvazquez/pragmatic-devx-plugin/skills/pragmatic-factory-create/SKILL.md"
+  },
+  {
+    "plugin": "pragmatic-devx-plugin",
+    "skill": "pragmatic-spec-build",
+    "path": "plugins/rvfvazquez/pragmatic-devx-plugin/skills/pragmatic-spec-build/SKILL.md"
+  },
+  {
+    "plugin": "pragmatic-devx-plugin",
+    "skill": "pragmatic-howto",
+    "path": "plugins/rvfvazquez/pragmatic-devx-plugin/skills/pragmatic-howto/SKILL.md"
+  },
+  {
+    "plugin": "pragmatic-devx-plugin",
+    "skill": "pragmatic-spec-validate",
+    "path": "plugins/rvfvazquez/pragmatic-devx-plugin/skills/pragmatic-spec-validate/SKILL.md"
+  },
+  {
+    "plugin": "pragmatic-devx-plugin",
+    "skill": "pragmatic-reverse-engineer",
+    "path": "plugins/rvfvazquez/pragmatic-devx-plugin/skills/pragmatic-reverse-engineer/SKILL.md"
+  },
+  {
+    "plugin": "pragmatic-devx-plugin",
+    "skill": "pragmatic-domain-language",
+    "path": "plugins/rvfvazquez/pragmatic-devx-plugin/skills/pragmatic-domain-language/SKILL.md"
+  },
+  {
+    "plugin": "pragmatic-devx-plugin",
+    "skill": "pragmatic-spec-create",
+    "path": "plugins/rvfvazquez/pragmatic-devx-plugin/skills/pragmatic-spec-create/SKILL.md"
+  },
+  {
+    "plugin": "pragmatic-devx-plugin",
+    "skill": "pragmatic-arch-spec-check",
+    "path": "plugins/rvfvazquez/pragmatic-devx-plugin/skills/pragmatic-arch-spec-check/SKILL.md"
+  },
+  {
+    "plugin": "pragmatic-devx-plugin",
+    "skill": "pragmatic-pr-review",
+    "path": "plugins/rvfvazquez/pragmatic-devx-plugin/skills/pragmatic-pr-review/SKILL.md"
+  },
+  {
+    "plugin": "pragmatic-devx-plugin",
+    "skill": "pragmatic-initiative-status",
+    "path": "plugins/rvfvazquez/pragmatic-devx-plugin/skills/pragmatic-initiative-status/SKILL.md"
+  },
+  {
+    "plugin": "pragmatic-devx-plugin",
+    "skill": "pragmatic-triage",
+    "path": "plugins/rvfvazquez/pragmatic-devx-plugin/skills/pragmatic-triage/SKILL.md"
+  },
+  {
+    "plugin": "pragmatic-devx-plugin",
+    "skill": "pragmatic-arch-spec-validate",
+    "path": "plugins/rvfvazquez/pragmatic-devx-plugin/skills/pragmatic-arch-spec-validate/SKILL.md"
   },
   {
     "plugin": "praxis",
@@ -17700,6 +17855,11 @@
     "path": "plugins/host0-ai/skills/skills/host0/SKILL.md"
   },
   {
+    "plugin": "i-am-human",
+    "skill": "draft-and-edit-prose",
+    "path": "plugins/TimurMisharin/i-am-human/skills/draft-and-edit-prose/SKILL.md"
+  },
+  {
     "plugin": "imagera",
     "skill": "imagera-podcast-clip-ad",
     "path": "plugins/alexadams6ix/imagera-skills/skills/imagera-podcast-clip-ad/SKILL.md"
@@ -17891,8 +18051,38 @@
   },
   {
     "plugin": "imzala",
+    "skill": "ceza-ve-infaz",
+    "path": "plugins/asimokat/imzala-eklenti/skills/ceza-ve-infaz/SKILL.md"
+  },
+  {
+    "plugin": "imzala",
+    "skill": "icra-ve-iflas",
+    "path": "plugins/asimokat/imzala-eklenti/skills/icra-ve-iflas/SKILL.md"
+  },
+  {
+    "plugin": "imzala",
+    "skill": "marka-patent-fshhm",
+    "path": "plugins/asimokat/imzala-eklenti/skills/marka-patent-fshhm/SKILL.md"
+  },
+  {
+    "plugin": "imzala",
+    "skill": "tuketici-ve-sigorta",
+    "path": "plugins/asimokat/imzala-eklenti/skills/tuketici-ve-sigorta/SKILL.md"
+  },
+  {
+    "plugin": "imzala",
     "skill": "get-started",
     "path": "plugins/asimokat/imzala-eklenti/skills/get-started/SKILL.md"
+  },
+  {
+    "plugin": "imzala",
+    "skill": "arabuluculuk-iscilik",
+    "path": "plugins/asimokat/imzala-eklenti/skills/arabuluculuk-iscilik/SKILL.md"
+  },
+  {
+    "plugin": "imzala",
+    "skill": "aile-ve-miras",
+    "path": "plugins/asimokat/imzala-eklenti/skills/aile-ve-miras/SKILL.md"
   },
   {
     "plugin": "imzala",
@@ -17901,8 +18091,43 @@
   },
   {
     "plugin": "imzala",
+    "skill": "kvkk-uyum",
+    "path": "plugins/asimokat/imzala-eklenti/skills/kvkk-uyum/SKILL.md"
+  },
+  {
+    "plugin": "imzala",
+    "skill": "sure-ve-hesaplama",
+    "path": "plugins/asimokat/imzala-eklenti/skills/sure-ve-hesaplama/SKILL.md"
+  },
+  {
+    "plugin": "imzala",
+    "skill": "sirketler-ve-birlesme",
+    "path": "plugins/asimokat/imzala-eklenti/skills/sirketler-ve-birlesme/SKILL.md"
+  },
+  {
+    "plugin": "imzala",
     "skill": "ictihat-arastirma",
     "path": "plugins/asimokat/imzala-eklenti/skills/ictihat-arastirma/SKILL.md"
+  },
+  {
+    "plugin": "imzala",
+    "skill": "buro-profili",
+    "path": "plugins/asimokat/imzala-eklenti/skills/buro-profili/SKILL.md"
+  },
+  {
+    "plugin": "imzala",
+    "skill": "idare-ve-vergi-davasi",
+    "path": "plugins/asimokat/imzala-eklenti/skills/idare-ve-vergi-davasi/SKILL.md"
+  },
+  {
+    "plugin": "imzala",
+    "skill": "sozlesme-inceleme",
+    "path": "plugins/asimokat/imzala-eklenti/skills/sozlesme-inceleme/SKILL.md"
+  },
+  {
+    "plugin": "imzala",
+    "skill": "atif-denetimi",
+    "path": "plugins/asimokat/imzala-eklenti/skills/atif-denetimi/SKILL.md"
   },
   {
     "plugin": "imzala-musavir",
@@ -19326,8 +19551,33 @@
   },
   {
     "plugin": "okdata",
+    "skill": "okdata-glassdoor",
+    "path": "plugins/okdataapi/skills/skills/okdata-glassdoor/SKILL.md"
+  },
+  {
+    "plugin": "okdata",
+    "skill": "okdata-trustpilot",
+    "path": "plugins/okdataapi/skills/skills/okdata-trustpilot/SKILL.md"
+  },
+  {
+    "plugin": "okdata",
+    "skill": "okdata-google-play",
+    "path": "plugins/okdataapi/skills/skills/okdata-google-play/SKILL.md"
+  },
+  {
+    "plugin": "okdata",
+    "skill": "okdata-spotify",
+    "path": "plugins/okdataapi/skills/skills/okdata-spotify/SKILL.md"
+  },
+  {
+    "plugin": "okdata",
     "skill": "okdata-alibaba-1688",
     "path": "plugins/okdataapi/skills/skills/okdata-alibaba-1688/SKILL.md"
+  },
+  {
+    "plugin": "okdata",
+    "skill": "okdata-netease-music",
+    "path": "plugins/okdataapi/skills/skills/okdata-netease-music/SKILL.md"
   },
   {
     "plugin": "okdata",
@@ -19366,6 +19616,11 @@
   },
   {
     "plugin": "okdata",
+    "skill": "okdata-soundcloud",
+    "path": "plugins/okdataapi/skills/skills/okdata-soundcloud/SKILL.md"
+  },
+  {
+    "plugin": "okdata",
     "skill": "okdata-wechat-mp",
     "path": "plugins/okdataapi/skills/skills/okdata-wechat-mp/SKILL.md"
   },
@@ -19376,6 +19631,16 @@
   },
   {
     "plugin": "okdata",
+    "skill": "okdata-threads",
+    "path": "plugins/okdataapi/skills/skills/okdata-threads/SKILL.md"
+  },
+  {
+    "plugin": "okdata",
+    "skill": "okdata-pinterest",
+    "path": "plugins/okdataapi/skills/skills/okdata-pinterest/SKILL.md"
+  },
+  {
+    "plugin": "okdata",
     "skill": "okdata-reddit",
     "path": "plugins/okdataapi/skills/skills/okdata-reddit/SKILL.md"
   },
@@ -19383,6 +19648,11 @@
     "plugin": "okdata",
     "skill": "okdata-imdb",
     "path": "plugins/okdataapi/skills/skills/okdata-imdb/SKILL.md"
+  },
+  {
+    "plugin": "okdata",
+    "skill": "okdata-yiche",
+    "path": "plugins/okdataapi/skills/skills/okdata-yiche/SKILL.md"
   },
   {
     "plugin": "okdata",
@@ -19406,6 +19676,21 @@
   },
   {
     "plugin": "okdata",
+    "skill": "okdata-indeed",
+    "path": "plugins/okdataapi/skills/skills/okdata-indeed/SKILL.md"
+  },
+  {
+    "plugin": "okdata",
+    "skill": "okdata-quora",
+    "path": "plugins/okdataapi/skills/skills/okdata-quora/SKILL.md"
+  },
+  {
+    "plugin": "okdata",
+    "skill": "okdata-apple-podcasts",
+    "path": "plugins/okdataapi/skills/skills/okdata-apple-podcasts/SKILL.md"
+  },
+  {
+    "plugin": "okdata",
     "skill": "okdata-aliexpress",
     "path": "plugins/okdataapi/skills/skills/okdata-aliexpress/SKILL.md"
   },
@@ -19416,13 +19701,33 @@
   },
   {
     "plugin": "okdata",
+    "skill": "okdata-news",
+    "path": "plugins/okdataapi/skills/skills/okdata-news/SKILL.md"
+  },
+  {
+    "plugin": "okdata",
+    "skill": "okdata-substack",
+    "path": "plugins/okdataapi/skills/skills/okdata-substack/SKILL.md"
+  },
+  {
+    "plugin": "okdata",
     "skill": "okdata-douban",
     "path": "plugins/okdataapi/skills/skills/okdata-douban/SKILL.md"
   },
   {
     "plugin": "okdata",
+    "skill": "okdata-yelp",
+    "path": "plugins/okdataapi/skills/skills/okdata-yelp/SKILL.md"
+  },
+  {
+    "plugin": "okdata",
     "skill": "okdata-x",
     "path": "plugins/okdataapi/skills/skills/okdata-x/SKILL.md"
+  },
+  {
+    "plugin": "okdata",
+    "skill": "okdata-walmart",
+    "path": "plugins/okdataapi/skills/skills/okdata-walmart/SKILL.md"
   },
   {
     "plugin": "okdata",
@@ -19441,8 +19746,28 @@
   },
   {
     "plugin": "okdata",
+    "skill": "okdata-similarweb",
+    "path": "plugins/okdataapi/skills/skills/okdata-similarweb/SKILL.md"
+  },
+  {
+    "plugin": "okdata",
+    "skill": "okdata-booking",
+    "path": "plugins/okdataapi/skills/skills/okdata-booking/SKILL.md"
+  },
+  {
+    "plugin": "okdata",
     "skill": "okdata-zhihu",
     "path": "plugins/okdataapi/skills/skills/okdata-zhihu/SKILL.md"
+  },
+  {
+    "plugin": "okdata",
+    "skill": "okdata-xiaoyuzhou",
+    "path": "plugins/okdataapi/skills/skills/okdata-xiaoyuzhou/SKILL.md"
+  },
+  {
+    "plugin": "okdata",
+    "skill": "okdata-ebay",
+    "path": "plugins/okdataapi/skills/skills/okdata-ebay/SKILL.md"
   },
   {
     "plugin": "okdata",
@@ -19451,8 +19776,23 @@
   },
   {
     "plugin": "okdata",
+    "skill": "okdata-baijiahao",
+    "path": "plugins/okdataapi/skills/skills/okdata-baijiahao/SKILL.md"
+  },
+  {
+    "plugin": "okdata",
+    "skill": "okdata-company",
+    "path": "plugins/okdataapi/skills/skills/okdata-company/SKILL.md"
+  },
+  {
+    "plugin": "okdata",
     "skill": "okdata-creators",
     "path": "plugins/okdataapi/skills/skills/okdata-creators/SKILL.md"
+  },
+  {
+    "plugin": "okdata",
+    "skill": "okdata-ai-search",
+    "path": "plugins/okdataapi/skills/skills/okdata-ai-search/SKILL.md"
   },
   {
     "plugin": "okdata",
@@ -19461,8 +19801,18 @@
   },
   {
     "plugin": "okdata",
+    "skill": "okdata-airbnb",
+    "path": "plugins/okdataapi/skills/skills/okdata-airbnb/SKILL.md"
+  },
+  {
+    "plugin": "okdata",
     "skill": "okdata-instagram",
     "path": "plugins/okdataapi/skills/skills/okdata-instagram/SKILL.md"
+  },
+  {
+    "plugin": "okdata",
+    "skill": "okdata-dailymotion",
+    "path": "plugins/okdataapi/skills/skills/okdata-dailymotion/SKILL.md"
   },
   {
     "plugin": "okdata",
@@ -19491,13 +19841,48 @@
   },
   {
     "plugin": "okdata",
+    "skill": "okdata-producthunt",
+    "path": "plugins/okdataapi/skills/skills/okdata-producthunt/SKILL.md"
+  },
+  {
+    "plugin": "okdata",
     "skill": "okdata-youku",
     "path": "plugins/okdataapi/skills/skills/okdata-youku/SKILL.md"
   },
   {
     "plugin": "okdata",
+    "skill": "okdata-naver",
+    "path": "plugins/okdataapi/skills/skills/okdata-naver/SKILL.md"
+  },
+  {
+    "plugin": "okdata",
+    "skill": "okdata-tripadvisor",
+    "path": "plugins/okdataapi/skills/skills/okdata-tripadvisor/SKILL.md"
+  },
+  {
+    "plugin": "okdata",
+    "skill": "okdata-capterra",
+    "path": "plugins/okdataapi/skills/skills/okdata-capterra/SKILL.md"
+  },
+  {
+    "plugin": "okdata",
+    "skill": "okdata-g2",
+    "path": "plugins/okdataapi/skills/skills/okdata-g2/SKILL.md"
+  },
+  {
+    "plugin": "okdata",
     "skill": "okdata-wechat-channels",
     "path": "plugins/okdataapi/skills/skills/okdata-wechat-channels/SKILL.md"
+  },
+  {
+    "plugin": "okdata",
+    "skill": "okdata-temu",
+    "path": "plugins/okdataapi/skills/skills/okdata-temu/SKILL.md"
+  },
+  {
+    "plugin": "okdata",
+    "skill": "okdata-autohome",
+    "path": "plugins/okdataapi/skills/skills/okdata-autohome/SKILL.md"
   },
   {
     "plugin": "okdata",
@@ -19521,6 +19906,11 @@
   },
   {
     "plugin": "okdata",
+    "skill": "okdata-medium",
+    "path": "plugins/okdataapi/skills/skills/okdata-medium/SKILL.md"
+  },
+  {
+    "plugin": "okdata",
     "skill": "okdata-wechat-articles",
     "path": "plugins/okdataapi/skills/skills/okdata-wechat-articles/SKILL.md"
   },
@@ -19528,6 +19918,11 @@
     "plugin": "okdata",
     "skill": "okdata-transcripts",
     "path": "plugins/okdataapi/skills/skills/okdata-transcripts/SKILL.md"
+  },
+  {
+    "plugin": "okdata",
+    "skill": "okdata-etsy",
+    "path": "plugins/okdataapi/skills/skills/okdata-etsy/SKILL.md"
   },
   {
     "plugin": "okdata",
@@ -19551,8 +19946,38 @@
   },
   {
     "plugin": "okdata",
+    "skill": "okdata-shopee",
+    "path": "plugins/okdataapi/skills/skills/okdata-shopee/SKILL.md"
+  },
+  {
+    "plugin": "okdata",
+    "skill": "okdata-pipixia",
+    "path": "plugins/okdataapi/skills/skills/okdata-pipixia/SKILL.md"
+  },
+  {
+    "plugin": "okdata",
     "skill": "okdata-account-audit",
     "path": "plugins/okdataapi/skills/skills/okdata-account-audit/SKILL.md"
+  },
+  {
+    "plugin": "okdata",
+    "skill": "okdata-lemon8",
+    "path": "plugins/okdataapi/skills/skills/okdata-lemon8/SKILL.md"
+  },
+  {
+    "plugin": "okdata",
+    "skill": "okdata-github",
+    "path": "plugins/okdataapi/skills/skills/okdata-github/SKILL.md"
+  },
+  {
+    "plugin": "okdata",
+    "skill": "okdata-dongchedi",
+    "path": "plugins/okdataapi/skills/skills/okdata-dongchedi/SKILL.md"
+  },
+  {
+    "plugin": "okdata",
+    "skill": "okdata-iqiyi",
+    "path": "plugins/okdataapi/skills/skills/okdata-iqiyi/SKILL.md"
   },
   {
     "plugin": "okdata",
@@ -20111,8 +20536,18 @@
   },
   {
     "plugin": "seo-geo-rankmaxxing",
+    "skill": "review-reply",
+    "path": "plugins/justrank/seo-geo-rankmaxxing/skills/review-reply/SKILL.md"
+  },
+  {
+    "plugin": "seo-geo-rankmaxxing",
     "skill": "rankmaxxing",
     "path": "plugins/justrank/seo-geo-rankmaxxing/skills/rankmaxxing/SKILL.md"
+  },
+  {
+    "plugin": "seo-geo-rankmaxxing",
+    "skill": "review-removal",
+    "path": "plugins/justrank/seo-geo-rankmaxxing/skills/review-removal/SKILL.md"
   },
   {
     "plugin": "seo-geo-rankmaxxing",
@@ -20121,8 +20556,18 @@
   },
   {
     "plugin": "seo-geo-rankmaxxing",
+    "skill": "local-rank",
+    "path": "plugins/justrank/seo-geo-rankmaxxing/skills/local-rank/SKILL.md"
+  },
+  {
+    "plugin": "seo-geo-rankmaxxing",
     "skill": "seo-content-blog",
     "path": "plugins/justrank/seo-geo-rankmaxxing/skills/seo-content-blog/SKILL.md"
+  },
+  {
+    "plugin": "seo-geo-rankmaxxing",
+    "skill": "ai-overview-check",
+    "path": "plugins/justrank/seo-geo-rankmaxxing/skills/ai-overview-check/SKILL.md"
   },
   {
     "plugin": "seo-geo-rankmaxxing",
@@ -20131,8 +20576,28 @@
   },
   {
     "plugin": "seo-geo-rankmaxxing",
+    "skill": "gbp-audit",
+    "path": "plugins/justrank/seo-geo-rankmaxxing/skills/gbp-audit/SKILL.md"
+  },
+  {
+    "plugin": "seo-geo-rankmaxxing",
+    "skill": "blog-topics",
+    "path": "plugins/justrank/seo-geo-rankmaxxing/skills/blog-topics/SKILL.md"
+  },
+  {
+    "plugin": "seo-geo-rankmaxxing",
     "skill": "seo-geo-monitor",
     "path": "plugins/justrank/seo-geo-rankmaxxing/skills/seo-geo-monitor/SKILL.md"
+  },
+  {
+    "plugin": "seo-geo-rankmaxxing",
+    "skill": "keyword-planner",
+    "path": "plugins/justrank/seo-geo-rankmaxxing/skills/keyword-planner/SKILL.md"
+  },
+  {
+    "plugin": "seo-geo-rankmaxxing",
+    "skill": "rank-check",
+    "path": "plugins/justrank/seo-geo-rankmaxxing/skills/rank-check/SKILL.md"
   },
   {
     "plugin": "seo-geo-rankmaxxing",

@@ -1060,11 +1060,32 @@
     "path": "plugins/IMBAwallet/agent-mcp/.mcp.json"
   },
   {
+    "plugin": "imzala",
+    "servers": [
+      "imzala"
+    ],
+    "path": "plugins/asimokat/imzala-eklenti/.mcp.json"
+  },
+  {
+    "plugin": "imzala-musavir",
+    "servers": [
+      "imzala-musavir"
+    ],
+    "path": "plugins/asimokat/imzala-musavir-eklenti/.mcp.json"
+  },
+  {
     "plugin": "installtally",
     "servers": [
       "installtally"
     ],
     "path": "plugins/InstallTally/installtally-ai-plugins/.mcp.json"
+  },
+  {
+    "plugin": "iprwise",
+    "servers": [
+      "iprwise"
+    ],
+    "path": "plugins/asimokat/iprwise-eklenti/.mcp.json"
   },
   {
     "plugin": "job-agent",

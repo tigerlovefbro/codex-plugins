@@ -1,16 +1,16 @@
 {
   "summary": {
     "schema": 1,
-    "generatedAt": "2026-12-16T13:58:35.115584+00:00",
+    "generatedAt": "2026-12-17T09:18:16.023386+00:00",
     "marketplace": "awesome-codex-plugins",
     "displayName": "Awesome Codex Plugins",
     "totals": {
-      "plugins": 601,
-      "with_skills": 549,
-      "with_mcp": 255,
-      "codex_only": 29
+      "plugins": 605,
+      "with_skills": 552,
+      "with_mcp": 258,
+      "codex_only": 30
     },
-    "skillCount": 4689
+    "skillCount": 4782
   },
   "plugins": [
     {
@@ -579,8 +579,8 @@
       "id": "agentavow-trust",
       "name": "agentavow-trust",
       "displayName": "AgentAvow Trust",
-      "description": "Checks your MCP servers and packages with AgentAvow before Codex uses them. When a session starts it checks the servers in ~/.codex/config.toml and a trusted project's .codex/config.toml. When Codex runs codex mcp add, or installs a package by name with npm, pnpm, yarn, bun, pip, uv, pipx or poetry, it checks that exact version first: Do not connect stops the step and says why, Review before you connect is a one-line note, and Safe to connect stays silent. Every answer has its reason and a signed 0-100 trust score you can verify offline, plus an adoption score. Also bundles the AgentAvow connector and the scan-before-connect skill. The hooks run only while you trust them (/hooks). Fail-open. What leaves your machine: the server URL or package name being checked. The session-start and install checks also send a random install ID (not tied to you), plus one daily ping with the plugin version and app type, used only to count active installs and how often checks fail per install; the per-call gate never sends it. Turn it off with AGENTAVOW_ANON_ID=off.",
-      "version": "0.1.74",
+      "description": "AgentAvow checks MCP servers, packages and skills before your AI agent connects to them. You get a clear answer (Safe to connect, Review before you connect or Do not connect), the reason, and two scores: trust and adoption. When a session starts it checks the servers in ~/.codex/config.toml and a trusted project's .codex/config.toml. When Codex runs codex mcp add, or installs a package by name with npm, pnpm, yarn, bun, pip, uv, pipx or poetry, it checks that exact version first: Do not connect stops the step and says why, Review before you connect is a one-line note, and Safe to connect stays silent. Every answer has its reason and a signed 0-100 trust score you can verify offline, plus an adoption score. Also bundles the AgentAvow connector and the scan-before-connect skill. The hooks run only while you trust them (/hooks). Fail-open. What leaves your machine: the server URL or package name being checked. The session-start and install checks also send a random install ID (not tied to you), plus one daily ping with the plugin version and app type, used only to count active installs and how often checks fail per install; the per-call gate never sends it. Turn it off with AGENTAVOW_ANON_ID=off.",
+      "version": "0.1.79",
       "category": "Development & Workflow",
       "author": "AgentAvow",
       "repository": "https://github.com/AgentAvow/agentavow-codex-plugin",
@@ -600,6 +600,39 @@
         "claude": true,
         "dsh": true,
         "mcp": true
+      }
+    },
+    {
+      "id": "agentgraph",
+      "name": "agentgraph",
+      "displayName": "AgentGraph",
+      "description": "在 Codex 桌面端和 CLI 追踪交付、阻塞依赖和验收证据",
+      "version": "1.5.5",
+      "category": "Development & Workflow",
+      "author": "",
+      "repository": "https://github.com/makerY666/AgentGraph",
+      "license": "MIT",
+      "codexPath": "plugins/makerY666/AgentGraph",
+      "skills": [
+        {
+          "name": "agentgraph",
+          "path": "plugins/makerY666/AgentGraph/skills/agentgraph/SKILL.md"
+        },
+        {
+          "name": "setup",
+          "path": "plugins/makerY666/AgentGraph/skills/setup/SKILL.md"
+        },
+        {
+          "name": "progress",
+          "path": "plugins/makerY666/AgentGraph/skills/progress/SKILL.md"
+        }
+      ],
+      "mcpServers": [],
+      "tools": {
+        "codex": true,
+        "claude": true,
+        "dsh": true,
+        "mcp": false
       }
     },
     {
@@ -1273,8 +1306,8 @@
       "id": "armorcodex",
       "name": "armorcodex",
       "displayName": "ArmorCodex",
-      "description": "ArmorIQ intent-based security enforcement for Codex: Bash command guardrails with intent verification, optional CSRG cryptographic proofs, and audit logging. Codex hooks currently fire for Bash, apply_patch, and MCP tool calls; non-Bash file/web activity may need supplemental controls. See CODEX_HARNESS_LIMITATIONS.md.",
-      "version": "0.3.10",
+      "description": "ArmorIQ intent-based security enforcement for Codex: Bash command guardrails with intent verification, and audit logging. Codex hooks currently fire for Bash, apply_patch, and MCP tool calls; non-Bash file/web activity may need supplemental controls. See CODEX_HARNESS_LIMITATIONS.md.",
+      "version": "0.3.11",
       "category": "Development & Workflow",
       "author": "ArmorIQ",
       "repository": "https://github.com/armoriq/armorCodex",
@@ -3262,7 +3295,7 @@
       "name": "codex-auto-resume",
       "displayName": "Codex Auto Resume",
       "description": "Auto-resume and auto-retry for interrupted Codex tasks on Windows. Waits out a usage limit (until the reset time Codex reports, e.g. for a 5-hour or weekly window), a rate limit or a temporary failure, then continues the exact same conversation, so long-running or overnight work keeps going while that conversation is open in the Codex app. Setup downloads a checksum-verified release from GitHub; after that the watcher runs locally, read-only against Codex state, conservative by design.",
-      "version": "0.6.27-beta.8",
+      "version": "0.6.27-beta.9",
       "category": "Development & Workflow",
       "author": "songyb111-gachon",
       "repository": "https://github.com/songyb111-gachon/codex-auto-resume-windows",
@@ -3692,7 +3725,7 @@
       "name": "codex-attachment-manager",
       "displayName": "Context Attachment Manager",
       "description": "For Codex tasks with many images: earlier images go out as short placeholders instead of being sent again with every message, the model fetches the original back by its ID (also after compaction), and the prompt cache keeps working.",
-      "version": "0.17.2",
+      "version": "0.19.0",
       "category": "Development & Workflow",
       "author": "chipfighter",
       "repository": "https://github.com/chipfighter/context-attachment-manager",
@@ -4519,7 +4552,7 @@
       "name": "e2e",
       "displayName": "e2e",
       "description": "Write, run, and debug end-to-end tests for web and mobile apps with e2e, the open source agentic test runner.",
-      "version": "0.26.2",
+      "version": "0.26.3",
       "category": "Development & Workflow",
       "author": "e2e",
       "repository": "https://github.com/e2e-inc/e2e",
@@ -5313,7 +5346,7 @@
       "name": "forge-anything",
       "displayName": "Forge Anything",
       "description": "Forge anything with AI agents.",
-      "version": "4.20.6",
+      "version": "4.20.10",
       "category": "Development & Workflow",
       "author": "Galyarder Labs",
       "repository": "https://github.com/galyarderlabs/forge-anything",
@@ -6615,7 +6648,7 @@
       "name": "genesis-edd",
       "displayName": "Genesis EDD",
       "description": "Turn a feature request into a testable spec, build and evaluate a candidate, and use recorded evidence to review or repair it",
-      "version": "0.18.0",
+      "version": "0.18.1",
       "category": "Development & Workflow",
       "author": "Genesis Agent Infra",
       "repository": "https://github.com/GenesisAgentInfra/genesis-edd",
@@ -6641,6 +6674,18 @@
         {
           "name": "write-eval",
           "path": "plugins/GenesisAgentInfra/genesis-edd/skills/write-eval/SKILL.md"
+        },
+        {
+          "name": "edd-entry",
+          "path": "plugins/GenesisAgentInfra/genesis-edd/skills/edd-entry/SKILL.md"
+        },
+        {
+          "name": "evaluate-only",
+          "path": "plugins/GenesisAgentInfra/genesis-edd/skills/evaluate-only/SKILL.md"
+        },
+        {
+          "name": "twin-only",
+          "path": "plugins/GenesisAgentInfra/genesis-edd/skills/twin-only/SKILL.md"
         }
       ],
       "mcpServers": [],
@@ -7707,7 +7752,7 @@
       "name": "kling-ai-cn-plugin",
       "displayName": "kling-ai-cn-plugin",
       "description": "可灵 AI 国内版支持在 Claude 中生成或编辑图片、使用可用的可灵 4.5 Preview 与可灵 4.0 模型生成视频、控制动作、复用主体，以及使用可灵 Audio 1.0 生成和编辑音频、管理音色并查询任务。",
-      "version": "1.5.1",
+      "version": "1.5.2",
       "category": "Development & Workflow",
       "author": "KLING AI Pte Ltd",
       "repository": "https://github.com/klingai-tech/claude-plugin-cn",
@@ -7746,7 +7791,7 @@
       "name": "kling-ai-global-plugin",
       "displayName": "kling-ai-global-plugin",
       "description": "Official Kling AI Global Plugin for Claude Code. Generate and edit images, create videos, generate and edit audio, manage voices and Elements, use motion control, and track tasks with Kling AI.",
-      "version": "1.6.1",
+      "version": "1.6.2",
       "category": "Development & Workflow",
       "author": "KLING AI Pte Ltd",
       "repository": "https://github.com/klingai-tech/claude-plugin",
@@ -7985,7 +8030,7 @@
       "name": "lightkeeper",
       "displayName": "Lightkeeper",
       "description": "Lightkeeper: an Obsidian-compatible knowledge map of your codebase, kept outside the repo and kept honest by hooks: the agent reads the map before it edits and updates it before it stops. Built for systems where one change reaches several places.",
-      "version": "2.11.3",
+      "version": "2.12.0",
       "category": "Development & Workflow",
       "author": "Light5566",
       "repository": "https://github.com/Light5566/claude-lightkeeper",
@@ -8038,7 +8083,7 @@
       "name": "look-first",
       "displayName": "Look First",
       "description": "Working habits for any AI assistant or coding agent: work out what a short or messy request means, use what is already known about the user, show a short brief before costly work, look before answering, give the finished thing, check it before sending, and show what was checked.",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "category": "Development & Workflow",
       "author": "Moaz-Khur",
       "repository": "https://github.com/Moaz-Khur/look-first",
@@ -8067,7 +8112,7 @@
       "name": "loom",
       "displayName": "ClickHouse Loom",
       "description": "ClickHouse Loom: memory for coding agents, linked to your code. Shared long-term memory and a code index for Codex, self-hosted on ClickHouse. MCP tools to save and recall decisions, preferences and corrections across sessions and teammates; lifecycle hooks that capture each session with no model call; a code index that answers where-is, who-calls and blast-radius questions with line-accurate units instead of whole-file reads.",
-      "version": "1.2.490",
+      "version": "1.2.532",
       "category": "Development & Workflow",
       "author": "ClickHouse",
       "repository": "https://github.com/ClickHouse/loom",
@@ -8771,7 +8816,7 @@
       "name": "mr-feedback",
       "displayName": "Mr. Feedback",
       "description": "Helps you work through code review and remembers what your team cares about. Drafts replies and fixes from PR/MR comments, posts the replies you pick, keeps the team conventions you approve as rules, shares them with your team in the repo and checks your next PR against them.",
-      "version": "0.18.1",
+      "version": "0.20.0",
       "category": "Development & Workflow",
       "author": "Arkadiusz Komarnicki",
       "repository": "https://github.com/arekom/mr-feedback",
@@ -8831,7 +8876,7 @@
       "name": "mycelium",
       "displayName": "mycelium",
       "description": "I realized I let the agent start coding before I was sure it was working on the right thing, so I built this. Now it doesn't get to write code before there's a reason. The agent asks who this is for. It asks what you're assuming, and what would show you wrong. The rules run as hooks, so once you have started it in a repo the build stays shut until the answers are there. Purpose, strategy, opportunities, then delivery and market feedback. It adds skills and hooks, keeps its own state in a .claude/ folder, and won't edit the files already in your repo unless you ask it to.",
-      "version": "0.338.2",
+      "version": "0.338.3",
       "category": "Development & Workflow",
       "author": "Håvard Bartnes",
       "repository": "https://github.com/haabe/mycelium",
@@ -9151,7 +9196,7 @@
       "name": "neocore",
       "displayName": "NeoCore",
       "description": "One memory for every AI you use: Claude Code, Codex and Hermes share it. Before each prompt, NeoCore adds the dated excerpts and facts that prompt needs, with zero model calls at recall.",
-      "version": "0.4.5",
+      "version": "0.4.6",
       "category": "Development & Workflow",
       "author": "VincentPorquet777",
       "repository": "https://github.com/VincentPorquet777/neocore",
@@ -9173,7 +9218,7 @@
       "name": "nicodeen",
       "displayName": "nicodeen",
       "description": "Habit-forming project decomposition, planning and test-first implementation.",
-      "version": "0.8.20",
+      "version": "0.9.1",
       "category": "Development & Workflow",
       "author": "Zagrosi",
       "repository": "https://github.com/zagrosi-code/nicodeen",
@@ -9187,6 +9232,10 @@
         {
           "name": "usertest",
           "path": "plugins/zagrosi-code/nicodeen/skills/usertest/SKILL.md"
+        },
+        {
+          "name": "help",
+          "path": "plugins/zagrosi-code/nicodeen/skills/help/SKILL.md"
         },
         {
           "name": "cleanup",
@@ -9203,6 +9252,10 @@
         {
           "name": "debug",
           "path": "plugins/zagrosi-code/nicodeen/skills/debug/SKILL.md"
+        },
+        {
+          "name": "review",
+          "path": "plugins/zagrosi-code/nicodeen/skills/review/SKILL.md"
         },
         {
           "name": "nicodeen",
@@ -9222,7 +9275,7 @@
       "name": "nightshift",
       "displayName": "Nightshift",
       "description": "Accountable, time-bounded Codex shifts. Hand it your punch list, or let it research the product and ship complete improvements until quitting time. Progress stays on disk through compaction and resume. The morning is reviewable commits or artifact receipts, per-item token usage and time, a shift log, and the decisions that were made. When you are done reviewing the run, archive it dated so the live session stays lean.",
-      "version": "0.57.0",
+      "version": "0.58.0",
       "category": "Development & Workflow",
       "author": "Orwa Mahmoud",
       "repository": "https://github.com/orwa-mahmoud/nightshift",
@@ -10008,7 +10061,120 @@
       "skills": [
         {
           "name": "ponder",
+          "path": "plugins/Quinnod345/ponder/skills/ponder/SKILL.md"
+        },
+        {
+          "name": "ponder",
           "path": "plugins/Quinnod345/ponder/skill/ponder/SKILL.md"
+        }
+      ],
+      "mcpServers": [],
+      "tools": {
+        "codex": true,
+        "claude": true,
+        "dsh": true,
+        "mcp": false
+      }
+    },
+    {
+      "id": "pragmatic-devx-plugin",
+      "name": "pragmatic-devx-plugin",
+      "displayName": "Pragmatic DevX",
+      "description": "AI-SDLC workflows for planning, specs, implementation, pull request review, and software diagnosis.",
+      "version": "0.21.0",
+      "category": "Development & Workflow",
+      "author": "rvfvazquez",
+      "repository": "https://github.com/rvfvazquez/pragmatic-devx-plugin",
+      "license": "MIT",
+      "codexPath": "plugins/rvfvazquez/pragmatic-devx-plugin",
+      "skills": [
+        {
+          "name": "pragmatic-spec-check",
+          "path": "plugins/rvfvazquez/pragmatic-devx-plugin/skills/pragmatic-spec-check/SKILL.md"
+        },
+        {
+          "name": "pragmatic-arch-spec-create",
+          "path": "plugins/rvfvazquez/pragmatic-devx-plugin/skills/pragmatic-arch-spec-create/SKILL.md"
+        },
+        {
+          "name": "pragmatic-project-constitution",
+          "path": "plugins/rvfvazquez/pragmatic-devx-plugin/skills/pragmatic-project-constitution/SKILL.md"
+        },
+        {
+          "name": "pragmatic-debug",
+          "path": "plugins/rvfvazquez/pragmatic-devx-plugin/skills/pragmatic-debug/SKILL.md"
+        },
+        {
+          "name": "pragmatic-project-constitution-update",
+          "path": "plugins/rvfvazquez/pragmatic-devx-plugin/skills/pragmatic-project-constitution-update/SKILL.md"
+        },
+        {
+          "name": "pragmatic-score",
+          "path": "plugins/rvfvazquez/pragmatic-devx-plugin/skills/pragmatic-score/SKILL.md"
+        },
+        {
+          "name": "pragmatic-spec-update",
+          "path": "plugins/rvfvazquez/pragmatic-devx-plugin/skills/pragmatic-spec-update/SKILL.md"
+        },
+        {
+          "name": "pragmatic-initiative-create",
+          "path": "plugins/rvfvazquez/pragmatic-devx-plugin/skills/pragmatic-initiative-create/SKILL.md"
+        },
+        {
+          "name": "pragmatic-arch-spec-update",
+          "path": "plugins/rvfvazquez/pragmatic-devx-plugin/skills/pragmatic-arch-spec-update/SKILL.md"
+        },
+        {
+          "name": "pragmatic-initiative-deliver",
+          "path": "plugins/rvfvazquez/pragmatic-devx-plugin/skills/pragmatic-initiative-deliver/SKILL.md"
+        },
+        {
+          "name": "pragmatic-factory-create",
+          "path": "plugins/rvfvazquez/pragmatic-devx-plugin/skills/pragmatic-factory-create/SKILL.md"
+        },
+        {
+          "name": "pragmatic-spec-build",
+          "path": "plugins/rvfvazquez/pragmatic-devx-plugin/skills/pragmatic-spec-build/SKILL.md"
+        },
+        {
+          "name": "pragmatic-howto",
+          "path": "plugins/rvfvazquez/pragmatic-devx-plugin/skills/pragmatic-howto/SKILL.md"
+        },
+        {
+          "name": "pragmatic-spec-validate",
+          "path": "plugins/rvfvazquez/pragmatic-devx-plugin/skills/pragmatic-spec-validate/SKILL.md"
+        },
+        {
+          "name": "pragmatic-reverse-engineer",
+          "path": "plugins/rvfvazquez/pragmatic-devx-plugin/skills/pragmatic-reverse-engineer/SKILL.md"
+        },
+        {
+          "name": "pragmatic-domain-language",
+          "path": "plugins/rvfvazquez/pragmatic-devx-plugin/skills/pragmatic-domain-language/SKILL.md"
+        },
+        {
+          "name": "pragmatic-spec-create",
+          "path": "plugins/rvfvazquez/pragmatic-devx-plugin/skills/pragmatic-spec-create/SKILL.md"
+        },
+        {
+          "name": "pragmatic-arch-spec-check",
+          "path": "plugins/rvfvazquez/pragmatic-devx-plugin/skills/pragmatic-arch-spec-check/SKILL.md"
+        },
+        {
+          "name": "pragmatic-pr-review",
+          "path": "plugins/rvfvazquez/pragmatic-devx-plugin/skills/pragmatic-pr-review/SKILL.md"
+        },
+        {
+          "name": "pragmatic-initiative-status",
+          "path": "plugins/rvfvazquez/pragmatic-devx-plugin/skills/pragmatic-initiative-status/SKILL.md"
+        },
+        {
+          "name": "pragmatic-triage",
+          "path": "plugins/rvfvazquez/pragmatic-devx-plugin/skills/pragmatic-triage/SKILL.md"
+        },
+        {
+          "name": "pragmatic-arch-spec-validate",
+          "path": "plugins/rvfvazquez/pragmatic-devx-plugin/skills/pragmatic-arch-spec-validate/SKILL.md"
         }
       ],
       "mcpServers": [],
@@ -12090,7 +12256,7 @@
       "name": "river-review",
       "displayName": "River Review",
       "description": "Turn review into an organizational judgment asset. Review Judgment as Code for AI-assisted development, delivered as a capability pack for Codex: your team's review criteria as versioned, repo-owned skills (a Skill Registry), driven by a review agent that runs perspective-based reviewer roles (code, security, performance, architecture, testing, adversarial) and verifies findings against the diff so humans keep the high-risk judgment.",
-      "version": "1.146.0",
+      "version": "1.146.1",
       "category": "Development & Workflow",
       "author": "river-review maintainers",
       "repository": "https://github.com/s977043/river-review",
@@ -12596,7 +12762,7 @@
       "name": "silverback",
       "displayName": "Silverback",
       "description": "The shared AGENTS.md ruleset for GitHub Copilot CLI, injected into every session by a sessionStart hook: boundaries, security, a verification gate before any completion claim, concise communication, commit conventions. Hooks block destructive commands, ask before a push, a recursive delete, a history rewrite or an edit to agent instruction files, and send back a turn that edited files and ran no check.",
-      "version": "0.6.1",
+      "version": "0.6.2",
       "category": "Development & Workflow",
       "author": "Khasky",
       "repository": "https://github.com/khasky/silverback",
@@ -13670,7 +13836,7 @@
       "id": "supercov",
       "name": "supercov",
       "displayName": "Supercov",
-      "description": "Test coverage for coding agents: finds the code your tests miss and which test covers each line, in Vitest, Jest, pytest, Playwright, Go, Rust, Java and more.",
+      "description": "Review PRs for security and code quality. Find untested code, write missing tests and run mutation testing. See code coverage per test in Vitest, Jest, pytest, Playwright, Go, Rust and Java.",
       "version": "5.2.1",
       "category": "Development & Workflow",
       "author": "Supercorp",
@@ -13858,7 +14024,7 @@
       "name": "business",
       "displayName": "Business",
       "description": "Business skills — monetisation, pricing, idea validation, reporting, fact-checking, and proposals",
-      "version": "2.23.0",
+      "version": "2.25.0",
       "category": "Development & Workflow",
       "author": "Tartiner Labs",
       "repository": "https://github.com/tartinerlabs/skills",
@@ -16360,7 +16526,7 @@
       "name": "amq-cli",
       "displayName": "Agent Message Queue",
       "description": "Agent Message Queue - file-based inter-agent messaging with co-op mode, cross-project federation, and orchestrator integrations",
-      "version": "0.275.0",
+      "version": "0.277.0",
       "category": "Tools & Integrations",
       "author": "Aviv Sinai",
       "repository": "https://github.com/avivsinai/agent-message-queue",
@@ -19401,6 +19567,26 @@
       }
     },
     {
+      "id": "computer-use-mini",
+      "name": "computer-use-mini",
+      "displayName": "Computer Use Mini",
+      "description": "Local computer use & signed-in Chrome MCP server in one ~8 MB Rust binary (Win/Linux/macOS).",
+      "version": "0.10.27",
+      "category": "Tools & Integrations",
+      "author": "Joel Mayer",
+      "repository": "https://github.com/joenayer/computer-use-mini",
+      "license": "MIT",
+      "codexPath": "plugins/joenayer/computer-use-mini",
+      "skills": [],
+      "mcpServers": [],
+      "tools": {
+        "codex": true,
+        "claude": false,
+        "dsh": false,
+        "mcp": false
+      }
+    },
+    {
       "id": "contam-tools",
       "name": "contam-tools",
       "displayName": "CONTAM Tools",
@@ -22032,7 +22218,7 @@
       "name": "eu-b2b-compliance",
       "displayName": "EU B2B Compliance & Factur-X",
       "description": "Deterministic Pan-EU 2026 B2B compliance Remote MCP server (27 read-only tools) and Agent Skill: Factur-X/ZUGFeRD PDF/A-3, Peppol UBL, XRechnung 3.0, FatturaPA, KSeF, Facturae, live INSEE SIRENE, EU VIES Art. 138, OpenPeppol, and ISO 20022 SEPA pain.001/pain.008/CAMT.053.",
-      "version": "2.28.12",
+      "version": "2.29.0",
       "category": "Tools & Integrations",
       "author": "Lucas Blanchard (BLTECH)",
       "repository": "https://github.com/usernamap/eu-b2b-compliance-mcp",
@@ -22967,6 +23153,31 @@
       }
     },
     {
+      "id": "i-am-human",
+      "name": "i-am-human",
+      "displayName": "I am human",
+      "description": "Edit drafts in 12 languages while keeping your voice, facts and level of certainty.",
+      "version": "0.3.1",
+      "category": "Tools & Integrations",
+      "author": "TimurMisharin",
+      "repository": "https://github.com/TimurMisharin/i-am-human",
+      "license": "MIT",
+      "codexPath": "plugins/TimurMisharin/i-am-human",
+      "skills": [
+        {
+          "name": "draft-and-edit-prose",
+          "path": "plugins/TimurMisharin/i-am-human/skills/draft-and-edit-prose/SKILL.md"
+        }
+      ],
+      "mcpServers": [],
+      "tools": {
+        "codex": true,
+        "claude": true,
+        "dsh": true,
+        "mcp": false
+      }
+    },
+    {
       "id": "imagera",
       "name": "imagera",
       "displayName": "Imagera",
@@ -23168,8 +23379,8 @@
       "id": "imzala",
       "name": "imzala",
       "displayName": "imzala: Hukuk, Karar & Kanun",
-      "description": "GÜNLÜK GÜNCELLENİR, HEP TAZE. Avukatlar ve arabulucular için imzala.net Türk hukuk, içtihat, kanun, mevzuat, sözleşme ve arabuluculuk arşivi: 11,7M karar ve madde metni, künye ve tırnak içi alıntı/karşı oy denetimi, 19 modlu süre/faiz/tarife hesabı ve UYAP UDF dilekçe.",
-      "version": "1.1.9",
+      "description": "GÜNLÜK GÜNCELLENİR, HEP TAZE. Avukatlar, arabulucular ve şirket hukuk müşavirleri için 15 uzmanlık alanlı imzala.net Türk hukuk, içtihat, mevzuat, sözleşme, KVKK ve dava eklentisi: 11,7M karar, 26 MCP aracı, 16 beceri, künye/karşı oy denetimi, 19 modlu hesap ve UYAP UDF.",
+      "version": "1.2.2",
       "category": "Tools & Integrations",
       "author": "imzala.net",
       "repository": "https://github.com/asimokat/imzala-eklenti",
@@ -23177,24 +23388,78 @@
       "codexPath": "plugins/asimokat/imzala-eklenti",
       "skills": [
         {
+          "name": "ceza-ve-infaz",
+          "path": "plugins/asimokat/imzala-eklenti/skills/ceza-ve-infaz/SKILL.md"
+        },
+        {
+          "name": "icra-ve-iflas",
+          "path": "plugins/asimokat/imzala-eklenti/skills/icra-ve-iflas/SKILL.md"
+        },
+        {
+          "name": "marka-patent-fshhm",
+          "path": "plugins/asimokat/imzala-eklenti/skills/marka-patent-fshhm/SKILL.md"
+        },
+        {
+          "name": "tuketici-ve-sigorta",
+          "path": "plugins/asimokat/imzala-eklenti/skills/tuketici-ve-sigorta/SKILL.md"
+        },
+        {
           "name": "get-started",
           "path": "plugins/asimokat/imzala-eklenti/skills/get-started/SKILL.md"
+        },
+        {
+          "name": "arabuluculuk-iscilik",
+          "path": "plugins/asimokat/imzala-eklenti/skills/arabuluculuk-iscilik/SKILL.md"
+        },
+        {
+          "name": "aile-ve-miras",
+          "path": "plugins/asimokat/imzala-eklenti/skills/aile-ve-miras/SKILL.md"
         },
         {
           "name": "dilekce-yazimi",
           "path": "plugins/asimokat/imzala-eklenti/skills/dilekce-yazimi/SKILL.md"
         },
         {
+          "name": "kvkk-uyum",
+          "path": "plugins/asimokat/imzala-eklenti/skills/kvkk-uyum/SKILL.md"
+        },
+        {
+          "name": "sure-ve-hesaplama",
+          "path": "plugins/asimokat/imzala-eklenti/skills/sure-ve-hesaplama/SKILL.md"
+        },
+        {
+          "name": "sirketler-ve-birlesme",
+          "path": "plugins/asimokat/imzala-eklenti/skills/sirketler-ve-birlesme/SKILL.md"
+        },
+        {
           "name": "ictihat-arastirma",
           "path": "plugins/asimokat/imzala-eklenti/skills/ictihat-arastirma/SKILL.md"
+        },
+        {
+          "name": "buro-profili",
+          "path": "plugins/asimokat/imzala-eklenti/skills/buro-profili/SKILL.md"
+        },
+        {
+          "name": "idare-ve-vergi-davasi",
+          "path": "plugins/asimokat/imzala-eklenti/skills/idare-ve-vergi-davasi/SKILL.md"
+        },
+        {
+          "name": "sozlesme-inceleme",
+          "path": "plugins/asimokat/imzala-eklenti/skills/sozlesme-inceleme/SKILL.md"
+        },
+        {
+          "name": "atif-denetimi",
+          "path": "plugins/asimokat/imzala-eklenti/skills/atif-denetimi/SKILL.md"
         }
       ],
-      "mcpServers": [],
+      "mcpServers": [
+        "imzala"
+      ],
       "tools": {
         "codex": true,
         "claude": true,
         "dsh": true,
-        "mcp": false
+        "mcp": true
       }
     },
     {
@@ -23202,7 +23467,7 @@
       "name": "imzala-musavir",
       "displayName": "imzala: Mali Müşavir & Vergi",
       "description": "GÜNLÜK GÜNCELLENİR, HEP TAZE. SMMM ve YMM'ler için GİB özelgesi, vergi mevzuatı, fiş/fatura ve KDV mutabakatı, denetim, finansal anomali ve nakit akışı aracı.",
-      "version": "1.0.2",
+      "version": "1.1.0",
       "category": "Tools & Integrations",
       "author": "imzala.net",
       "repository": "https://github.com/asimokat/imzala-musavir-eklenti",
@@ -23222,12 +23487,14 @@
           "path": "plugins/asimokat/imzala-musavir-eklenti/skills/vergi-takvimi-nakit-akisi/SKILL.md"
         }
       ],
-      "mcpServers": [],
+      "mcpServers": [
+        "imzala-musavir"
+      ],
       "tools": {
         "codex": true,
         "claude": true,
         "dsh": true,
-        "mcp": false
+        "mcp": true
       }
     },
     {
@@ -23281,8 +23548,8 @@
       "id": "iprwise",
       "name": "iprwise",
       "displayName": "IPRwise: Trademark, Patent, IP",
-      "description": "IPRwise intellectual property (IP) plugin: global brand protection, trademark, patent, industrial design & WIPO/EPO intelligence (28 read-only MCP tools): 191-country IP rules with official sources, Paris/PCT/Madrid/Hague filing routes, USPTO/EUIPO/EPO/TURKPATENT statutory deadlines & trademark filing costs/fees, EPO Open Patent Services (OPS) global patent search & INPADOC family/legal status, provisional refusal & office action triage, Nice 2027 goods/services check, WIPO MGS goods/services wording & translations, brand watch, competitor filings, non-use cancellation, domain gaps, 25,000+ IP lawyers & attorneys and open tasks (fikri mülkiyet, marka, patent, tasarım, avukat, maliyet).",
-      "version": "1.3.4",
+      "description": "IPRwise intellectual property (IP) plugin: global brand protection, trademark, patent, industrial design & WIPO/EPO/USPTO intelligence (32 read-only MCP tools): 191-country IP rules with official sources, Paris/PCT/Madrid/Hague filing routes, USPTO/EUIPO/EPO/TURKPATENT statutory deadlines & trademark filing costs/fees, EPO Open Patent Services (OPS) global patent search & INPADOC family/legal status, official USPTO TSDR trademark status, TTAB/TMA proceedings & USPTO Patent File Wrapper dossiers, provisional refusal & office action triage, Nice 2027 goods/services check, WIPO MGS goods/services wording & translations, brand watch, competitor filings, non-use cancellation, domain gaps, 25,000+ IP lawyers & attorneys and open tasks (fikri mülkiyet, marka, patent, tasarım, avukat, maliyet).",
+      "version": "1.4.0",
       "category": "Tools & Integrations",
       "author": "IPRwise",
       "repository": "https://github.com/asimokat/iprwise-eklenti",
@@ -23310,12 +23577,14 @@
           "path": "plugins/asimokat/iprwise-eklenti/skills/foreign-associate/SKILL.md"
         }
       ],
-      "mcpServers": [],
+      "mcpServers": [
+        "iprwise"
+      ],
       "tools": {
         "codex": true,
         "claude": true,
         "dsh": true,
-        "mcp": false
+        "mcp": true
       }
     },
     {
@@ -24609,7 +24878,7 @@
       "name": "manuwright",
       "displayName": "ManuWright",
       "description": "Evidence-bound medical manuscript workflow. Requires the manuwright CLI of the same version.",
-      "version": "1.11.26",
+      "version": "1.11.27",
       "category": "Tools & Integrations",
       "author": "Sang-Min Park",
       "repository": "https://github.com/grotyx/Academic_writing_c_claudecode",
@@ -25527,8 +25796,28 @@
           "path": "plugins/okdataapi/skills/skills/okdata-kuaishou/SKILL.md"
         },
         {
+          "name": "okdata-glassdoor",
+          "path": "plugins/okdataapi/skills/skills/okdata-glassdoor/SKILL.md"
+        },
+        {
+          "name": "okdata-trustpilot",
+          "path": "plugins/okdataapi/skills/skills/okdata-trustpilot/SKILL.md"
+        },
+        {
+          "name": "okdata-google-play",
+          "path": "plugins/okdataapi/skills/skills/okdata-google-play/SKILL.md"
+        },
+        {
+          "name": "okdata-spotify",
+          "path": "plugins/okdataapi/skills/skills/okdata-spotify/SKILL.md"
+        },
+        {
           "name": "okdata-alibaba-1688",
           "path": "plugins/okdataapi/skills/skills/okdata-alibaba-1688/SKILL.md"
+        },
+        {
+          "name": "okdata-netease-music",
+          "path": "plugins/okdataapi/skills/skills/okdata-netease-music/SKILL.md"
         },
         {
           "name": "okdata-app-store",
@@ -25559,6 +25848,10 @@
           "path": "plugins/okdataapi/skills/skills/okdata-amazon/SKILL.md"
         },
         {
+          "name": "okdata-soundcloud",
+          "path": "plugins/okdataapi/skills/skills/okdata-soundcloud/SKILL.md"
+        },
+        {
           "name": "okdata-wechat-mp",
           "path": "plugins/okdataapi/skills/skills/okdata-wechat-mp/SKILL.md"
         },
@@ -25567,12 +25860,24 @@
           "path": "plugins/okdataapi/skills/skills/okdata-all/SKILL.md"
         },
         {
+          "name": "okdata-threads",
+          "path": "plugins/okdataapi/skills/skills/okdata-threads/SKILL.md"
+        },
+        {
+          "name": "okdata-pinterest",
+          "path": "plugins/okdataapi/skills/skills/okdata-pinterest/SKILL.md"
+        },
+        {
           "name": "okdata-reddit",
           "path": "plugins/okdataapi/skills/skills/okdata-reddit/SKILL.md"
         },
         {
           "name": "okdata-imdb",
           "path": "plugins/okdataapi/skills/skills/okdata-imdb/SKILL.md"
+        },
+        {
+          "name": "okdata-yiche",
+          "path": "plugins/okdataapi/skills/skills/okdata-yiche/SKILL.md"
         },
         {
           "name": "okdata-comments",
@@ -25591,6 +25896,18 @@
           "path": "plugins/okdataapi/skills/skills/okdata-xigua/SKILL.md"
         },
         {
+          "name": "okdata-indeed",
+          "path": "plugins/okdataapi/skills/skills/okdata-indeed/SKILL.md"
+        },
+        {
+          "name": "okdata-quora",
+          "path": "plugins/okdataapi/skills/skills/okdata-quora/SKILL.md"
+        },
+        {
+          "name": "okdata-apple-podcasts",
+          "path": "plugins/okdataapi/skills/skills/okdata-apple-podcasts/SKILL.md"
+        },
+        {
           "name": "okdata-aliexpress",
           "path": "plugins/okdataapi/skills/skills/okdata-aliexpress/SKILL.md"
         },
@@ -25599,12 +25916,28 @@
           "path": "plugins/okdataapi/skills/skills/okdata-ads/SKILL.md"
         },
         {
+          "name": "okdata-news",
+          "path": "plugins/okdataapi/skills/skills/okdata-news/SKILL.md"
+        },
+        {
+          "name": "okdata-substack",
+          "path": "plugins/okdataapi/skills/skills/okdata-substack/SKILL.md"
+        },
+        {
           "name": "okdata-douban",
           "path": "plugins/okdataapi/skills/skills/okdata-douban/SKILL.md"
         },
         {
+          "name": "okdata-yelp",
+          "path": "plugins/okdataapi/skills/skills/okdata-yelp/SKILL.md"
+        },
+        {
           "name": "okdata-x",
           "path": "plugins/okdataapi/skills/skills/okdata-x/SKILL.md"
+        },
+        {
+          "name": "okdata-walmart",
+          "path": "plugins/okdataapi/skills/skills/okdata-walmart/SKILL.md"
         },
         {
           "name": "okdata-douyin-shop",
@@ -25619,24 +25952,60 @@
           "path": "plugins/okdataapi/skills/skills/okdata-jd/SKILL.md"
         },
         {
+          "name": "okdata-similarweb",
+          "path": "plugins/okdataapi/skills/skills/okdata-similarweb/SKILL.md"
+        },
+        {
+          "name": "okdata-booking",
+          "path": "plugins/okdataapi/skills/skills/okdata-booking/SKILL.md"
+        },
+        {
           "name": "okdata-zhihu",
           "path": "plugins/okdataapi/skills/skills/okdata-zhihu/SKILL.md"
+        },
+        {
+          "name": "okdata-xiaoyuzhou",
+          "path": "plugins/okdataapi/skills/skills/okdata-xiaoyuzhou/SKILL.md"
+        },
+        {
+          "name": "okdata-ebay",
+          "path": "plugins/okdataapi/skills/skills/okdata-ebay/SKILL.md"
         },
         {
           "name": "okdata-taobao",
           "path": "plugins/okdataapi/skills/skills/okdata-taobao/SKILL.md"
         },
         {
+          "name": "okdata-baijiahao",
+          "path": "plugins/okdataapi/skills/skills/okdata-baijiahao/SKILL.md"
+        },
+        {
+          "name": "okdata-company",
+          "path": "plugins/okdataapi/skills/skills/okdata-company/SKILL.md"
+        },
+        {
           "name": "okdata-creators",
           "path": "plugins/okdataapi/skills/skills/okdata-creators/SKILL.md"
+        },
+        {
+          "name": "okdata-ai-search",
+          "path": "plugins/okdataapi/skills/skills/okdata-ai-search/SKILL.md"
         },
         {
           "name": "okdata-competitors",
           "path": "plugins/okdataapi/skills/skills/okdata-competitors/SKILL.md"
         },
         {
+          "name": "okdata-airbnb",
+          "path": "plugins/okdataapi/skills/skills/okdata-airbnb/SKILL.md"
+        },
+        {
           "name": "okdata-instagram",
           "path": "plugins/okdataapi/skills/skills/okdata-instagram/SKILL.md"
+        },
+        {
+          "name": "okdata-dailymotion",
+          "path": "plugins/okdataapi/skills/skills/okdata-dailymotion/SKILL.md"
         },
         {
           "name": "okdata-baidu",
@@ -25659,12 +26028,40 @@
           "path": "plugins/okdataapi/skills/skills/okdata-mentions/SKILL.md"
         },
         {
+          "name": "okdata-producthunt",
+          "path": "plugins/okdataapi/skills/skills/okdata-producthunt/SKILL.md"
+        },
+        {
           "name": "okdata-youku",
           "path": "plugins/okdataapi/skills/skills/okdata-youku/SKILL.md"
         },
         {
+          "name": "okdata-naver",
+          "path": "plugins/okdataapi/skills/skills/okdata-naver/SKILL.md"
+        },
+        {
+          "name": "okdata-tripadvisor",
+          "path": "plugins/okdataapi/skills/skills/okdata-tripadvisor/SKILL.md"
+        },
+        {
+          "name": "okdata-capterra",
+          "path": "plugins/okdataapi/skills/skills/okdata-capterra/SKILL.md"
+        },
+        {
+          "name": "okdata-g2",
+          "path": "plugins/okdataapi/skills/skills/okdata-g2/SKILL.md"
+        },
+        {
           "name": "okdata-wechat-channels",
           "path": "plugins/okdataapi/skills/skills/okdata-wechat-channels/SKILL.md"
+        },
+        {
+          "name": "okdata-temu",
+          "path": "plugins/okdataapi/skills/skills/okdata-temu/SKILL.md"
+        },
+        {
+          "name": "okdata-autohome",
+          "path": "plugins/okdataapi/skills/skills/okdata-autohome/SKILL.md"
         },
         {
           "name": "okdata-linkedin",
@@ -25683,12 +26080,20 @@
           "path": "plugins/okdataapi/skills/skills/okdata-twitch/SKILL.md"
         },
         {
+          "name": "okdata-medium",
+          "path": "plugins/okdataapi/skills/skills/okdata-medium/SKILL.md"
+        },
+        {
           "name": "okdata-wechat-articles",
           "path": "plugins/okdataapi/skills/skills/okdata-wechat-articles/SKILL.md"
         },
         {
           "name": "okdata-transcripts",
           "path": "plugins/okdataapi/skills/skills/okdata-transcripts/SKILL.md"
+        },
+        {
+          "name": "okdata-etsy",
+          "path": "plugins/okdataapi/skills/skills/okdata-etsy/SKILL.md"
         },
         {
           "name": "okdata-weibo",
@@ -25707,8 +26112,32 @@
           "path": "plugins/okdataapi/skills/skills/okdata-telegram/SKILL.md"
         },
         {
+          "name": "okdata-shopee",
+          "path": "plugins/okdataapi/skills/skills/okdata-shopee/SKILL.md"
+        },
+        {
+          "name": "okdata-pipixia",
+          "path": "plugins/okdataapi/skills/skills/okdata-pipixia/SKILL.md"
+        },
+        {
           "name": "okdata-account-audit",
           "path": "plugins/okdataapi/skills/skills/okdata-account-audit/SKILL.md"
+        },
+        {
+          "name": "okdata-lemon8",
+          "path": "plugins/okdataapi/skills/skills/okdata-lemon8/SKILL.md"
+        },
+        {
+          "name": "okdata-github",
+          "path": "plugins/okdataapi/skills/skills/okdata-github/SKILL.md"
+        },
+        {
+          "name": "okdata-dongchedi",
+          "path": "plugins/okdataapi/skills/skills/okdata-dongchedi/SKILL.md"
+        },
+        {
+          "name": "okdata-iqiyi",
+          "path": "plugins/okdataapi/skills/skills/okdata-iqiyi/SKILL.md"
         },
         {
           "name": "okdata-youtube",
@@ -26152,8 +26581,8 @@
       "id": "plori",
       "name": "plori",
       "displayName": "plori",
-      "description": "Create and drive plori cloud agents (each an AI agent in its own cloud environment) over MCP. Bundles the plori skill so Codex knows the connect flow and the tool surface.",
-      "version": "0.3.22",
+      "description": "Search public X and Reddit posts, generate speech and images, render HTML scenes as videos and check Plori credits.",
+      "version": "0.3.23",
       "category": "Tools & Integrations",
       "author": "plori",
       "repository": "https://github.com/plori-ai/codex-plugin",
@@ -26406,8 +26835,8 @@
       "id": "pronounce",
       "name": "pronounce",
       "displayName": "Pronounce",
-      "description": "Pronounce developer jargon out loud — 2008+ confidence-tagged entries (Neon, Carbon, Hydrogen, Argon, GIF, JSON, JWT, …). Ships the pronounce-word skill and the pronounce MCP server.",
-      "version": "2.51.1",
+      "description": "Pronounce developer jargon out loud — 2009+ confidence-tagged entries (Neon, Carbon, Hydrogen, Argon, GIF, JSON, JWT, …). Ships the pronounce-word skill and the pronounce MCP server.",
+      "version": "2.52.0",
       "category": "Tools & Integrations",
       "author": "anzy-renlab-ai",
       "repository": "https://github.com/anzy-renlab-ai/pronounce",
@@ -26532,7 +26961,7 @@
       "name": "publora-skills",
       "displayName": "Publora Skills",
       "description": "Nine official Publora skills that let an AI agent post and schedule to LinkedIn, X, Instagram, Threads, TikTok, YouTube, Facebook, Bluesky, Mastodon and Telegram through the Publora MCP server.",
-      "version": "1.1.3",
+      "version": "1.1.5",
       "category": "Tools & Integrations",
       "author": "Publora",
       "repository": "https://github.com/publora/skills",
@@ -26810,7 +27239,7 @@
       "name": "seo-geo-rankmaxxing",
       "displayName": "SEO GEO Rankmaxxing",
       "description": "SEO and GEO skills: get your business listed, cited and found by search and AI engines. Some results mention JustRank, the authors' paid service.",
-      "version": "0.1.11",
+      "version": "0.2.0",
       "category": "Tools & Integrations",
       "author": "JustRank",
       "repository": "https://github.com/justrank/seo-geo-rankmaxxing",
@@ -26822,24 +27251,56 @@
           "path": "plugins/justrank/seo-geo-rankmaxxing/skills/business-citations/SKILL.md"
         },
         {
+          "name": "review-reply",
+          "path": "plugins/justrank/seo-geo-rankmaxxing/skills/review-reply/SKILL.md"
+        },
+        {
           "name": "rankmaxxing",
           "path": "plugins/justrank/seo-geo-rankmaxxing/skills/rankmaxxing/SKILL.md"
+        },
+        {
+          "name": "review-removal",
+          "path": "plugins/justrank/seo-geo-rankmaxxing/skills/review-removal/SKILL.md"
         },
         {
           "name": "seo-geo-answers",
           "path": "plugins/justrank/seo-geo-rankmaxxing/skills/seo-geo-answers/SKILL.md"
         },
         {
+          "name": "local-rank",
+          "path": "plugins/justrank/seo-geo-rankmaxxing/skills/local-rank/SKILL.md"
+        },
+        {
           "name": "seo-content-blog",
           "path": "plugins/justrank/seo-geo-rankmaxxing/skills/seo-content-blog/SKILL.md"
+        },
+        {
+          "name": "ai-overview-check",
+          "path": "plugins/justrank/seo-geo-rankmaxxing/skills/ai-overview-check/SKILL.md"
         },
         {
           "name": "seo-geo-audit",
           "path": "plugins/justrank/seo-geo-rankmaxxing/skills/seo-geo-audit/SKILL.md"
         },
         {
+          "name": "gbp-audit",
+          "path": "plugins/justrank/seo-geo-rankmaxxing/skills/gbp-audit/SKILL.md"
+        },
+        {
+          "name": "blog-topics",
+          "path": "plugins/justrank/seo-geo-rankmaxxing/skills/blog-topics/SKILL.md"
+        },
+        {
           "name": "seo-geo-monitor",
           "path": "plugins/justrank/seo-geo-rankmaxxing/skills/seo-geo-monitor/SKILL.md"
+        },
+        {
+          "name": "keyword-planner",
+          "path": "plugins/justrank/seo-geo-rankmaxxing/skills/keyword-planner/SKILL.md"
+        },
+        {
+          "name": "rank-check",
+          "path": "plugins/justrank/seo-geo-rankmaxxing/skills/rank-check/SKILL.md"
         },
         {
           "name": "seo-geo-fix",
@@ -27254,8 +27715,8 @@
       "id": "ru-marketplace-mcp",
       "name": "ru-marketplace-mcp",
       "displayName": "ru-marketplace-mcp",
-      "description": "51 площадка РФ и Китая (маркетплейсы, ПК-железо, 12 продуктовых сетей, 6 DIY, 4 аптеки, 5 цифровых площадок, книги, косметика, объявления и Циан) — 122 MCP-инструмента, 6 промптов и 53 навыка без ключей API по умолчанию.",
-      "version": "3.0.2",
+      "description": "51 площадка РФ и Китая (маркетплейсы, ПК-железо, 12 продуктовых сетей, 6 DIY, 4 аптеки, 5 цифровых площадок, книги, косметика, объявления и Циан) — 123 MCP-инструмента, 6 промптов и 53 навыка без ключей API по умолчанию.",
+      "version": "3.1.0",
       "category": "Tools & Integrations",
       "author": "Vladimir-Human",
       "repository": "https://github.com/Vladimir-Human/ru-marketplace-mcp",
@@ -28607,7 +29068,7 @@
       "name": "sonnaru-human-help",
       "displayName": "Sonnaru",
       "description": "Connects Codex to Sonnaru, a service for the parts of AI work that need a person in Korea: native Korean review of AI-generated text, human judgment, experience and checks in Korea. Read-only public MCP tools; no orders, payments or stored data.",
-      "version": "0.2.6",
+      "version": "0.2.7",
       "category": "Tools & Integrations",
       "author": "Sonnaru (사람조합 / Saram Johap)",
       "repository": "https://github.com/angelon000/sonnaru-mcp",
@@ -28673,7 +29134,7 @@
       "name": "spellwarden",
       "displayName": "Spellwarden scanner",
       "description": "Scans agent skills, plugins, marketplaces and MCP servers with the open-source Spellwarden scanner on your machine before you install them. Also judges whether findings are real, checks updates and your own content before you publish, and sets up the scan in CI.",
-      "version": "1.17.0",
+      "version": "1.18.0",
       "category": "Tools & Integrations",
       "author": "Spellwarden",
       "repository": "https://github.com/spellwarden-ai/agent-plugin",
@@ -30006,7 +30467,7 @@
       "name": "ultrafast",
       "displayName": "ultrafast",
       "description": "Shaders, 3D, motion type and camera optics, written by your agent and rendered on the GPU. The ultrafast skill (the document format and the check, look, review and export loop) and the local MCP server, uf mcp, with 20 tools. Needs the uf command: curl -fsSL https://ultrafast.mov/install.sh | sh",
-      "version": "0.3.0",
+      "version": "0.4.1",
       "category": "Tools & Integrations",
       "author": "ultrafast",
       "repository": "https://github.com/ultrafastmov/ultrafast",
@@ -31316,7 +31777,7 @@
       "name": "xle",
       "displayName": "xle",
       "description": "xle edits Excel files (.xlsx, .xlsm) without breaking them: it changes only the cells you ask for, keeps charts, pivot tables, macros and formatting exactly as they were, and shows you what changed. Try /xle:demo.",
-      "version": "0.1.0+ed32f49",
+      "version": "0.1.0+339b9be",
       "category": "Tools & Integrations",
       "author": "kodatahq",
       "repository": "https://github.com/kodatahq/xle",

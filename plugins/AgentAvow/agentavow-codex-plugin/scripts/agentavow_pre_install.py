@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""AgentAvow install-time check — grades an MCP server BEFORE it is added. Warn-only,
+"""AgentAvow install-time check — checks an MCP server BEFORE it is added. Warn-only,
 fail-open, deterministic.
 
 The scan-before-connect skill asks Claude to scan a tool before installing it, but a
 skill fires on intent and can be skipped. This PreToolUse hook does not depend on
 intent: it watches the two ways an MCP server actually gets added in Claude Code —
 a ``claude mcp add`` / ``claude mcp add-json`` command (Bash) and a write to a
-``.mcp.json`` file (Write / Edit / MultiEdit) — grades the server through the public
+``.mcp.json`` file (Write / Edit / MultiEdit) — checks the server through the public
 scan API, and puts the answer where the person sees it. Each line leads with one of
 three answers and its reason — "Safe to connect", "Review before you connect" or "Do
 not connect" — then the 0-100 score (" · Certified" when the tool carries the mark):
@@ -17,21 +17,21 @@ not connect" — then the 0-100 score (" · Certified" when the tool carries the
     coverage on a small server; not scannable)
                     -> a one-line systemMessage and the command proceeds as normal (the
                        hook never grants permission, so Claude Code's own prompt, if
-                       any, still runs). Review is a note, never a prompt: a legitimate
-                       server with little to inspect must not get the prompt a poisoned
-                       one gets.
-                       A Review whose only reason is too little code to check, or
+                       any, still runs). Review before you connect is a note, never a
+                       prompt: a legitimate server with little to inspect must not get
+                       the prompt a poisoned one gets.
+                       A Review before you connect whose only reason is too little code to check, or
                        code shipped as a few large bundled files (the API's
                        review_kind "thin_coverage"), reads as a quiet ℹ️ note.
   • anything else   -> silent, exit 0 (fail-open). A hook bug can never block a command.
 
-A command that names AgentAvow's own folder (~/.cache/agentavow: the grades, the
+A command that names AgentAvow's own folder (~/.cache/agentavow: the answers, the
 per-call gate's allow list and the key behind its confirmation codes), or a write into
 that folder, always asks the person first. That is a second line of defence: an allow
 line only counts with a code the gate shows the person alone, so a line Claude writes
 allows nothing however it reaches the file.
 
-The graded server is written to the same cache the session-start hook reads, so it is
+The checked server is written to the same cache the session-start hook reads, so it is
 not reported a second time at the next session start. Reuses the precheck's target
 resolution and scan code (same file, same directory) so the two never disagree.
 
@@ -41,7 +41,8 @@ tool reaches hooks as "Bash"), or written into a config.toml ``[mcp_servers.<nam
 table (its apply_patch tool, which the Write|Edit matcher selects). A Codex hook cannot
 ask, so Do not connect is a deny whose reason says what was found, links the report and
 says how to go ahead anyway; a step that names AgentAvow's own files is a deny too.
-Review, Safe and not-scannable stay notes, exactly as in Claude Code. Claude Code's
+Review before you connect, Safe to connect and not-scannable stay notes, exactly as in
+Claude Code. Claude Code's
 output is unchanged (tests/test_agentavow_claude_pins.py).
 
 In Grok Build (which also runs this plugin's hooks): its shell tool
@@ -58,7 +59,7 @@ reads as no server asks; a write to a ``.gemini/settings.json`` is read for
 ``mcpServers`` entries (``httpUrl`` or ``url``). A shell ``dir_path`` is where the
 command runs, so the own-files check reads paths from there (one that can't be resolved
 asks). ``gemini extensions install`` is not read here: an extension's MCP servers are
-graded at the next session start, which reads the enabled extensions. Gemini CLI can
+checked at the next session start, which reads the enabled extensions. Gemini CLI can
 ask (its prompt shows ``systemMessage``, which carries the answer), so the answers are
 Claude Code's, in the same shape as Grok's.
 """
@@ -76,21 +77,21 @@ import sys
 import time
 import urllib.error
 
-__version__ = "0.1.74"
+__version__ = "0.1.79"
 
 TIMEOUT = 12  # seconds per scan: an install is rare, so a slower fresh scan is fine
 _HERE = pathlib.Path(__file__).resolve().parent
 
 # Package installs (npm / pnpm / yarn / bun / pip / uv / pipx / poetry). Quiet by design:
-# Safe is silent, a deprecated package gets a plain "deprecated" note (not a security
-# finding), Review is a one-line note and the install goes ahead, Do not connect asks.
-# Stored grades first so an install is not held up; one bounded fresh scan at most;
-# anything slow, unknown or unscannable stays silent (fail-open).
+# Safe to connect is silent, a deprecated package gets a plain "deprecated" note (not a
+# security finding), Review before you connect is a one-line note and the install goes
+# ahead, Do not connect asks. Stored answers first so an install is not held up; one
+# bounded fresh scan at most; anything slow, unknown or unscannable stays silent (fail-open).
 INSTALL_ENV = "AGENTAVOW_INSTALL_CHECKS"  # "off" disables package-install checks
 PKG_CAP = 5            # packages checked per command (more: the person is asked)
 SERVER_CAP = 3         # servers checked per step (more: the person is asked)
 PKG_BUDGET = 14.0      # seconds for all package lookups in one command (hook timeout 20)
-FRESH_MAX = 1          # fresh scans per command for a package with no stored grade
+FRESH_MAX = 1          # fresh scans per command for a package with no stored answer
 STATS_KEY = "install_checks"  # counter in the cache's meta entry, read at session start
 
 
@@ -690,7 +691,7 @@ def _install_argv(argv: list[str]) -> tuple[str, list[str]] | None:
 def _npm_spec(token: str) -> tuple[str, str] | None:
     """(package, version spec) for one npm install argument. An alias
     (``name@npm:other@1.2.3``, or ``npm:other@1.2.3``) installs ``other``, so the
-    target is what is returned and graded, never the alias name."""
+    target is what is returned and checked, never the alias name."""
     low = token.strip()
     if low[:4].lower() == "npm:":
         return _npm_spec(low[4:]) if low[4:5] else None
@@ -701,7 +702,7 @@ def _npm_spec(token: str) -> tuple[str, str] | None:
     if sep and rest[:4].lower() == "npm:":
         return _npm_spec(rest)  # name@npm:target@ver -> the target
     if "/" in low and not low.startswith("@"):
-        return None  # owner/repo GitHub shorthand: no registry grade
+        return None  # owner/repo GitHub shorthand: no registry answer
     if low.startswith("@"):
         parts = low.split("@")  # ['', 'scope/name', 'ver']
         pkg, spec = "@" + parts[1], (parts[2] if len(parts) > 2 else "")
@@ -719,9 +720,9 @@ def _pypi_spec(token: str, pc) -> tuple[str, str] | None:
 
 
 # Flags (and environment settings) that install from somewhere other than the public
-# npm registry / PyPI. AgentAvow grades the public package, which may not be the one a
+# npm registry / PyPI. AgentAvow checks the public package, which may not be the one a
 # private or extra index serves under the same name, so such a package is named as not
-# checked rather than graded as if it came from the public registry.
+# checked rather than checked as if it came from the public registry.
 _OTHER_INDEX_FLAGS = frozenset({
     "--registry", "-i", "--index-url", "--extra-index-url", "-f", "--find-links",
     "--index", "--default-index",
@@ -810,14 +811,16 @@ def _package_installs(command: str, pc) -> list[tuple[str, str, str]]:
 
 
 def _is_deprecation_only(r: dict) -> bool:
-    """Review only because the maintainer deprecated it — a maintenance signal, not a
+    """Review before you connect only because the maintainer deprecated it — a
+    maintenance signal, not a
     security finding (Kenne, 2026-10-14): worded as "deprecated" at install time."""
     return (r.get("decision") == "review" and bool(r.get("deprecated"))
             and not int(r.get("blocking") or 0) and not int(r.get("advisories") or 0)
             and "deprecat" in str(r.get("decision_reason") or "").lower())
 
 
-# The records behind this step's warning lines (Review / Do not connect), in order: at
+# The records behind this step's warning lines (Review before you connect / Do not
+# connect), in order: at
 # most one of them gets the watch line (see _watch_line). Cleared by main().
 _WATCH_CANDIDATES: list = []
 
@@ -836,7 +839,7 @@ def _watch_line(pc, host: str, now: float) -> str | None:
 
 
 # Coverage gaps a package author can cause on purpose (pad a file past the read cap, ship
-# thousands of files so the payload falls past the unpack budget): a Safe answer with one
+# thousands of files so the payload falls past the unpack budget): a Safe to connect answer with one
 # of these says, in one quiet line, that part of the package was not read.
 _CHEAP_GAPS = frozenset({"oversized_files", "package_skipped"})
 
@@ -848,8 +851,8 @@ def _pkg_coord(t: dict, pc) -> str:
 
 
 def _package_line(t: dict, r: dict, pc) -> str | None:
-    """The one line for a package install, or None when there is nothing to say (Safe,
-    with everything read)."""
+    """The one line for a package install, or None when there is nothing to say (Safe to
+    connect, with everything read)."""
     coord = _pkg_coord(t, pc)
     url = pc._package_report_url(t)
     d = pc._dval(r)
@@ -870,14 +873,14 @@ def _package_line(t: dict, r: dict, pc) -> str | None:
 
 
 def _not_graded_line(t: dict, reason: str, pc, busy: bool = False) -> str:
-    """A package AgentAvow could not grade: said once, so silence never reads as clean."""
+    """A package AgentAvow could not check: said once, so silence never reads as clean."""
     coord = _pkg_coord(t, pc)
     if busy:
         return (f"❔ {coord}: not checked (AgentAvow is busy right now). "
                 "The install goes ahead.")
     why = " ".join(reason.split())[:120]
     why = "" if why.isdigit() else why
-    return (f"❔ {coord}: not checked — AgentAvow couldn't grade it"
+    return (f"❔ {coord}: not checked — AgentAvow couldn't check it"
             f"{f' ({why})' if why else ''}. The install goes ahead.")
 
 
@@ -913,7 +916,7 @@ def _check_packages(command: str, pc, cache: dict, now: float
     conflicting = {k for k, v in pins.items() if len(v) > 1}
     answered: set[tuple[str, str, str | None]] = set()
     over_cap: list[str] = []    # past the first PKG_CAP names: put to the person
-    # No grade yet although AgentAvow is answering: queued with the one fresh scan already
+    # No answer yet although AgentAvow is answering: queued with the one fresh scan already
     # spent (or no time left for it), or the time budget ran out before its turn (a slow
     # earlier package). Put to the person, like over_cap. Only when AgentAvow is not
     # answering at all (offline, timeouts, 5xx) does the install go ahead with a note.
@@ -932,9 +935,9 @@ def _check_packages(command: str, pc, cache: dict, now: float
             continue
         entry = cache.get(t["name"])
         r: dict | None = None
-        # A stored grade counts only when its signed attestation verifies for this
+        # A stored answer counts only when its signed attestation verifies for this
         # package (``_is_cached``); its decision and score come from the signed payload.
-        # A record with no signature, a bad one or one for another package is graded
+        # A record with no signature, a bad one or one for another package is checked
         # again here, like a package with no record.
         view = pc.verified_view(entry, now) if pc._is_cached(entry, t["id"], now) else None
         if view is not None and "score" in view:
@@ -950,7 +953,7 @@ def _check_packages(command: str, pc, cache: dict, now: float
                     r = pc._scan(t, stored=True)
                 reachable = True
             except pc._QueuedError:
-                # Never graded: one bounded fresh scan. Without one it is not checked yet,
+                # Never checked: one bounded fresh scan. Without one it is not checked yet,
                 # and that is put to the person (AgentAvow answered, so it is reachable).
                 reachable = True
                 left = PKG_BUDGET - (time.monotonic() - started)
@@ -968,7 +971,7 @@ def _check_packages(command: str, pc, cache: dict, now: float
                 except (pc._QueuedError, TimeoutError):  # TimeoutError: a read timeout
                     # AgentAvow answered (202) and is scanning it, but the scan did not
                     # finish in time: not checked yet, put to the person. A retry in a
-                    # minute or two finds the stored grade.
+                    # minute or two finds the stored answer.
                     not_yet.append(shown)
                     continue
                 except Exception:
@@ -1014,7 +1017,7 @@ def _check_packages(command: str, pc, cache: dict, now: float
     _RETRY.clear()
     if not_yet:
         _RETRY.append(f"AgentAvow is checking {', '.join(not_yet)} now; run the same command "
-                      "again in a minute or two and it will have a grade.")
+                      "again in a minute or two and it will have an answer.")
     if out_of_time and reachable:
         # an earlier package used the time up: not a down API
         _RETRY.append(f"AgentAvow ran out of time before it reached {', '.join(out_of_time)};"
@@ -1025,7 +1028,7 @@ def _check_packages(command: str, pc, cache: dict, now: float
                      "in time for this command. The install goes ahead.")
     if not_yet:
         needs = True
-        lines.append(f"❔ {NOT_YET}: {', '.join(not_yet)} — AgentAvow has no grade for "
+        lines.append(f"❔ {NOT_YET}: {', '.join(not_yet)} — AgentAvow has no answer for "
                      f"{'it' if len(not_yet) == 1 else 'them'} in time for this command.")
     if over_cap:
         needs = True
@@ -1038,8 +1041,8 @@ UNCHECKED_PIN = "not every version this command names could be checked"
 TOO_MANY = "too many packages in one command to check them all"
 TOO_MANY_SERVERS = "too many servers in one step to check them all"
 NOT_YET = "not checked yet"
-NOT_YET_SAID = "not every package in this command has a grade yet"
-_RETRY: list[str] = []  # how to go ahead once a not-yet-checked package has its grade
+NOT_YET_SAID = "not every package in this command has an answer yet"
+_RETRY: list[str] = []  # how to go ahead once a not-yet-checked package has its answer
 
 
 def _other_index_line(t: dict, pc) -> str:
@@ -1047,7 +1050,7 @@ def _other_index_line(t: dict, pc) -> str:
     index = "registry" if t["registry"] == "npm" else "package index"
     public = "npm registry" if t["registry"] == "npm" else "PyPI"
     return (f"❔ {_pkg_coord(t, pc)}: not checked — this command installs it from another "
-            f"{index}, and AgentAvow grades the package on the public {public}, which may "
+            f"{index}, and AgentAvow checks the package on the public {public}, which may "
             "not be the same package. The install goes ahead.")
 
 
@@ -1121,7 +1124,7 @@ def _targets_for(payload: dict, pc) -> list[dict]:
     if gemini_add and (gemini_ask or (not out and not gemini_sure)):
         # A `gemini mcp add` with a tool list or run an unusual way (asked whatever the
         # readings say), or one that reads as no server, or as several none of which can
-        # be graded: asked, never a silent pass. The readings found are still checked
+        # be checked: asked, never a silent pass. The readings found are still checked
         # and shown. One clear local server stays silent, as a local `claude mcp add`.
         _UNREAD_ADD.append(True)
     return out
@@ -1155,20 +1158,20 @@ DECISION_PHRASES = {
 
 
 THIN_REASON_PREFIX = "too little code to check"  # verdict.THIN_REASON_PREFIX
-# The same Review when the few files read include ones over 500 KB read only in part
-# (0.1.57): verdict.BUNDLED_REASON_PREFIX.
+# The same Review before you connect when the few files read include ones over 500 KB
+# read only in part (0.1.57): verdict.BUNDLED_REASON_PREFIX.
 BUNDLED_REASON_PREFIX = "code ships as a few large bundled files"
 
 
 def _thin_coverage_only(r: dict | None, pc) -> bool:
-    """Review only because too little code was read, or because the code ships as a few
-    large bundled files read only in part (the API's ``review_kind`` "thin_coverage",
-    Kenne 2026-12-04): a quiet note at install time, never a prompt.
-    Any other Review keeps its warning line."""
+    """Review before you connect only because too little code was read, or because the
+    code ships as a few large bundled files read only in part (the API's ``review_kind``
+    "thin_coverage", Kenne 2026-12-04): a quiet note at install time, never a prompt.
+    Any other Review before you connect keeps its warning line."""
     # The unsigned class counts only beside the signed reason the API builds for that
-    # Review (src/scanner/verdict.py THIN_REASON_PREFIX, "too little code to check: …", or
+    # answer (src/scanner/verdict.py THIN_REASON_PREFIX, "too little code to check: …", or
     # BUNDLED_REASON_PREFIX, "code ships as a few large bundled files: …"), so a Review
-    # with any other reason can never read as a quiet note.
+    # before you connect with any other reason can never read as a quiet note.
     return (r is not None and pc._dval(r) == "review"
             and r.get("review_kind") == "thin_coverage"
             and str(r.get("decision_reason") or "").startswith(
@@ -3526,23 +3529,105 @@ def _nesting_depth(command: str) -> int:
     return deepest
 
 
+# The shell-command readers (quoted `<` / `>`, notes fed as settings, find, glob words,
+# the "can't check" wording) live in agentavow_shell_guard.py beside this file, so each
+# script stays under the plugin directory's size limit. It is imported from this
+# folder (fresh, as _precheck does), bound to this module (it reads every name through
+# this module's globals, so they stay the one place to look up or patch), and its names
+# are copied in here. If it can't be loaded, every shell step is asked about
+# (_shell_names_own_files), never let through.
+class _HostNames:
+    def __getattr__(self, name: str):
+        return globals()[name]
+
+
+def _load_shell_guard():
+    try:
+        here = str(_HERE)
+        if here in sys.path:
+            sys.path.remove(here)
+        sys.path.insert(0, here)  # this folder first: the copy beside this file is used
+        sys.modules.pop("agentavow_shell_guard", None)
+        import agentavow_shell_guard as mod
+
+        sys.modules.pop("agentavow_shell_guard", None)  # each hook module binds its own
+        if pathlib.Path(mod.__file__).resolve().parent != _HERE:
+            return None
+        mod.bind(_HostNames())
+        globals().update({n: getattr(mod, n) for n in mod.EXPORTS})
+        return mod
+    except Exception:
+        return None
+
+
+# Stand-ins, replaced by the guard's own when it loads. Without it every one of them
+# leans to asking (and _shell_names_own_files asks at once).
+_GLOB_BUDGET: list = [None, 0]
+_GLOB_SECONDS = 1.0
+_GLOB_MAX_DIRS = 0
+
+
+def _cant_follow(text: str) -> str:
+    return ""
+
+
+def _quoted_angles_masked(command: str) -> str:
+    return command
+
+
+def _note_fed_as_config(seg: str) -> bool:
+    return True
+
+
+def _find_reaches_own_files(command: str, cwd: object) -> bool:
+    return True
+
+
+def _glob_reaches_own_files(command: str, cwd: object) -> bool:
+    return True
+
+
+def _cd_lands_in_own(command: str, cwd: object) -> bool:
+    return True
+
+
+_GUARD = _load_shell_guard()
+
+
 def _shell_names_own_files(command: str, cwd: object = None) -> bool:
     """:func:`_read_shell_command`, failing safe: a command whose `$(` nests deeper than
     _MAX_NESTING is asked about at once, and if reading the command breaks it is asked
     about whenever it mentions the name, a cache folder or a glob that could stand for
     either. A command with brace lists (`.ca{c,}he`, `agent{av,}ow`, `{a..z}`) is read
-    a second time with them expanded, as the shell expands them; either reading asks."""
+    a second time with them expanded, as the shell expands them; either reading asks.
+    A `<` or `>` inside closed quotes is text, not a redirect (:func:`_quoted_angles_masked`).
+    Globs are walked last (:func:`_glob_reaches_own_files`), on one time and folder
+    budget shared by every reading of the command, so a command that already asks
+    never walks a folder."""
+    if _GUARD is None:
+        return True
+    fresh = _GLOB_BUDGET[0] is None
+    if fresh:
+        _GLOB_BUDGET[0], _GLOB_BUDGET[1] = time.monotonic() + _GLOB_SECONDS, _GLOB_MAX_DIRS
     try:
         if _nesting_depth(str(command)) > _MAX_NESTING:
             return True
+        command = _quoted_angles_masked(str(command))
         if _read_shell_command(command, cwd):
             return True
         expanded = _braces_expanded_text(str(command))
         if expanded is _BRACES_TOO_MANY:
-            return _may_name_own_files(command)
-        return expanded is not None and _read_shell_command(expanded, cwd)
+            return _may_name_own_files(command) or _glob_reaches_own_files(command, cwd)
+        if expanded is not None and _read_shell_command(expanded, cwd):
+            return True
+        if _cd_lands_in_own(command, cwd):
+            return True
+        return any(_glob_reaches_own_files(t, cwd) for t in (command, expanded) if t)
     except Exception:
         return _may_name_own_files(command)
+    finally:
+        if fresh:
+            _GLOB_BUDGET[0] = None
 
 
 # Brace expansion: a `{a,b}` list or a `{x..y[..step]}` range (not `${...}`), innermost
@@ -3905,40 +3990,8 @@ def _note_as_program(text: str, places: list[str]) -> bool:
     return False
 
 
-# Tools that only show, search, list or send a file's text: a notes file given to one of
-# them is not read as a script or a configuration.
-_NOTE_VIEWERS = {"cat", "head", "tail", "less", "more", "grep", "egrep", "fgrep", "rg",
-                 "wc", "sort", "uniq", "diff", "cmp", "ls", "stat", "file", "md5",
-                 "md5sum", "shasum", "sha256sum", "git", "gh", "open", "code", "echo",
-                 "printf", "touch", "mkdir", "rm"}
-# Tools that read a file given to them as commands or settings, whatever the option.
-_NOTE_READERS = {"sqlite3", "sqlite", "ed", "ex", "vim", "vi", "nvim", "view", "patch",
-                 "jq", "gpg", "gpg2", "gdb", "lldb", "R", "psql", "mysql", "bc", "dc",
-                 "m4", "curl", "wget", "ssh", "scp", "sftp", "sed", "gsed"}
-
-
-def _note_fed_as_config(seg: str) -> bool:
-    """Whether one simple command hands a notes file to a program that may read it as
-    commands or settings: on standard input (`ed x < n.txt`), as an option's value
-    (`sed -f n.md`, `curl -K n.txt`, `--config=n.txt`, `vim -S n.md`), or anywhere in a
-    tool that reads such files (`sqlite3 db '.read n.txt'`). Viewers never count."""
-    words = _command_words(seg)
-    if not words:
-        return False
-    name = words[0].rsplit("/", 1)[-1]
-    if name in _NOTE_VIEWERS:
-        return False
-    clean = re.sub(r"[\"'\\]", "", seg)
-    if any(_is_note(f) for f in _STDIN_FROM.findall(clean)):
-        return True
-    if name in _NOTE_READERS and _NOTE_END.search(clean):
-        return True
-    for i, w in enumerate(words[1:], 1):
-        if w.startswith("-") and "=" in w and _is_note(w.split("=", 1)[1]):
-            return True
-        if _is_note(w) and words[i - 1].startswith("-"):
-            return True
-    return False
+# _note_fed_as_config (a notes file read as a program's settings) is in
+# agentavow_shell_guard.py.
 
 
 def _runs_note_naming_own_files(command: str, cwd: object) -> bool:
@@ -4009,175 +4062,8 @@ def _runs_note_naming_own_files(command: str, cwd: object) -> bool:
     return False
 
 
-# `find` names files by pattern, not by path: `find ~ -name agentavow -delete` never
-# spells the folder. A find counts when it can walk into AgentAvow's folder (a start at
-# it, inside it or above it, one this hook can't resolve, or -L), acts on what it finds
-# (-delete, -exec and the like, output piped on, used by a substitution or written to a
-# file), and its name tests can all match the folder, ~/.cache or a file in the folder.
-_FIND_ACTS = re.compile(r"^-(?:delete|exec|execdir|ok|okdir|fprint\w*|fls)$")
-_FIND_TESTS = {"-name": ("name", False), "-iname": ("name", True),
-               "-path": ("path", False), "-ipath": ("path", True),
-               "-wholename": ("path", False), "-iwholename": ("path", True),
-               "-regex": ("regex", False), "-iregex": ("regex", True)}
-_FIND_EITHER = {"!", "-not", "-o", "-or", ","}
-_FIND_LEAD = {"-H", "-L", "-P", "-E", "-X", "-d", "-s", "-x"}
-_FIND_LEAD_WORDS = {"sudo", "doas", "env", "command", "builtin", "exec", "nohup", "time",
-                    "nice", "timeout", "stdbuf", "xargs"}
-_MAX_FIND_CANDIDATES = 256
-_FIND_UNREAD = "\x00find"
-
-
-def _find_commands(command: str) -> list[tuple[str, bool]]:
-    """Each simple command in ``command`` and in its substitutions and here-document
-    bodies, with whether its output is used (piped on, or inside a substitution)."""
-    out: list[tuple[str, bool]] = []
-    texts = [(_bodies_dropped(command), False)]
-    if _heredocs_live(command):
-        texts += [(m.group(0)[len(m.group(1)):], False)
-                  for m in _HEREDOC_PARTS.finditer(command)]
-    seen = 0
-    while texts:
-        text, used = texts.pop()
-        seen += 1
-        if seen > _MAX_PARTS:
-            out.append((_FIND_UNREAD, True))  # too many to read: asked
-            break
-        segs, subs = _shell_parts(text)
-        for k, seg in enumerate(segs):
-            if seg in _SEPARATORS:
-                continue
-            nxt = next((s for s in segs[k + 1:] if s.strip()), "")
-            out.append((seg, used or nxt == "|"))
-        texts += [(sub, True) for sub in subs]
-    return out
-
-
-def _find_regex_matches(pattern: str, path: str, icase: bool) -> bool:
-    """A find -regex test on one path, read both as written and with emacs-style
-    `\\(`, `\\|`, `\\{` swapped for their plain forms. A pattern Python can't read
-    counts as a match."""
-    # A pattern that could backtrack for long (a repeated group, many repeats) is never
-    # run: it counts as a match, so a slow pattern can't run the hook out of time.
-    if (len(pattern) > 200 or re.search(r"\\?\)\s*[*+?{]", pattern)
-            or len(re.findall(r"[*+?]|\{\d*,?\d*\}", pattern)) > 3):
-        return True
-    swapped = re.sub(r"\\([(){}|])|([(){}|])",
-                     lambda m: m.group(1) or "\\" + m.group(2), pattern)
-    for p in (pattern, swapped):
-        try:
-            if re.fullmatch(p, path, re.IGNORECASE if icase else 0):
-                return True
-        except re.error:
-            return True
-    return False
-
-
-def _find_reaches_own_files(command: str, cwd: object) -> bool:
-    """Whether a `find` in the command can act on AgentAvow's folder or its files (see
-    above). Unknown: True."""
-    if not re.search(r"(?<![\w.-])g?find(?![\w.-])", command):
-        return False
-    own = _own_dir()
-    own_real = os.path.realpath(own)
-    cache_real = os.path.realpath(own.parent)
-    files = list(_OWN_FILE_NAMES)
-    try:
-        files += sorted(os.listdir(own_real))[:_MAX_FIND_CANDIDATES]
-    except OSError:
-        pass
-    targets = [cache_real, own_real] + [os.path.join(own_real, f) for f in files]
-    bases = None
-    for seg, used in _find_commands(command):
-        if seg == _FIND_UNREAD:
-            return True
-        if "find" not in seg:
-            continue
-        try:
-            words = shlex.split(seg.strip().lstrip("({").rstrip(")}"))
-        except ValueError:
-            return True
-        while words and (re.match(r"^\w+=", words[0]) or words[0] in _FIND_LEAD_WORDS
-                         or (words[0].startswith("-") and len(words) > 1)):
-            words = words[1:]
-        if not words or words[0].rsplit("/", 1)[-1] not in ("find", "gfind"):
-            continue
-        acts = used or any(_FIND_ACTS.match(w) for w in words) or any(
-            not _norm_path(t).startswith(("&", "/dev/")) for t in _WRITE_TARGET.findall(seg))
-        if not acts:
-            continue
-        k, follow, starts = 1, False, []
-        while k < len(words) and (words[k] in _FIND_LEAD or re.match(r"^-O\d*$", words[k])
-                                  or words[k] in ("-D", "-f")):
-            if words[k] == "-L":
-                follow = True
-            if words[k] in ("-D", "-f") and k + 1 < len(words):
-                if words[k] == "-f":
-                    starts.append(words[k + 1])
-                k += 1
-            k += 1
-        while k < len(words) and not words[k].startswith("-") and words[k] not in "(!)":
-            starts.append(words[k])
-            k += 1
-        expr = words[k:]
-        follow = follow or "-follow" in expr
-        reach: list[tuple[str, str] | None] = []  # (start as written, its real path)
-        for s in starts or ["."]:
-            if follow or re.search(r"[$`*?\[]", s):
-                reach.append(None)
-                continue
-            p = os.path.expanduser(s)
-            places = [p] if os.path.isabs(p) else None
-            if places is None:
-                if bases is None:
-                    bases = _tracked_bases(command, cwd) or []
-                if not bases:
-                    reach.append(None)
-                    continue
-                places = [os.path.join(b, p) for b in bases]
-            for place in places:
-                real = os.path.realpath(place)
-                if (real == own_real or own_real.startswith(real.rstrip(os.sep) + os.sep)
-                        or real.startswith(own_real + os.sep)):
-                    reach.append((p.rstrip("/") or "/", real))
-        if not reach:
-            continue
-        if any(w in _FIND_EITHER for w in expr):
-            return True
-        tests = [(_FIND_TESTS[w][0], _FIND_TESTS[w][1], expr[i + 1])
-                 for i, w in enumerate(expr) if w in _FIND_TESTS and i + 1 < len(expr)]
-        if not tests:
-            return True
-        if None in reach and any(kind != "name" for kind, _, _ in tests):
-            return True
-        for target in targets:
-            spelled = [target]
-            for r in reach:
-                if r is None:
-                    continue
-                start, real = r
-                if target == real:
-                    spelled.append(start)
-                elif target.startswith(real.rstrip(os.sep) + os.sep):
-                    rel = os.path.relpath(target, real)
-                    spelled.append(("" if start == "/" else start) + "/" + rel)
-            ok = True
-            for kind, icase, value in tests:
-                if kind == "name":
-                    name = os.path.basename(target)
-                    hit = fnmatch.fnmatchcase(name.lower() if icase else name,
-                                              value.lower() if icase else value)
-                elif kind == "path":
-                    hit = any(fnmatch.fnmatchcase(p.lower() if icase else p,
-                                                  value.lower() if icase else value)
-                              for p in spelled)
-                else:
-                    hit = any(_find_regex_matches(value, p, icase) for p in spelled)
-                if not hit:
-                    ok = False
-                    break
-            if ok:
-                return True
-    return False
+# _find_reaches_own_files (a `find` that can act on the folder) and the glob-word
+# reader (_glob_reaches_own_files, on a shared budget) are in agentavow_shell_guard.py.
 
 
 def _read_shell_command(command: str, cwd: object = None) -> bool:
@@ -4918,7 +4804,7 @@ def grok_shape(out: dict) -> dict:
     return out
 
 
-_OWN_FILES_WHAT = ("AgentAvow's own files (~/.cache/agentavow: the grades, the list of "
+_OWN_FILES_WHAT = ("AgentAvow's own files (~/.cache/agentavow: the answers, the list of "
                    "servers you allowed past a Do not connect answer, and the key behind "
                    "its confirmation codes)")
 
@@ -4967,13 +4853,19 @@ def _own_files_named(text: str, cwd: object = None) -> bool:
     return False
 
 
+# _cant_follow (what the guard couldn't follow, in plain words) is in
+# agentavow_shell_guard.py.
+
+
 def _ask_about_allow_list(codex: bool = False, grok: bool = False,
-                          named: bool = True) -> None:
+                          named: bool = True, why: str = "") -> None:
     """Put the step to the person (Codex: stop it). ``named``: the step names the files
     (or a path to them); otherwise it is built in a way the guard can't follow, and the
-    reason says so instead of claiming it touches them."""
+    reason says so instead of claiming it touches them. ``why``: what the guard could
+    not follow, in plain words (:func:`_cant_follow`), named in that reason."""
     what = ("this reads or changes " + _OWN_FILES_WHAT if named else
-            "this command is built in a way it can't check, so it might reach "
+            "this command is built in a way it can't check"
+            + (f" (it uses {why})" if why else "") + ", so it might reach "
             + _OWN_FILES_WHAT)
     reason = f"AgentAvow: {what}. Only approve it if you asked for this yourself."
     if codex:  # Codex cannot ask: stop it, and say how the person does it themselves
@@ -5009,7 +4901,7 @@ def codex_deny_reason(body: str, targets: list[dict], pkg_lines: list[str],
 # --- An exposed Vite dev server of an exploited version (#687 part C) ---------------
 # Before Claude starts a Vite dev / preview server reachable from the network (`vite
 # --host`, a dev script that passes it, or `server.host` in vite.config), the installed
-# vite's stored grade is read (the package-grade request this hook already makes;
+# vite's stored answer is read (the package-answer request this hook already makes;
 # nothing new leaves the machine) and a one-line warning is shown when it carries an
 # advisory CISA lists as exploited. Warn-only and fail-open: it never asks or denies.
 _LOOPBACK = frozenset({"localhost", "127.0.0.1", "::1", "[::1]"})
@@ -5022,7 +4914,7 @@ _VITE_WRAPPERS = frozenset({"sudo", "env", "cross-env", "cross-env-shell", "nohu
 # Runner options that take a value (`pnpm --filter web dev`, `npm --prefix web run dev`).
 _RUNNER_OPTS = frozenset({"--filter", "-F", "-C", "--dir", "--prefix", "--cwd",
                           "--workspace", "-w"})
-VITE_FETCH_TIMEOUT = 4.0  # seconds for the one stored-grade read; no adoption lookup
+VITE_FETCH_TIMEOUT = 4.0  # seconds for the one stored-answer read; no adoption lookup
 
 
 def _words(seg: str) -> list[str]:
@@ -5274,7 +5166,8 @@ def main() -> None:
                 named = _own_files_named(_own_files_text(payload), payload.get("cwd"))
             except Exception:
                 named = True
-        _ask_about_allow_list(codex, grok=host in ("grok", "gemini"), named=named)
+        why = "" if named else _cant_follow(_own_files_text(payload))
+        _ask_about_allow_list(codex, grok=host in ("grok", "gemini"), named=named, why=why)
         return
     try:
         pc = _precheck()
@@ -5341,7 +5234,7 @@ def main() -> None:
         if checked:
             pc._save_cache(cache)
     if not lines and not pkg_lines and not vite_lines:
-        return  # Safe packages and nothing else: silent by design
+        return  # Safe to connect packages and nothing else: silent by design
     only_vite = bool(vite_lines) and not lines and not pkg_lines
     lines += pkg_lines + vite_lines
     pc._save_cache(cache)
