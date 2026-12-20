@@ -63,6 +63,13 @@
     "path": "plugins/cloudguo123/atomlane/.mcp.json"
   },
   {
+    "plugin": "au-compliance-kit",
+    "servers": [
+      "au-compliance"
+    ],
+    "path": "plugins/jeremy665/au-compliance-mcp/.mcp.json"
+  },
+  {
     "plugin": "aw1-circuit-breaker",
     "servers": [
       "aw1-circuit-breaker"
@@ -229,6 +236,13 @@
     "path": "plugins/ValkyrLabs/GrayMatter/.mcp.json"
   },
   {
+    "plugin": "gridrocket-relay",
+    "servers": [
+      "gridrocket-relay"
+    ],
+    "path": "plugins/PeacekeeperMCP/gridrocket-relay-mcp/.mcp.json"
+  },
+  {
     "plugin": "hol-guard",
     "servers": [
       "hol-guard"
@@ -241,6 +255,13 @@
       "homie"
     ],
     "path": "plugins/homie-rocks/homie/.mcp.json"
+  },
+  {
+    "plugin": "ion7",
+    "servers": [
+      "ion7"
+    ],
+    "path": "plugins/PeacekeeperMCP/ion7-mcp/.mcp.json"
   },
   {
     "plugin": "jev-use",
@@ -869,6 +890,13 @@
     "path": "plugins/FlicLabs/creditable-mcp/.mcp.json"
   },
   {
+    "plugin": "cyberstory-ai",
+    "servers": [
+      "cyberstory-ai"
+    ],
+    "path": "plugins/PeacekeeperMCP/cyberstory-ai-mcp/.mcp.json"
+  },
+  {
     "plugin": "damnpdfs",
     "servers": [
       "damnpdfs"
@@ -1025,6 +1053,13 @@
     "path": "plugins/fxmacrodata/claude-plugin-fxmacrodata/.mcp.json"
   },
   {
+    "plugin": "giftanalyzer",
+    "servers": [
+      "giftanalyzer"
+    ],
+    "path": "plugins/theguysaccount/giftanalyzer-mcp/.mcp.json"
+  },
+  {
     "plugin": "global-database",
     "servers": [
       "globaldatabase"
@@ -1032,11 +1067,25 @@
     "path": "plugins/global-database/mcp-server/.mcp.json"
   },
   {
+    "plugin": "gridrocket",
+    "servers": [
+      "gridrocket"
+    ],
+    "path": "plugins/PeacekeeperMCP/gridrocket-mcp/.mcp.json"
+  },
+  {
     "plugin": "growthrouter",
     "servers": [
       "growthrouter"
     ],
     "path": "plugins/thoufeekx/growthrouter-codex/.mcp.json"
+  },
+  {
+    "plugin": "heyalgo",
+    "servers": [
+      "heyalgo"
+    ],
+    "path": "plugins/algominds-ai/heyalgo-plugin/.mcp.json"
   },
   {
     "plugin": "host0",
@@ -1292,6 +1341,13 @@
     "path": null
   },
   {
+    "plugin": "packopt",
+    "servers": [
+      "packopt"
+    ],
+    "path": "plugins/bittee/packopt-mcp/.mcp.json"
+  },
+  {
     "plugin": "pageree",
     "servers": [
       "pageree"
@@ -1383,6 +1439,13 @@
     "path": "plugins/publora/skills/.mcp.json"
   },
   {
+    "plugin": "pulado-arcade-studio",
+    "servers": [
+      "pulado-arcade-studio"
+    ],
+    "path": "plugins/PeacekeeperMCP/pulado-arcade-studio-mcp/.mcp.json"
+  },
+  {
     "plugin": "pushary",
     "servers": [
       "pushary"
@@ -1440,6 +1503,13 @@
       "roomcomm"
     ],
     "path": "plugins/kotinder/codex-roomcomm/.mcp.json"
+  },
+  {
+    "plugin": "rpg-ai-selfie",
+    "servers": [
+      "rpg-ai-selfie"
+    ],
+    "path": "plugins/PeacekeeperMCP/rpg-ai-selfie-mcp/.mcp.json"
   },
   {
     "plugin": "ru-marketplace-mcp",
@@ -1713,6 +1783,20 @@
       "tossithere"
     ],
     "path": "plugins/kush-daga/tossithere-plugin/.mcp.json"
+  },
+  {
+    "plugin": "traxy",
+    "servers": [
+      "traxy"
+    ],
+    "path": "plugins/traxy-ai/traxy-plugin/.mcp.json"
+  },
+  {
+    "plugin": "tunesizzle",
+    "servers": [
+      "tunesizzle"
+    ],
+    "path": "plugins/PeacekeeperMCP/tunesizzle-mcp/.mcp.json"
   },
   {
     "plugin": "tweetapi",

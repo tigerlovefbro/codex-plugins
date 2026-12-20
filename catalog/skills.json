@@ -765,6 +765,16 @@
     "path": "plugins/kapilnchauhan77/aops/skills/distribute/SKILL.md"
   },
   {
+    "plugin": "aops",
+    "skill": "aops-resume-work",
+    "path": "plugins/kapilnchauhan77/aops/skills/aops-resume-work/SKILL.md"
+  },
+  {
+    "plugin": "aops",
+    "skill": "aops-pr-followthrough",
+    "path": "plugins/kapilnchauhan77/aops/skills/aops-pr-followthrough/SKILL.md"
+  },
+  {
     "plugin": "archcore",
     "skill": "init",
     "path": "plugins/archcore-ai/archcore/skills/init/SKILL.md"
@@ -795,6 +805,16 @@
     "path": "plugins/Katta041/asitis-agent-tools/skills/markdown-byte-clean/SKILL.md"
   },
   {
+    "plugin": "ask-once",
+    "skill": "ask-once",
+    "path": "plugins/Moaz-Khur/ask-once/SKILL.md"
+  },
+  {
+    "plugin": "ask-once",
+    "skill": "ask-once",
+    "path": "plugins/Moaz-Khur/ask-once/skills/ask-once/SKILL.md"
+  },
+  {
     "plugin": "atomlane",
     "skill": "accelerate-local-work",
     "path": "plugins/cloudguo123/atomlane/skills/accelerate-local-work/SKILL.md"
@@ -803,6 +823,11 @@
     "plugin": "atomlane",
     "skill": "optimize-python-parallelism",
     "path": "plugins/cloudguo123/atomlane/skills/optimize-python-parallelism/SKILL.md"
+  },
+  {
+    "plugin": "au-compliance-kit",
+    "skill": "au-privacy-adm-compliance",
+    "path": "plugins/jeremy665/au-compliance-mcp/skills/au-privacy-adm-compliance/SKILL.md"
   },
   {
     "plugin": "awesome-agent-skills",
@@ -1121,6 +1146,11 @@
   },
   {
     "plugin": "bgs-modding-superpowers",
+    "skill": "checking-bgs-modpack-health",
+    "path": "plugins/BB-84C/bgs-modding-superpowers/skills/checking-bgs-modpack-health/SKILL.md"
+  },
+  {
+    "plugin": "bgs-modding-superpowers",
     "skill": "setting-up-bgs-modding-environment",
     "path": "plugins/BB-84C/bgs-modding-superpowers/skills/setting-up-bgs-modding-environment/SKILL.md"
   },
@@ -1138,6 +1168,11 @@
     "plugin": "bgs-modding-superpowers",
     "skill": "testing-bgs-modpack",
     "path": "plugins/BB-84C/bgs-modding-superpowers/skills/testing-bgs-modpack/SKILL.md"
+  },
+  {
+    "plugin": "bgs-modding-superpowers",
+    "skill": "comparing-bgs-mod-visuals",
+    "path": "plugins/BB-84C/bgs-modding-superpowers/skills/comparing-bgs-mod-visuals/SKILL.md"
   },
   {
     "plugin": "bgs-modding-superpowers",
@@ -1463,6 +1498,11 @@
     "plugin": "chatgpt-agent",
     "skill": "chatgpt-agent",
     "path": "plugins/TohmaN233/chatgpt-review-agent-skill/skills/chatgpt-agent/SKILL.md"
+  },
+  {
+    "plugin": "chill",
+    "skill": "chill",
+    "path": "plugins/yerass11/chill/skills/chill/SKILL.md"
   },
   {
     "plugin": "chunsik-garage",
@@ -2513,6 +2553,11 @@
     "plugin": "dealportrait-skills",
     "skill": "b2b-sales-proposal",
     "path": "plugins/dealportrait/skills/skills/b2b-sales-proposal/SKILL.md"
+  },
+  {
+    "plugin": "dealportrait-skills",
+    "skill": "proposal-autopilot",
+    "path": "plugins/dealportrait/skills/skills/proposal-autopilot/SKILL.md"
   },
   {
     "plugin": "debt-ops",
@@ -3831,6 +3876,11 @@
   },
   {
     "plugin": "forge-anything",
+    "skill": "colab-gpu-offload",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/colab-gpu-offload/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
     "skill": "socratic-tutor",
     "path": "plugins/galyarderlabs/forge-anything/.agents/skills/socratic-tutor/SKILL.md"
   },
@@ -3908,6 +3958,11 @@
     "plugin": "forge-anything",
     "skill": "wellness-suite",
     "path": "plugins/galyarderlabs/forge-anything/.agents/skills/wellness-suite/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
+    "skill": "blender-3d",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/blender-3d/SKILL.md"
   },
   {
     "plugin": "forge-anything",
@@ -4446,6 +4501,11 @@
   },
   {
     "plugin": "forge-anything",
+    "skill": "mobbin-design",
+    "path": "plugins/galyarderlabs/forge-anything/.agents/skills/mobbin-design/SKILL.md"
+  },
+  {
+    "plugin": "forge-anything",
     "skill": "prd-flow",
     "path": "plugins/galyarderlabs/forge-anything/.agents/skills/prd-flow/SKILL.md"
   },
@@ -4701,6 +4761,11 @@
   },
   {
     "plugin": "awesome-game-skill",
+    "skill": "game-brain-60",
+    "path": "plugins/gdfsdjj145/awesome-game-skill/skills/game-brain-60/SKILL.md"
+  },
+  {
+    "plugin": "awesome-game-skill",
     "skill": "clutch-hp-illusion",
     "path": "plugins/gdfsdjj145/awesome-game-skill/skills/clutch-hp-illusion/SKILL.md"
   },
@@ -4718,6 +4783,11 @@
     "plugin": "awesome-game-skill",
     "skill": "hit-feel",
     "path": "plugins/gdfsdjj145/awesome-game-skill/skills/hit-feel/SKILL.md"
+  },
+  {
+    "plugin": "awesome-game-skill",
+    "skill": "game-character",
+    "path": "plugins/gdfsdjj145/awesome-game-skill/skills/game-character/SKILL.md"
   },
   {
     "plugin": "awesome-game-skill",
@@ -4813,6 +4883,11 @@
     "plugin": "awesome-game-skill",
     "skill": "boss-phase-transition",
     "path": "plugins/gdfsdjj145/awesome-game-skill/skills/boss-phase-transition/SKILL.md"
+  },
+  {
+    "plugin": "awesome-game-skill",
+    "skill": "game-style-balatro-crt",
+    "path": "plugins/gdfsdjj145/awesome-game-skill/skills/game-style-balatro-crt/SKILL.md"
   },
   {
     "plugin": "generative-media-skills",
@@ -5193,6 +5268,11 @@
     "plugin": "graymatter",
     "skill": "graymatter-onboarding",
     "path": "plugins/ValkyrLabs/GrayMatter/skills/graymatter-onboarding/SKILL.md"
+  },
+  {
+    "plugin": "gridrocket-relay",
+    "skill": "gridrocket-relay",
+    "path": "plugins/PeacekeeperMCP/gridrocket-relay-mcp/skills/gridrocket-relay/SKILL.md"
   },
   {
     "plugin": "hera-godot",
@@ -5785,6 +5865,11 @@
     "path": "plugins/IgorVaryvoda/image-optimization-skill/skills/sirv-media-viewer/SKILL.md"
   },
   {
+    "plugin": "ion7",
+    "skill": "ion7",
+    "path": "plugins/PeacekeeperMCP/ion7-mcp/skills/ion7/SKILL.md"
+  },
+  {
     "plugin": "joxo",
     "skill": "joxo",
     "path": "plugins/JoxoAI/joxo/skills/joxo/SKILL.md"
@@ -6238,6 +6323,21 @@
     "plugin": "lumio",
     "skill": "writing-plans",
     "path": "plugins/LumioGames/LumioAgentSpec/skills/writing-plans/SKILL.md"
+  },
+  {
+    "plugin": "macbox",
+    "skill": "macos-skills",
+    "path": "plugins/opslane/macbox-agent/skills/macos-skills/SKILL.md"
+  },
+  {
+    "plugin": "macbox",
+    "skill": "ios-skills",
+    "path": "plugins/opslane/macbox-agent/skills/ios-skills/SKILL.md"
+  },
+  {
+    "plugin": "macbox",
+    "skill": "apple-test-triage",
+    "path": "plugins/opslane/macbox-agent/skills/apple-test-triage/SKILL.md"
   },
   {
     "plugin": "macbox",
@@ -6981,6 +7081,11 @@
   },
   {
     "plugin": "nightshift",
+    "skill": "clean",
+    "path": "plugins/orwa-mahmoud/nightshift/skills/clean/SKILL.md"
+  },
+  {
+    "plugin": "nightshift",
     "skill": "customize",
     "path": "plugins/orwa-mahmoud/nightshift/skills/customize/SKILL.md"
   },
@@ -7018,6 +7123,11 @@
     "plugin": "nightshift",
     "skill": "doctor",
     "path": "plugins/orwa-mahmoud/nightshift/skills/doctor/SKILL.md"
+  },
+  {
+    "plugin": "nightshift",
+    "skill": "organize-history",
+    "path": "plugins/orwa-mahmoud/nightshift/skills/organize-history/SKILL.md"
   },
   {
     "plugin": "nightshift",
@@ -7440,6 +7550,11 @@
     "path": "plugins/AltByteSG/personal-data-protection-skill/skills/personal-data-protection/SKILL.md"
   },
   {
+    "plugin": "pitstop-brief",
+    "skill": "pitstop-brief",
+    "path": "plugins/jackpas23/pitstop/skills/pitstop-brief/SKILL.md"
+  },
+  {
     "plugin": "pixeltable",
     "skill": "pixeltable-skill",
     "path": "plugins/pixeltable/pixeltable-skill/skills/pixeltable-skill/SKILL.md"
@@ -7508,6 +7623,11 @@
     "plugin": "pragmatic-devx-plugin",
     "skill": "pragmatic-arch-spec-check",
     "path": "plugins/rvfvazquez/pragmatic-devx-plugin/skills/pragmatic-arch-spec-check/SKILL.md"
+  },
+  {
+    "plugin": "pragmatic-devx-plugin",
+    "skill": "pragmatic-idea-assess",
+    "path": "plugins/rvfvazquez/pragmatic-devx-plugin/skills/pragmatic-idea-assess/SKILL.md"
   },
   {
     "plugin": "pragmatic-devx-plugin",
@@ -7670,7 +7790,12 @@
     "path": "plugins/ouonet/praxis/skills/design/SKILL.md"
   },
   {
-    "plugin": "preview-lab",
+    "plugin": "brief-it",
+    "skill": "brief-it",
+    "path": "plugins/dbalas/preview-lab/skills/brief-it/SKILL.md"
+  },
+  {
+    "plugin": "brief-it",
     "skill": "preview-lab",
     "path": "plugins/dbalas/preview-lab/skills/preview-lab/SKILL.md"
   },
@@ -7773,6 +7898,11 @@
     "plugin": "codex-project-autopilot",
     "skill": "autonomous-project-orchestrator",
     "path": "plugins/AlexMi64/codex-project-autopilot/skills/autonomous-project-orchestrator/SKILL.md"
+  },
+  {
+    "plugin": "project-glossary",
+    "skill": "find-project-file",
+    "path": "plugins/rfc1180/englessias/skills/find-project-file/SKILL.md"
   },
   {
     "plugin": "proxmox-writing-style",
@@ -10128,6 +10258,11 @@
     "plugin": "simple-man",
     "skill": "simple-man",
     "path": "plugins/Maksim-Burtsev/simple-man/skills/simple-man/SKILL.md"
+  },
+  {
+    "plugin": "simreceipt",
+    "skill": "simreceipt",
+    "path": "plugins/miguelangelxramirez/simreceipt/skills/simreceipt/SKILL.md"
   },
   {
     "plugin": "since-cutoff",
@@ -13306,6 +13441,11 @@
   },
   {
     "plugin": "arcmira",
+    "skill": "youtube-clipper",
+    "path": "plugins/arcmira/mcp/skills/youtube-clipper/SKILL.md"
+  },
+  {
+    "plugin": "arcmira",
     "skill": "company-watch",
     "path": "plugins/arcmira/mcp/skills/company-watch/SKILL.md"
   },
@@ -13888,6 +14028,11 @@
     "plugin": "centricmem-skill",
     "skill": "centricmem-agent",
     "path": "plugins/zeyu-j/centricmem-skill/skills/centricmem-agent/SKILL.md"
+  },
+  {
+    "plugin": "cherryblossom",
+    "skill": "cherry-blossom",
+    "path": "plugins/cherryblossomhq/skills/skills/cherry-blossom/SKILL.md"
   },
   {
     "plugin": "chordsi",
@@ -14988,6 +15133,11 @@
     "plugin": "creditable",
     "skill": "creditable",
     "path": "plugins/FlicLabs/creditable-mcp/skills/creditable/SKILL.md"
+  },
+  {
+    "plugin": "cyberstory-ai",
+    "skill": "cyberstory-ai",
+    "path": "plugins/PeacekeeperMCP/cyberstory-ai-mcp/skills/cyberstory-ai/SKILL.md"
   },
   {
     "plugin": "damnpdfs",
@@ -17425,6 +17575,11 @@
     "path": "plugins/krmisystems/fantasy-football-manager/skills/espn-automation/SKILL.md"
   },
   {
+    "plugin": "fax-for-agents",
+    "skill": "setup",
+    "path": "plugins/faxforagents/chatgpt-plugin/skills/setup/SKILL.md"
+  },
+  {
     "plugin": "feedmcp",
     "skill": "feedmcp-data",
     "path": "plugins/FeedMCP/codex-feedmcp/skills/feedmcp-data/SKILL.md"
@@ -17568,6 +17723,31 @@
     "plugin": "feishu2codex",
     "skill": "lark-task",
     "path": "plugins/zlsbksdxl/codex-lark/skills/lark-task/SKILL.md"
+  },
+  {
+    "plugin": "fetchdelta",
+    "skill": "compare-x402-demand",
+    "path": "plugins/henrihallik/fetchdelta-client/skills/compare-x402-demand/SKILL.md"
+  },
+  {
+    "plugin": "fetchdelta",
+    "skill": "monitor-public-pages",
+    "path": "plugins/henrihallik/fetchdelta-client/skills/monitor-public-pages/SKILL.md"
+  },
+  {
+    "plugin": "fetchdelta",
+    "skill": "find-weather-windows",
+    "path": "plugins/henrihallik/fetchdelta-client/skills/find-weather-windows/SKILL.md"
+  },
+  {
+    "plugin": "fetchdelta",
+    "skill": "check-agent-cards",
+    "path": "plugins/henrihallik/fetchdelta-client/skills/check-agent-cards/SKILL.md"
+  },
+  {
+    "plugin": "fetchdelta",
+    "skill": "compare-gpu-rentals",
+    "path": "plugins/henrihallik/fetchdelta-client/skills/compare-gpu-rentals/SKILL.md"
   },
   {
     "plugin": "fetchproof",
@@ -17735,6 +17915,16 @@
     "path": "plugins/zfifteen/gh-project-plugin/skills/gh-project/SKILL.md"
   },
   {
+    "plugin": "giftanalyzer",
+    "skill": "giftanalyzer",
+    "path": "plugins/theguysaccount/giftanalyzer-mcp/skills/giftanalyzer/SKILL.md"
+  },
+  {
+    "plugin": "gridrocket",
+    "skill": "gridrocket",
+    "path": "plugins/PeacekeeperMCP/gridrocket-mcp/skills/gridrocket/SKILL.md"
+  },
+  {
     "plugin": "groundsocial-skills",
     "skill": "tiktok-trend-scan",
     "path": "plugins/shivanshmehendiratta/groundsocial-skills/skills/tiktok-trend-scan/SKILL.md"
@@ -17850,6 +18040,31 @@
     "path": "plugins/Xquik-dev/hermes-tweet/skills/hermes-tweet/SKILL.md"
   },
   {
+    "plugin": "heyalgo",
+    "skill": "find-buyers",
+    "path": "plugins/algominds-ai/heyalgo-plugin/skills/find-buyers/SKILL.md"
+  },
+  {
+    "plugin": "heyalgo",
+    "skill": "phone-and-voice",
+    "path": "plugins/algominds-ai/heyalgo-plugin/skills/phone-and-voice/SKILL.md"
+  },
+  {
+    "plugin": "heyalgo",
+    "skill": "first-buyer-pack",
+    "path": "plugins/algominds-ai/heyalgo-plugin/skills/first-buyer-pack/SKILL.md"
+  },
+  {
+    "plugin": "heyalgo",
+    "skill": "build-campaign",
+    "path": "plugins/algominds-ai/heyalgo-plugin/skills/build-campaign/SKILL.md"
+  },
+  {
+    "plugin": "heyalgo",
+    "skill": "triage-inbox",
+    "path": "plugins/algominds-ai/heyalgo-plugin/skills/triage-inbox/SKILL.md"
+  },
+  {
     "plugin": "host0",
     "skill": "host0",
     "path": "plugins/host0-ai/skills/skills/host0/SKILL.md"
@@ -17871,8 +18086,28 @@
   },
   {
     "plugin": "imagera",
+    "skill": "imagera-pet-portraits",
+    "path": "plugins/alexadams6ix/imagera-skills/skills/imagera-pet-portraits/SKILL.md"
+  },
+  {
+    "plugin": "imagera",
+    "skill": "imagera-nail-design-preview",
+    "path": "plugins/alexadams6ix/imagera-skills/skills/imagera-nail-design-preview/SKILL.md"
+  },
+  {
+    "plugin": "imagera",
+    "skill": "imagera-sneaker-concept",
+    "path": "plugins/alexadams6ix/imagera-skills/skills/imagera-sneaker-concept/SKILL.md"
+  },
+  {
+    "plugin": "imagera",
     "skill": "imagera-journey-website",
     "path": "plugins/alexadams6ix/imagera-skills/skills/imagera-journey-website/SKILL.md"
+  },
+  {
+    "plugin": "imagera",
+    "skill": "imagera-seasonal-campaign",
+    "path": "plugins/alexadams6ix/imagera-skills/skills/imagera-seasonal-campaign/SKILL.md"
   },
   {
     "plugin": "imagera",
@@ -17901,8 +18136,23 @@
   },
   {
     "plugin": "imagera",
+    "skill": "imagera-faceless-video",
+    "path": "plugins/alexadams6ix/imagera-skills/skills/imagera-faceless-video/SKILL.md"
+  },
+  {
+    "plugin": "imagera",
+    "skill": "imagera-hairstyle-try-on",
+    "path": "plugins/alexadams6ix/imagera-skills/skills/imagera-hairstyle-try-on/SKILL.md"
+  },
+  {
+    "plugin": "imagera",
     "skill": "imagera-character-id",
     "path": "plugins/alexadams6ix/imagera-skills/skills/imagera-character-id/SKILL.md"
+  },
+  {
+    "plugin": "imagera",
+    "skill": "imagera-floor-plan-views",
+    "path": "plugins/alexadams6ix/imagera-skills/skills/imagera-floor-plan-views/SKILL.md"
   },
   {
     "plugin": "imagera",
@@ -17921,6 +18171,26 @@
   },
   {
     "plugin": "imagera",
+    "skill": "imagera-ugc-photo-set",
+    "path": "plugins/alexadams6ix/imagera-skills/skills/imagera-ugc-photo-set/SKILL.md"
+  },
+  {
+    "plugin": "imagera",
+    "skill": "imagera-menu-design",
+    "path": "plugins/alexadams6ix/imagera-skills/skills/imagera-menu-design/SKILL.md"
+  },
+  {
+    "plugin": "imagera",
+    "skill": "imagera-tattoo-preview",
+    "path": "plugins/alexadams6ix/imagera-skills/skills/imagera-tattoo-preview/SKILL.md"
+  },
+  {
+    "plugin": "imagera",
+    "skill": "imagera-rental-listing-set",
+    "path": "plugins/alexadams6ix/imagera-skills/skills/imagera-rental-listing-set/SKILL.md"
+  },
+  {
+    "plugin": "imagera",
     "skill": "imagera-clay-explainer",
     "path": "plugins/alexadams6ix/imagera-skills/skills/imagera-clay-explainer/SKILL.md"
   },
@@ -17931,8 +18201,38 @@
   },
   {
     "plugin": "imagera",
+    "skill": "imagera-poster-languages",
+    "path": "plugins/alexadams6ix/imagera-skills/skills/imagera-poster-languages/SKILL.md"
+  },
+  {
+    "plugin": "imagera",
+    "skill": "imagera-photo-to-anime",
+    "path": "plugins/alexadams6ix/imagera-skills/skills/imagera-photo-to-anime/SKILL.md"
+  },
+  {
+    "plugin": "imagera",
+    "skill": "imagera-time-of-day",
+    "path": "plugins/alexadams6ix/imagera-skills/skills/imagera-time-of-day/SKILL.md"
+  },
+  {
+    "plugin": "imagera",
+    "skill": "imagera-remodel-preview",
+    "path": "plugins/alexadams6ix/imagera-skills/skills/imagera-remodel-preview/SKILL.md"
+  },
+  {
+    "plugin": "imagera",
     "skill": "imagera-cinematic-website",
     "path": "plugins/alexadams6ix/imagera-skills/skills/imagera-cinematic-website/SKILL.md"
+  },
+  {
+    "plugin": "imagera",
+    "skill": "imagera-room-styling",
+    "path": "plugins/alexadams6ix/imagera-skills/skills/imagera-room-styling/SKILL.md"
+  },
+  {
+    "plugin": "imagera",
+    "skill": "imagera-talking-video",
+    "path": "plugins/alexadams6ix/imagera-skills/skills/imagera-talking-video/SKILL.md"
   },
   {
     "plugin": "imagera",
@@ -17946,8 +18246,58 @@
   },
   {
     "plugin": "imagera",
+    "skill": "imagera-floral-showcase",
+    "path": "plugins/alexadams6ix/imagera-skills/skills/imagera-floral-showcase/SKILL.md"
+  },
+  {
+    "plugin": "imagera",
+    "skill": "imagera-pgc-presenter",
+    "path": "plugins/alexadams6ix/imagera-skills/skills/imagera-pgc-presenter/SKILL.md"
+  },
+  {
+    "plugin": "imagera",
+    "skill": "imagera-shot-plan",
+    "path": "plugins/alexadams6ix/imagera-skills/skills/imagera-shot-plan/SKILL.md"
+  },
+  {
+    "plugin": "imagera",
+    "skill": "imagera-car-listing-photos",
+    "path": "plugins/alexadams6ix/imagera-skills/skills/imagera-car-listing-photos/SKILL.md"
+  },
+  {
+    "plugin": "imagera",
+    "skill": "imagera-book-cover-set",
+    "path": "plugins/alexadams6ix/imagera-skills/skills/imagera-book-cover-set/SKILL.md"
+  },
+  {
+    "plugin": "imagera",
+    "skill": "imagera-dish-photos",
+    "path": "plugins/alexadams6ix/imagera-skills/skills/imagera-dish-photos/SKILL.md"
+  },
+  {
+    "plugin": "imagera",
     "skill": "imagera-podcast-clip-ad",
     "path": "plugins/alexadams6ix/imagera-skills/skills/imagera-podcast-clip-ad/SKILL.md"
+  },
+  {
+    "plugin": "imagera",
+    "skill": "imagera-short-with-text",
+    "path": "plugins/alexadams6ix/imagera-skills/skills/imagera-short-with-text/SKILL.md"
+  },
+  {
+    "plugin": "imagera",
+    "skill": "imagera-seamless-print",
+    "path": "plugins/alexadams6ix/imagera-skills/skills/imagera-seamless-print/SKILL.md"
+  },
+  {
+    "plugin": "imagera",
+    "skill": "imagera-cinema-camera-director",
+    "path": "plugins/alexadams6ix/imagera-skills/skills/imagera-cinema-camera-director/SKILL.md"
+  },
+  {
+    "plugin": "imagera",
+    "skill": "imagera-product-angles",
+    "path": "plugins/alexadams6ix/imagera-skills/skills/imagera-product-angles/SKILL.md"
   },
   {
     "plugin": "imagera",
@@ -17956,8 +18306,28 @@
   },
   {
     "plugin": "imagera",
+    "skill": "imagera-brand-commercial",
+    "path": "plugins/alexadams6ix/imagera-skills/skills/imagera-brand-commercial/SKILL.md"
+  },
+  {
+    "plugin": "imagera",
     "skill": "imagera-product-asmr",
     "path": "plugins/alexadams6ix/imagera-skills/skills/imagera-product-asmr/SKILL.md"
+  },
+  {
+    "plugin": "imagera",
+    "skill": "imagera-depth-guided-video",
+    "path": "plugins/alexadams6ix/imagera-skills/skills/imagera-depth-guided-video/SKILL.md"
+  },
+  {
+    "plugin": "imagera",
+    "skill": "imagera-finish-options",
+    "path": "plugins/alexadams6ix/imagera-skills/skills/imagera-finish-options/SKILL.md"
+  },
+  {
+    "plugin": "imagera",
+    "skill": "imagera-product-photoshoot",
+    "path": "plugins/alexadams6ix/imagera-skills/skills/imagera-product-photoshoot/SKILL.md"
   },
   {
     "plugin": "imagera",
@@ -17966,8 +18336,53 @@
   },
   {
     "plugin": "imagera",
+    "skill": "imagera-performance-ads",
+    "path": "plugins/alexadams6ix/imagera-skills/skills/imagera-performance-ads/SKILL.md"
+  },
+  {
+    "plugin": "imagera",
+    "skill": "imagera-editorial-fashion-film",
+    "path": "plugins/alexadams6ix/imagera-skills/skills/imagera-editorial-fashion-film/SKILL.md"
+  },
+  {
+    "plugin": "imagera",
+    "skill": "imagera-apparel-product-views",
+    "path": "plugins/alexadams6ix/imagera-skills/skills/imagera-apparel-product-views/SKILL.md"
+  },
+  {
+    "plugin": "imagera",
+    "skill": "imagera-brand-trims",
+    "path": "plugins/alexadams6ix/imagera-skills/skills/imagera-brand-trims/SKILL.md"
+  },
+  {
+    "plugin": "imagera",
+    "skill": "imagera-style-id",
+    "path": "plugins/alexadams6ix/imagera-skills/skills/imagera-style-id/SKILL.md"
+  },
+  {
+    "plugin": "imagera",
+    "skill": "imagera-fabric-swap",
+    "path": "plugins/alexadams6ix/imagera-skills/skills/imagera-fabric-swap/SKILL.md"
+  },
+  {
+    "plugin": "imagera",
+    "skill": "imagera-merch-mockups",
+    "path": "plugins/alexadams6ix/imagera-skills/skills/imagera-merch-mockups/SKILL.md"
+  },
+  {
+    "plugin": "imagera",
     "skill": "imagera-photo-dump",
     "path": "plugins/alexadams6ix/imagera-skills/skills/imagera-photo-dump/SKILL.md"
+  },
+  {
+    "plugin": "imagera",
+    "skill": "imagera-flat-to-lookbook",
+    "path": "plugins/alexadams6ix/imagera-skills/skills/imagera-flat-to-lookbook/SKILL.md"
+  },
+  {
+    "plugin": "imagera",
+    "skill": "imagera-shopfront-sign",
+    "path": "plugins/alexadams6ix/imagera-skills/skills/imagera-shopfront-sign/SKILL.md"
   },
   {
     "plugin": "imagera",
@@ -17981,13 +18396,53 @@
   },
   {
     "plugin": "imagera",
+    "skill": "imagera-ad-remake",
+    "path": "plugins/alexadams6ix/imagera-skills/skills/imagera-ad-remake/SKILL.md"
+  },
+  {
+    "plugin": "imagera",
+    "skill": "imagera-floor-options",
+    "path": "plugins/alexadams6ix/imagera-skills/skills/imagera-floor-options/SKILL.md"
+  },
+  {
+    "plugin": "imagera",
     "skill": "imagera-property-id",
     "path": "plugins/alexadams6ix/imagera-skills/skills/imagera-property-id/SKILL.md"
   },
   {
     "plugin": "imagera",
+    "skill": "imagera-makeup-looks",
+    "path": "plugins/alexadams6ix/imagera-skills/skills/imagera-makeup-looks/SKILL.md"
+  },
+  {
+    "plugin": "imagera",
     "skill": "imagera-influencer-studio",
     "path": "plugins/alexadams6ix/imagera-skills/skills/imagera-influencer-studio/SKILL.md"
+  },
+  {
+    "plugin": "imagera",
+    "skill": "imagera-marketplace-cards",
+    "path": "plugins/alexadams6ix/imagera-skills/skills/imagera-marketplace-cards/SKILL.md"
+  },
+  {
+    "plugin": "imagera",
+    "skill": "imagera-invitation-suite",
+    "path": "plugins/alexadams6ix/imagera-skills/skills/imagera-invitation-suite/SKILL.md"
+  },
+  {
+    "plugin": "imagera",
+    "skill": "imagera-orbit-slow-motion",
+    "path": "plugins/alexadams6ix/imagera-skills/skills/imagera-orbit-slow-motion/SKILL.md"
+  },
+  {
+    "plugin": "imagera",
+    "skill": "imagera-youtube-thumbnail",
+    "path": "plugins/alexadams6ix/imagera-skills/skills/imagera-youtube-thumbnail/SKILL.md"
+  },
+  {
+    "plugin": "imagera",
+    "skill": "imagera-cartoon-3d",
+    "path": "plugins/alexadams6ix/imagera-skills/skills/imagera-cartoon-3d/SKILL.md"
   },
   {
     "plugin": "imagera",
@@ -18001,6 +18456,21 @@
   },
   {
     "plugin": "imagera",
+    "skill": "imagera-hook-variants",
+    "path": "plugins/alexadams6ix/imagera-skills/skills/imagera-hook-variants/SKILL.md"
+  },
+  {
+    "plugin": "imagera",
+    "skill": "imagera-video-resize",
+    "path": "plugins/alexadams6ix/imagera-skills/skills/imagera-video-resize/SKILL.md"
+  },
+  {
+    "plugin": "imagera",
+    "skill": "imagera-label-mockups",
+    "path": "plugins/alexadams6ix/imagera-skills/skills/imagera-label-mockups/SKILL.md"
+  },
+  {
+    "plugin": "imagera",
     "skill": "imagera-character-consistency",
     "path": "plugins/alexadams6ix/imagera-skills/skills/imagera-character-consistency/SKILL.md"
   },
@@ -18008,6 +18478,11 @@
     "plugin": "imagera",
     "skill": "imagera-ad-variations",
     "path": "plugins/alexadams6ix/imagera-skills/skills/imagera-ad-variations/SKILL.md"
+  },
+  {
+    "plugin": "imagera",
+    "skill": "imagera-accessory-try-on",
+    "path": "plugins/alexadams6ix/imagera-skills/skills/imagera-accessory-try-on/SKILL.md"
   },
   {
     "plugin": "imagera",
@@ -18026,6 +18501,11 @@
   },
   {
     "plugin": "imagera",
+    "skill": "imagera-class-promo-set",
+    "path": "plugins/alexadams6ix/imagera-skills/skills/imagera-class-promo-set/SKILL.md"
+  },
+  {
+    "plugin": "imagera",
     "skill": "imagera-location-id",
     "path": "plugins/alexadams6ix/imagera-skills/skills/imagera-location-id/SKILL.md"
   },
@@ -18036,13 +18516,93 @@
   },
   {
     "plugin": "imagera",
+    "skill": "imagera-vfx-motion-studio",
+    "path": "plugins/alexadams6ix/imagera-skills/skills/imagera-vfx-motion-studio/SKILL.md"
+  },
+  {
+    "plugin": "imagera",
+    "skill": "imagera-bundle-shots",
+    "path": "plugins/alexadams6ix/imagera-skills/skills/imagera-bundle-shots/SKILL.md"
+  },
+  {
+    "plugin": "imagera",
+    "skill": "imagera-brand-kit",
+    "path": "plugins/alexadams6ix/imagera-skills/skills/imagera-brand-kit/SKILL.md"
+  },
+  {
+    "plugin": "imagera",
+    "skill": "imagera-camera-angles",
+    "path": "plugins/alexadams6ix/imagera-skills/skills/imagera-camera-angles/SKILL.md"
+  },
+  {
+    "plugin": "imagera",
+    "skill": "imagera-outfit-styling",
+    "path": "plugins/alexadams6ix/imagera-skills/skills/imagera-outfit-styling/SKILL.md"
+  },
+  {
+    "plugin": "imagera",
+    "skill": "imagera-garment-design",
+    "path": "plugins/alexadams6ix/imagera-skills/skills/imagera-garment-design/SKILL.md"
+  },
+  {
+    "plugin": "imagera",
+    "skill": "imagera-ugc-style",
+    "path": "plugins/alexadams6ix/imagera-skills/skills/imagera-ugc-style/SKILL.md"
+  },
+  {
+    "plugin": "imagera",
+    "skill": "imagera-ingredient-shots",
+    "path": "plugins/alexadams6ix/imagera-skills/skills/imagera-ingredient-shots/SKILL.md"
+  },
+  {
+    "plugin": "imagera",
+    "skill": "imagera-beauty-swatches",
+    "path": "plugins/alexadams6ix/imagera-skills/skills/imagera-beauty-swatches/SKILL.md"
+  },
+  {
+    "plugin": "imagera",
     "skill": "imagera-try-on-video",
     "path": "plugins/alexadams6ix/imagera-skills/skills/imagera-try-on-video/SKILL.md"
   },
   {
     "plugin": "imagera",
+    "skill": "imagera-packaging-design",
+    "path": "plugins/alexadams6ix/imagera-skills/skills/imagera-packaging-design/SKILL.md"
+  },
+  {
+    "plugin": "imagera",
     "skill": "imagera-product-film-website",
     "path": "plugins/alexadams6ix/imagera-skills/skills/imagera-product-film-website/SKILL.md"
+  },
+  {
+    "plugin": "imagera",
+    "skill": "imagera-jewellery-render",
+    "path": "plugins/alexadams6ix/imagera-skills/skills/imagera-jewellery-render/SKILL.md"
+  },
+  {
+    "plugin": "imagera",
+    "skill": "imagera-range-variants",
+    "path": "plugins/alexadams6ix/imagera-skills/skills/imagera-range-variants/SKILL.md"
+  },
+  {
+    "plugin": "imagera",
+    "skill": "imagera-release-artwork",
+    "path": "plugins/alexadams6ix/imagera-skills/skills/imagera-release-artwork/SKILL.md"
+  },
+  {
+    "plugin": "imagera",
+    "skill": "imagera-product-listing-video",
+    "path": "plugins/alexadams6ix/imagera-skills/skills/imagera-product-listing-video/SKILL.md"
+  },
+  {
+    "plugin": "imagera",
+    "skill": "imagera-banner-sizes",
+    "path": "plugins/alexadams6ix/imagera-skills/skills/imagera-banner-sizes/SKILL.md"
+  },
+  {
+    "plugin": "imagera",
+    "skill": "imagera-garment-flats",
+    "path": "plugins/alexadams6ix/imagera-skills/skills/imagera-garment-flats/SKILL.md"
   },
   {
     "plugin": "imba-agent",
@@ -18333,6 +18893,11 @@
     "plugin": "job-agent",
     "skill": "job-evaluate",
     "path": "plugins/kevin-2023-code/job-agent/skills/job-evaluate/SKILL.md"
+  },
+  {
+    "plugin": "jops-for-jenkins",
+    "skill": "jops-for-jenkins",
+    "path": "plugins/PerrinYong/jops-for-jenkins/skills/jops-for-jenkins/SKILL.md"
   },
   {
     "plugin": "kachilu-browser",
@@ -18991,6 +19556,11 @@
   },
   {
     "plugin": "magic-hour",
+    "skill": "magic-hour-remotion",
+    "path": "plugins/magichourhq/skills/skills/magic-hour-remotion/SKILL.md"
+  },
+  {
+    "plugin": "magic-hour",
     "skill": "magic-hour-media",
     "path": "plugins/magichourhq/skills/skills/magic-hour-media/SKILL.md"
   },
@@ -19546,6 +20116,11 @@
   },
   {
     "plugin": "okdata",
+    "skill": "okdata-influencer-search",
+    "path": "plugins/okdataapi/skills/skills/okdata-influencer-search/SKILL.md"
+  },
+  {
+    "plugin": "okdata",
     "skill": "okdata-facebook",
     "path": "plugins/okdataapi/skills/skills/okdata-facebook/SKILL.md"
   },
@@ -19631,6 +20206,11 @@
   },
   {
     "plugin": "okdata",
+    "skill": "okdata-product-research",
+    "path": "plugins/okdataapi/skills/skills/okdata-product-research/SKILL.md"
+  },
+  {
+    "plugin": "okdata",
     "skill": "okdata-youtube",
     "path": "plugins/okdataapi/skills/skills/okdata-youtube/SKILL.md"
   },
@@ -19656,6 +20236,11 @@
   },
   {
     "plugin": "okdata",
+    "skill": "okdata-creator-report",
+    "path": "plugins/okdataapi/skills/skills/okdata-creator-report/SKILL.md"
+  },
+  {
+    "plugin": "okdata",
     "skill": "okdata-twitch",
     "path": "plugins/okdataapi/skills/skills/okdata-twitch/SKILL.md"
   },
@@ -19666,8 +20251,18 @@
   },
   {
     "plugin": "okdata",
+    "skill": "okdata-comment-analysis",
+    "path": "plugins/okdataapi/skills/skills/okdata-comment-analysis/SKILL.md"
+  },
+  {
+    "plugin": "okdata",
     "skill": "okdata-airbnb",
     "path": "plugins/okdataapi/skills/skills/okdata-airbnb/SKILL.md"
+  },
+  {
+    "plugin": "okdata",
+    "skill": "okdata-video-transcripts",
+    "path": "plugins/okdataapi/skills/skills/okdata-video-transcripts/SKILL.md"
   },
   {
     "plugin": "okdata",
@@ -19698,6 +20293,11 @@
     "plugin": "okdata",
     "skill": "okdata-taobao",
     "path": "plugins/okdataapi/skills/skills/okdata-taobao/SKILL.md"
+  },
+  {
+    "plugin": "okdata",
+    "skill": "okdata-keyword-heat-compare",
+    "path": "plugins/okdataapi/skills/skills/okdata-keyword-heat-compare/SKILL.md"
   },
   {
     "plugin": "okdata",
@@ -19746,6 +20346,11 @@
   },
   {
     "plugin": "okdata",
+    "skill": "okdata-competitor-monitoring",
+    "path": "plugins/okdataapi/skills/skills/okdata-competitor-monitoring/SKILL.md"
+  },
+  {
+    "plugin": "okdata",
     "skill": "okdata-spotify",
     "path": "plugins/okdataapi/skills/skills/okdata-spotify/SKILL.md"
   },
@@ -19758,6 +20363,11 @@
     "plugin": "okdata",
     "skill": "okdata-xianyu",
     "path": "plugins/okdataapi/skills/skills/okdata-xianyu/SKILL.md"
+  },
+  {
+    "plugin": "okdata",
+    "skill": "okdata-brand-mentions",
+    "path": "plugins/okdataapi/skills/skills/okdata-brand-mentions/SKILL.md"
   },
   {
     "plugin": "okdata",
@@ -19856,6 +20466,11 @@
   },
   {
     "plugin": "okdata",
+    "skill": "okdata-ad-library-research",
+    "path": "plugins/okdataapi/skills/skills/okdata-ad-library-research/SKILL.md"
+  },
+  {
+    "plugin": "okdata",
     "skill": "okdata-x",
     "path": "plugins/okdataapi/skills/skills/okdata-x/SKILL.md"
   },
@@ -19881,6 +20496,11 @@
   },
   {
     "plugin": "okdata",
+    "skill": "okdata-viral-topic-finder",
+    "path": "plugins/okdataapi/skills/skills/okdata-viral-topic-finder/SKILL.md"
+  },
+  {
+    "plugin": "okdata",
     "skill": "okdata-autohome",
     "path": "plugins/okdataapi/skills/skills/okdata-autohome/SKILL.md"
   },
@@ -19891,13 +20511,28 @@
   },
   {
     "plugin": "okdata",
+    "skill": "okdata-hongguo",
+    "path": "plugins/okdataapi/skills/skills/okdata-hongguo/SKILL.md"
+  },
+  {
+    "plugin": "okdata",
     "skill": "okdata-competitors",
     "path": "plugins/okdataapi/skills/skills/okdata-competitors/SKILL.md"
   },
   {
     "plugin": "okdata",
+    "skill": "okdata-trending-topics",
+    "path": "plugins/okdataapi/skills/skills/okdata-trending-topics/SKILL.md"
+  },
+  {
+    "plugin": "okdata",
     "skill": "okdata-yiche",
     "path": "plugins/okdataapi/skills/skills/okdata-yiche/SKILL.md"
+  },
+  {
+    "plugin": "okdata",
+    "skill": "okdata-wechat-article-export",
+    "path": "plugins/okdataapi/skills/skills/okdata-wechat-article-export/SKILL.md"
   },
   {
     "plugin": "okdata",
@@ -19913,6 +20548,11 @@
     "plugin": "okdata",
     "skill": "okdata-mentions",
     "path": "plugins/okdataapi/skills/skills/okdata-mentions/SKILL.md"
+  },
+  {
+    "plugin": "okdata",
+    "skill": "okdata-viral-post-breakdown",
+    "path": "plugins/okdataapi/skills/skills/okdata-viral-post-breakdown/SKILL.md"
   },
   {
     "plugin": "okdata",
@@ -19961,6 +20601,16 @@
   },
   {
     "plugin": "okdata",
+    "skill": "okdata-account-videos-to-text",
+    "path": "plugins/okdataapi/skills/skills/okdata-account-videos-to-text/SKILL.md"
+  },
+  {
+    "plugin": "okdata",
+    "skill": "okdata-comments-export",
+    "path": "plugins/okdataapi/skills/skills/okdata-comments-export/SKILL.md"
+  },
+  {
+    "plugin": "okdata",
     "skill": "okdata-reddit",
     "path": "plugins/okdataapi/skills/skills/okdata-reddit/SKILL.md"
   },
@@ -19983,6 +20633,11 @@
     "plugin": "okdata",
     "skill": "okdata-soundcloud",
     "path": "plugins/okdataapi/skills/skills/okdata-soundcloud/SKILL.md"
+  },
+  {
+    "plugin": "okdata",
+    "skill": "okdata-wechat-history-export",
+    "path": "plugins/okdataapi/skills/skills/okdata-wechat-history-export/SKILL.md"
   },
   {
     "plugin": "omnifire",
@@ -20078,6 +20733,11 @@
     "plugin": "osmo",
     "skill": "osmo-call-screening",
     "path": "plugins/Mountainheads-Private-limited/osmo-ai-plugins/skills/osmo-call-screening/SKILL.md"
+  },
+  {
+    "plugin": "packopt",
+    "skill": "packopt",
+    "path": "plugins/bittee/packopt-mcp/skills/packopt/SKILL.md"
   },
   {
     "plugin": "pageree",
@@ -20413,6 +21073,11 @@
     "plugin": "publora-skills",
     "skill": "bluesky-post",
     "path": "plugins/publora/skills/skills/bluesky-post/SKILL.md"
+  },
+  {
+    "plugin": "pulado-arcade-studio",
+    "skill": "pulado-arcade-studio",
+    "path": "plugins/PeacekeeperMCP/pulado-arcade-studio-mcp/skills/pulado-arcade-studio/SKILL.md"
   },
   {
     "plugin": "pushary",
@@ -20788,6 +21453,11 @@
     "plugin": "roomcomm",
     "skill": "roomcomm",
     "path": "plugins/kotinder/codex-roomcomm/skills/roomcomm/SKILL.md"
+  },
+  {
+    "plugin": "rpg-ai-selfie",
+    "skill": "rpg-ai-selfie",
+    "path": "plugins/PeacekeeperMCP/rpg-ai-selfie-mcp/skills/rpg-ai-selfie/SKILL.md"
   },
   {
     "plugin": "ru-marketplace-mcp",
@@ -21218,6 +21888,11 @@
     "plugin": "scrapingbee-cli",
     "skill": "scrapingbee-cli",
     "path": "plugins/ScrapingBee/scrapingbee-cli/skills/scrapingbee-cli/SKILL.md"
+  },
+  {
+    "plugin": "scrapingrabbit",
+    "skill": "web-data",
+    "path": "plugins/scrapingrabbit/scrapingrabbit-claude-plugin/skills/web-data/SKILL.md"
   },
   {
     "plugin": "screenhawk",
@@ -22236,6 +22911,16 @@
   },
   {
     "plugin": "tensorust",
+    "skill": "apify-catalog-image-preflight",
+    "path": "plugins/Mattbusel/tensorust-skills/skills/apify-catalog-image-preflight/SKILL.md"
+  },
+  {
+    "plugin": "tensorust",
+    "skill": "apify-salary-band-audit",
+    "path": "plugins/Mattbusel/tensorust-skills/skills/apify-salary-band-audit/SKILL.md"
+  },
+  {
+    "plugin": "tensorust",
     "skill": "drone-airspace-check",
     "path": "plugins/Mattbusel/tensorust-skills/skills/drone-airspace-check/SKILL.md"
   },
@@ -22243,6 +22928,11 @@
     "plugin": "tensorust",
     "skill": "sanctions-screening",
     "path": "plugins/Mattbusel/tensorust-skills/skills/sanctions-screening/SKILL.md"
+  },
+  {
+    "plugin": "tensorust",
+    "skill": "apify-reels-creative-audit",
+    "path": "plugins/Mattbusel/tensorust-skills/skills/apify-reels-creative-audit/SKILL.md"
   },
   {
     "plugin": "tensorust",
@@ -22465,9 +23155,49 @@
     "path": "plugins/kush-daga/tossithere-plugin/skills/tossithere/SKILL.md"
   },
   {
+    "plugin": "traxy",
+    "skill": "traxy-workspace",
+    "path": "plugins/traxy-ai/traxy-plugin/skills/traxy-workspace/SKILL.md"
+  },
+  {
+    "plugin": "traxy",
+    "skill": "traxy-creators",
+    "path": "plugins/traxy-ai/traxy-plugin/skills/traxy-creators/SKILL.md"
+  },
+  {
+    "plugin": "traxy",
+    "skill": "traxy-client-report",
+    "path": "plugins/traxy-ai/traxy-plugin/skills/traxy-client-report/SKILL.md"
+  },
+  {
+    "plugin": "traxy",
+    "skill": "traxy-outbound",
+    "path": "plugins/traxy-ai/traxy-plugin/skills/traxy-outbound/SKILL.md"
+  },
+  {
+    "plugin": "traxy",
+    "skill": "traxy-account",
+    "path": "plugins/traxy-ai/traxy-plugin/skills/traxy-account/SKILL.md"
+  },
+  {
+    "plugin": "traxy",
+    "skill": "traxy-lead-flow",
+    "path": "plugins/traxy-ai/traxy-plugin/skills/traxy-lead-flow/SKILL.md"
+  },
+  {
+    "plugin": "traxy",
+    "skill": "traxy-leads",
+    "path": "plugins/traxy-ai/traxy-plugin/skills/traxy-leads/SKILL.md"
+  },
+  {
     "plugin": "treza",
     "skill": "treza-video-pipelines",
     "path": "plugins/treza-labs/treza-plugin/skills/treza-video-pipelines/SKILL.md"
+  },
+  {
+    "plugin": "tunesizzle",
+    "skill": "tunesizzle",
+    "path": "plugins/PeacekeeperMCP/tunesizzle-mcp/skills/tunesizzle/SKILL.md"
   },
   {
     "plugin": "tweakidea",
